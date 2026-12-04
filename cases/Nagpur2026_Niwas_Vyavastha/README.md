@@ -1,0 +1,2 @@
+# नागपूर 2026 — निवास व्यवस्था आदेश
+Only the first table last column (निवासस्थान व्यवस्था) filled from the allotment tables below it (रविभवन, ज्योति नवीन इमारत, 160/02 गाळे, राजनगर, बॅरेक 07, रवीनगर). The old last table (ज्योती जुनी इमारत list) not used. Lower tables unchanged. Rows 4-5: earlier merged "रविभवन, कक्ष क्र. 36" replaced (36 is पुसनाके/राजपूत per रविभवन table). Blank: 9 पुल्लीवार, 56 मंथनवार (not in any table). 17 सु.दे. बोरकर = "श्री.सुजित बोरकर" G-06 (only Borkar).
