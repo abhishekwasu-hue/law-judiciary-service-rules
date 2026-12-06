@@ -1,2 +1,3 @@
 # नागपूर 2026 — वाहन व्यवस्था (विवरणपत्र-अ, पत्र दि. 05.12.2026)
 Only table 2 (अ.क्र. 4-17) filled: vehicle no./driver/mobile from table 1; names from office order इएसटी-2026/प्र.क्र.49/का.2 grouped by designation (Abhi chose "पदानुसार नवीन गट"). Rows 1-3, table 1, text unchanged. Rows 16-17 (चतुर्थ श्रेणी): no vehicle in table 1; split regular team / advance team.
+v2 (06.12.2026): Abhi's revised vehicle sequence (table 1 rows 4-15); 15 vehicles total; separate vehicle for women (अ.क्र. 9), officers (सह/उप/अवर सचिव level) separate from staff; class IV in the 2 अवर सचिव jeeps (14, 15); table 2 rows 16-17 removed.
