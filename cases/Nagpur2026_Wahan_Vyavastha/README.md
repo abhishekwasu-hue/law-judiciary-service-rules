@@ -5,3 +5,4 @@ v3: all class IV in one vehicle (अ.क्र. 14); अ.क्र. 15 to clerks
 v4: groups and names within each cell in the office order hierarchy (rows 4-15 senior to junior; women vehicle by its senior member; class IV last, हवालदार > नाईक > शिपाई).
 v5: names strictly in the appointment order sequence (प्रपत्र अ 1-48, then आगाऊ पथक 1-12), spelling as in the order; checked: all 60 order names once.
 v6: revised order 23.11.2026 (61 names); same rules.
+v7: names in rank order (senior to junior) within and across rows; advance-team members at the end of their rank; class IV: हवालदार > नाईक > शिपाई.
