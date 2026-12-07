@@ -10,3 +10,5 @@
 
 # Another claude.ai account / the प्रस्ताव कक्ष page: docs/NEW_ACCOUNT_SETUP.md, docs/PROPOSAL_DESK.md, docs/DESK_WORKER.md
 # Current state / pending work: HANDOVER.md (open for app / engine / page / pending work)
+
+# Marathi office font: fonts/sakal-marathi (Sakal Marathi, OFL). Before any LibreOffice PDF preview run: sh fonts/install_fonts.sh
