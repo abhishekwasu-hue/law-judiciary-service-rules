@@ -92,6 +92,7 @@ for item in ops[1:]:
                 cp = c.paragraphs[0]; cp.alignment = WA.CENTER if (ri == 0 or ci != 1) else WA.LEFT
                 cp.paragraph_format.space_after = Pt(1); cp.paragraph_format.space_before = Pt(1)
                 run(cp, dv(txt), bold=(ri == 0))
+                if ri < len(rows) - 1: cp.paragraph_format.keep_with_next = True
         t.autofit = False
         for gc, w in zip(t._tbl.tblGrid.findall(qn('w:gridCol')), W): gc.set(qn('w:w'), str(int(w.twips)))
         tl = OxmlElement('w:tblLayout'); tl.set(qn('w:type'), 'fixed'); t._tbl.tblPr.append(tl)
@@ -112,7 +113,7 @@ if spec.get('website_line', True):
     run(p, dv(f'{n}.') + '\tसदर शासन निर्णय महाराष्ट्र शासनाच्या ')
     run(p, 'www.maharashtra.gov.in', underline=True)
     run(p, ' या संकेतस्थळावर उपलब्ध करण्यात आला असून त्याचा संकेतांक ____ असा आहे. हा आदेश डिजीटल स्वाक्षरीने साक्षांकित करुन काढण्यात येत आहे.')
-para('महाराष्ट्राचे राज्यपाल यांच्या आदेशानुसार व नावाने,', align=WA.LEFT, first=1.25, before=12, after=36)
+para('महाराष्ट्राचे राज्यपाल यांच्या आदेशानुसार व नावाने,', align=WA.LEFT, first=1.25, before=8, after=24)
 sg = spec.get('signer', {})
 para(sg.get('name', '( ____ )'), align=WA.CENTER, bold=True, left=7.0, after=0)
 para(sg.get('designation', 'अवर सचिव, महाराष्ट्र शासन'), align=WA.CENTER, bold=True, left=7.0, after=8)
