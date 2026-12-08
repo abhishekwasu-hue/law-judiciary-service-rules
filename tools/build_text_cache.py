@@ -295,6 +295,10 @@ def ocr_page(pdf, k, tmpdir):
 
 
 def main(argv=None):
+    # 08.12.2026: without Marathi traineddata tesseract writes Latin garbage into the cache -> refuse to run
+    _l = subprocess.run(['tesseract', '--list-langs'], capture_output=True, text=True)
+    if 'mar' not in (_l.stdout + _l.stderr).split():
+        sys.exit('tesseract Marathi data (mar) missing: run `sh fonts/install_fonts.sh` first')
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-ocr", action="store_true")
     ap.add_argument("--survey", action="store_true")

@@ -11,4 +11,4 @@
 # Another claude.ai account / the प्रस्ताव कक्ष page: docs/NEW_ACCOUNT_SETUP.md, docs/PROPOSAL_DESK.md, docs/DESK_WORKER.md
 # Current state / pending work: HANDOVER.md (open for app / engine / page / pending work)
 
-# Marathi office font: fonts/sakal-marathi (Sakal Marathi, OFL). Before any LibreOffice PDF preview run: sh fonts/install_fonts.sh
+# Marathi office font + OCR: fonts/sakal-marathi (Sakal Marathi, OFL) and tools/tessdata/mar.traineddata. Before any PDF preview or OCR run: sh fonts/install_fonts.sh (check it prints "tesseract mar installed")
