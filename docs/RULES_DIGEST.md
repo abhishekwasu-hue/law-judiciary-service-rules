@@ -24,7 +24,7 @@ INSTRUCTIONS §3.2 and §6 apply (ask only policy / preference questions; decide
 2. **Text cache** text/ (page-wise text of 597 service PDFs, 13,340 pages): `python3 tools/gr_text.py grep <regex>` /
    `show <pdf|code> <page>` before any OCR or page-image read of a repo PDF; look at the image only for the page you
    quote. New GRs: `OMP_THREAD_LIMIT=1 nice -n 15 python3 tools/build_text_cache.py`.
-3. **Detailed GR studies** docs/gr_study/00-INDEX.md (9 topics) — open only the section of the GR in hand.
+3. **Detailed GR studies** docs/gr_study/00-INDEX.md (9 topics + GAD_SEVA_SANKALAN: 40 GAD service subjects, 990 GRs in pdf/gad-gramaditya/) — open only the section of the GR in hand.
 4. **Inventories**: pdf/gr/INDEX.tsv, docs/GR_INVENTORY.tsv (971 PDFs by subject / department), judgments
    pdf/judgments-service/ + docs/judgments/.
 
