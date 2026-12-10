@@ -34,11 +34,13 @@ ASSET_MAX = 19 * 1024 * 1024      # page asset cap is 20 MiB
 PART_CHARS = 15 * 1024 * 1024     # base64 chars per text part
 
 
-def split_b64(path, case_id, kind, partdir):
-    """A file over ASSET_MAX -> <partdir>/<case>__<kind>.b64.<n>.txt (base64 text, PART_CHARS each); returns paths."""
+def split_b64(path, case_id, kind, partdir, stem=None):
+    """A file over ASSET_MAX -> <partdir>/<case>__<kind>.b64.<n>.txt (base64 text, PART_CHARS each); returns paths.
+    stem = another file-name stem instead of "<case>__<kind>" (desk_archive restore: "restore_<case>__f<row id>", so
+    restores of one case / kind at once never overwrite each other's parts); earlier parts of the SAME stem are removed."""
     import base64
     os.makedirs(partdir, exist_ok=True)
-    stem = f"{case_id}__{kind}.b64."
+    stem = f"{stem or f'{case_id}__{kind}'}.b64."
     for old in os.listdir(partdir):
         if old.startswith(stem):
             os.remove(os.path.join(partdir, old))

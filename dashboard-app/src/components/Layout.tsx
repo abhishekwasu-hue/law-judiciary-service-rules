@@ -11,6 +11,7 @@ import ProfileForm from './ProfileForm';
 import CasePicker from './CasePicker';
 import AiAssistant, { aiFabShown } from './AiAssistant';
 import ErrorBoundary from './ErrorBoundary';
+import { FetchBanner, FreeSpaceButton, StorageBanner, StorageMeter, useStorage, type Usage } from './FetchBanner';
 
 /** claude.ai artifact build (lib/artifact): no logout (claude.ai sign-in), no Settings, runs whose firing failed. */
 const ARTIFACT = import.meta.env.VITE_BACKEND === 'artifact';
@@ -166,7 +167,7 @@ function LogoutConfirm({ open, onClose }: { open: boolean; onClose: () => void }
 }
 
 /** Phone header: सुधारणा, माझी माहिती, theme, settings (owner) and logout behind one "⋯" button so the header fits 360 px. */
-function MoreMenu({ isOwner, onProfile, onEdit, onLogout }: { isOwner: boolean; onProfile?: () => void; onEdit: () => void; onLogout: () => void }) {
+function MoreMenu({ isOwner, onProfile, onEdit, onLogout, storage }: { isOwner: boolean; onProfile?: () => void; onEdit: () => void; onLogout: () => void; storage?: Usage | null }) {
   const [open, setOpen] = useState(false);
   const [dark, toggleTheme] = useTheme();
   const btn = useRef<HTMLButtonElement>(null);
@@ -216,6 +217,7 @@ function MoreMenu({ isOwner, onProfile, onEdit, onLogout }: { isOwner: boolean; 
       </button>
       {open && (
         <div ref={menu} id="more-menu" role="menu" aria-label="अधिक पर्याय" className="card absolute right-0 top-full z-40 mt-1 w-56 overflow-hidden py-1">
+          {storage && <StorageMeter u={storage} className="border-b border-slate-200 px-4 pb-2 pt-1 dark:border-navy-800" />}
           <button role="menuitem" className={item} onClick={() => { setOpen(false); onEdit(); }}>
             <span aria-hidden="true">✏️</span> मसुद्यात सुधारणा
           </button>
@@ -262,6 +264,8 @@ export default function Layout() {
   // /nasti on a phone (UI audit option C): the app header and bottom nav are hidden; NastiDashboard shows its own slim bar
   const nasti = pathname === '/nasti';
   const fab = aiFabShown(pathname, canWrite);
+  // artifact: page file-store meter (editors only; assets.list() is a read — space is freed only by the button)
+  const storage = useStorage(ARTIFACT && canWrite);
 
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
@@ -320,6 +324,12 @@ export default function Layout() {
               <span aria-hidden="true">👤</span> माझी माहिती
             </button>
           )}
+          {storage && (
+            <div className="space-y-1 border-t border-slate-200 pt-2 dark:border-navy-800">
+              <StorageMeter u={storage} />
+              {storage.pct >= 60 && <FreeSpaceButton className="btn-ghost w-full justify-start" />}
+            </div>
+          )}
           <div className="pt-1">
             {me?.profile?.display_name && <div className="font-semibold">{me.profile.display_name}{me.profile.designation ? `, ${me.profile.designation}` : ''}</div>}
             {me?.role && <div className="text-slate-600 dark:text-slate-300">{ROLE_LABEL[me.role] || me.role}</div>}
@@ -342,10 +352,12 @@ export default function Layout() {
             <button className="btn-ghost min-h-tap px-2.5 text-sm font-semibold" onClick={() => setPalette('cases')}>
               <span aria-hidden="true">🔎</span> प्रकरण शोध
             </button>
-            <MoreMenu isOwner={me?.role === 'owner'} onProfile={!ARTIFACT || canWrite ? () => setProfile(true) : undefined} onEdit={() => setPick(true)} onLogout={() => setLogout(true)} />
+            <MoreMenu isOwner={me?.role === 'owner'} onProfile={!ARTIFACT || canWrite ? () => setProfile(true) : undefined} onEdit={() => setPick(true)} onLogout={() => setLogout(true)} storage={storage} />
           </div>
         </header>
         <main className={`mx-auto w-full max-w-7xl px-4 ${mainPad}`}>
+          {ARTIFACT && !nasti && <FetchBanner />}
+          {ARTIFACT && !nasti && <StorageBanner u={storage} />}
           {pathname !== '/' && !nasti && <ActiveRunsBar />}
           <RouteBoundary />
         </main>

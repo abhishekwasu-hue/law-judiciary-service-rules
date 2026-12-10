@@ -18,6 +18,9 @@ export interface Case {
 export interface CaseFile {
   id: number; case_id: number; kind: string; storage_path: string; original_name: string;
   version: number; uploaded_by: string | null; created_at: string;
+  // artifact build, archive (lib/artifact/README.md "Archive"): storage_path "repo:<path>" = only in the repo (evicted)
+  repo_path?: string | null; repo_parts?: string[] | null; repo_sha256?: string | null; repo_size?: number | null;
+  archived_at?: string | null; evicted_at?: string | null; cached_at?: string | null;
 }
 export interface Run {
   id: number; case_id: number; state: 'queued' | 'running' | 'done' | 'failed'; step: string | null;

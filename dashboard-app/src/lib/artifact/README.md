@@ -6,7 +6,8 @@ capability) and `api()` / `uploadFile` / `fileBytes` / `fileUrl` / `downloadFile
 `cloudflare/worker.js`). The normal build is unchanged (the artifact modules are tree-shaken out of it).
 
 Capabilities the page must declare: `db`, `assets`, `downloads`, `mcp` (server `Claude Code Remote`, tool
-`fire_trigger`), `user`.
+`fire_trigger`), `user`. db rules (docs/PROPOSAL_DESK.md): root read `view` / write `admin`, `meta` write `owner`,
+`meta/worker` write `admin`; `gr_requests` and `file_requests` inherit the root rule (Editors and the owner write them).
 
 This file is the contract the cloud worker (the session the trigger starts) reads and writes against.
 
@@ -20,7 +21,8 @@ This file is the contract the cloud worker (the session the trigger starts) read
 | `letters`    | `String(id)`       | `case_id, ref_no, addressed_to, sent_date, reply_due, reply_received_date, status, created_at`. |
 | `activity`   | `String(id)`       | `case_id, actor, action, detail, at` — one doc per row. Limited reads go to the store newest-first (`orderBy(<col>, dir).limit(n)`, + `where` for simple filters such as `case_id == <number>`); the realtime channel watches `orderBy('at','desc').limit(200)`. Pruning old rows (25,000-doc cap) is still pending. |
 | `members`    | `user_id`          | the viewer (claude.ai user id, or `owner` when the `user` capability is absent) + profile (`display_name, designation, office, mine`). `role` = `owner` (user.isOwner(), or no `user` capability), `staff` (can('data.write') true / null), `senior` (read-only). Written only by a viewer who may write; never `owner` for a non-owner (an old such row is corrected). |
-| `gr_requests`| GR index `key` (or the 16–20 digit code) | written by the page (`POST /api/gr/request`, opening an unstored GR, `POST /api/gr`): `{key, code, path, file, status: 'pending', at, by}` — new, `failed`, or `processing` older than 30 min re-opened as `pending`. Worker: set `status` `processing` (+ `processing_at`) → `done` / `failed` (+ `reply`), and on success write `gr_files/<key>`. |
+| `gr_requests`| GR index `key` (or the 16–20 digit code) | written by the page (`POST /api/gr/request`, opening an unstored GR, `POST /api/gr`): `{key, code, path, file, status: 'pending', at, by}` — new, `done` (its file is not on the page any more), `failed`, or `processing` older than 30 min re-opened as `pending`. Worker: set `status` `processing` (+ `processing_at`) → `done` / `failed` (+ `reply`), and on success write `gr_files/<key>`. |
+| `file_requests` | `String(<case_files id>)` | page → worker restore of a repo-only file (see "Archive"): `{file_id, case_id, state: 'pending' \| 'processing' \| 'done' \| 'failed', requested_at, requested_by, done_at, reason}`. The page writes `pending` (set; a `done` / `failed` doc is overwritten, a `pending` / `processing` one kept) and fires the worker. Worker: `pending` (or `processing` older than 30 min) → `processing` → restore → ONE batch {row update + `{state: 'done', done_at}`}; failure → `failed` + Marathi `reason`. |
 | `locks`      | `seq_<table>`      | lease docs of the page's id allocation (`acquire`, 5 s); no data. |
 | `gr_files`   | GR index `key`     | `{store: 'asset', ref: <asset id> \| [<part ids>], name}` — the GR PDF on the page (`ref` array = base64 parts, see below). |
 
@@ -68,6 +70,31 @@ under `meta/` for ids (`meta` is owner-only).
 * also `content_type`, `size_bytes`. `original_name` is the name the user sees and downloads (§4.16, never renamed).
 * Upload limit on the page: 100 MB per file (`src/lib/limits.ts`, Abhi 23.11.2026); a 100 MB file = 7 parts. The
   Supabase build keeps 50 MB (bucket `file_size_limit`, cloudflare/worker.js).
+
+## Archive (Abhi, 10.12.2026: the repo keeps the files, the page's assets are a short cache)
+
+* Every page file is committed at `cases/desk-<case_id>/files/<row id>__<safe name>` (a file over 45 MiB as raw
+  `.part01`, `.part02` … pieces; a byte-identical file already in the repo is reused). Worker: `docs/DESK_WORKER.md`.
+* Row fields set by the worker / archive job after the commit is pushed and verified on origin: `repo_path` (repo-relative,
+  null when split), `repo_parts` ([part paths] or null), `repo_sha256` (hex of the whole file), `repo_size`, `archived_at`.
+* Row states: on the page = `asset_id` or `asset_parts` set; in the repo only (evicted) = no pointer and
+  `storage_path: "repo:<repo_path | repo_parts[0]>"`, `evicted_at`.
+* Evict — PAGE only, in a deliberate user action (the sidebar / banner button "🧹 जागा मोकळी करा", or an upload refused
+  for quota), never on load; the worker never deletes assets. Only rows with `repo_sha256`; rows of a case with a
+  `queued` / `running` run are skipped; oldest `cached_at` / `created_at` first; until usage ≤ 60 % of bytes and files (or,
+  for an upload, until the file fits). Per row: field update FIRST `{asset_id: null, asset_parts: null, storage_path:
+  "repo:…", evicted_at}`, then `assets.delete` of each old id, then `activity` `file_evicted {file_id, bytes}` (page id =
+  even). `meta/gr_library` and `meta/register_index` assets and `gr_files` are never evicted.
+* Restore — worker, on a `file_requests` doc: upload from the repo (PDF ≤ 19 MiB one asset, else base64 parts), verify
+  sha256, then row update `{asset_id | asset_parts, storage_path: "asset:<id>" | "asset-parts:<n>", cached_at, evicted_at:
+  null}`. The page waits on `case_files/<id>` (onSnapshot, ≤ 20 min) and then opens / downloads the file itself; meanwhile
+  a bar "⏳ रेपोतून आणत आहे… <name>" is shown. Errors: 502 `fetch_failed` {reason = the request's `reason`}, 504
+  `fetch_slow`, 502 `trigger_failed` (firing refused; the request stays pending for the next worker run).
+* An archived row whose asset answers 404 (removed elsewhere) is requested the same way once (the page waits for a
+  pointer different from the stale one) — the worker restores a requested row even when it still carries an old pointer.
+* Upload: a usage pre-check (`assets.list().usage`) that shows the file will not fit, or a `quota_or_state` refusal, runs
+  the eviction for the needed bytes and retries once; still refused → 507 `storage_full` (Marathi reason). Parts an
+  upload already stored are deleted when a later part fails.
 
 Worker outputs (`study`, `note_letter`, `package_pdf`, `order_draft`, `parawise`, `affidavit`, `lq_answer`, `spec`
 with `original_name: "spec.json"`) use the same fields; the edit chat needs the `spec` row of the last full run.
@@ -133,6 +160,10 @@ page's share menu); setup; stuck-run sweep; monthly budget / settings gates; `/a
 * `POST /api/gr/request` {code} | {key} → `{status: 'pending' | 'processing' | 'done', fired, reason?, code?}`.
 * `GET /api/gr/requests` → `[{key, code, status, at, reply}]`, newest first.
 * `/api/search?q=` with no search term → `[]` (no index needed).
+* `GET /api/storage` → `{bytes, maxBytes, files, maxFiles, pct}` of the page's asset store, or `null` (no `assets` in this
+  view: a read-only viewer).
+* `POST /api/storage/free` {} → `{freed_bytes, evicted, skipped_busy, usage}` (eviction above, target 60 %).
+* `POST /api/gr/request`, opening an unstored GR: a `done` request is re-opened as `pending` (the file is checked first).
 
 ## Test
 

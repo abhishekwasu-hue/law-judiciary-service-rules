@@ -16,6 +16,7 @@ import type { CaseFile, Run } from '../lib/types';
 import { useToast } from './Toast';
 import { RunNotStarted, useRuns } from './RunProgress';
 import { Chip, Spinner } from './ui';
+import { RepoBadge } from './FetchBanner';
 
 const ARTIFACT = import.meta.env.VITE_BACKEND === 'artifact';
 const MAX_CHARS = 4000;
@@ -30,6 +31,7 @@ function DlBtn({ f }: { f: CaseFile }) {
       onClick={async () => { setBusy(true); try { await downloadFile(f.id); } catch (e) { toast(humanError(e), 'err'); } finally { setBusy(false); } }}>
       {busy ? <Spinner className="h-4 w-4" /> : <span aria-hidden="true">⬇</span>}
       <span className="min-w-0 break-all">{f.original_name}{f.version > 1 ? ` (आवृत्ती ${f.version})` : ''}</span>
+      <RepoBadge f={f} />
     </button>
   );
 }

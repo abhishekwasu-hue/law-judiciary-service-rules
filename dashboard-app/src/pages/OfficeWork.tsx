@@ -22,6 +22,7 @@ import { useToast } from '../components/Toast';
 import { useRuns, RunNotStarted } from '../components/RunProgress';
 import { Chip, Empty, Field, Progress, Section, Spinner } from '../components/ui';
 import OfficeChat from '../components/OfficeChat';
+import { RepoBadge } from '../components/FetchBanner';
 
 const ARTIFACT = import.meta.env.VITE_BACKEND === 'artifact';
 const TITLE_MAX = 200;
@@ -205,6 +206,7 @@ function FileRow({ f, label }: { f: CaseFile; label?: string }) {
         {f.original_name}
         {f.version > 1 && <span className="ml-1 text-slate-500">(आवृत्ती {f.version})</span>}
         {label && <span className="ml-2"><Chip tone="slate">{label}</Chip></span>}
+        <span className="ml-2"><RepoBadge f={f} /></span>
       </span>
       <button
         type="button"

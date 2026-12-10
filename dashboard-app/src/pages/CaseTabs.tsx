@@ -14,6 +14,7 @@ import { useToast } from '../components/Toast';
 import RunProgress, { FireButton, OwnerRunLines, RunCost } from '../components/RunProgress';
 import PdfViewer from '../components/PdfViewer';
 import DocxView, { docxParagraphs } from '../components/DocxView';
+import { RepoBadge } from '../components/FetchBanner';
 import type { CaseCtx } from './CaseDetail';
 import { UPLOAD_MAX_BYTES, UPLOAD_MAX_MB } from '../lib/limits';
 
@@ -180,6 +181,7 @@ function FileHead({ name, f, children }: { name: string; f: CaseFile; children?:
       <div className="min-w-0 flex-1">
         <h2 className="text-lg font-bold">{name} — आवृत्ती {f.version} ({fmtDate(f.created_at)})</h2>
         <div className="truncate text-xs text-slate-500 dark:text-slate-400" title={f.original_name}>{f.original_name}</div>
+        <RepoBadge f={f} />
       </div>
       {children}
     </div>
@@ -512,6 +514,7 @@ export function PackageTab({ ctx }: { ctx: CaseCtx }) {
                   <h2 className="text-lg font-bold">{isPkg ? 'GR सह प्रस्ताव (PDF) — परत पाठवायची' : 'मूळ प्रस्ताव'}</h2>
                   <div className="truncate text-xs text-slate-500 dark:text-slate-400" title={shown.original_name}>{shown.original_name} • {fmtDate(shown.created_at)}</div>
                   {!pkg && <div className="mt-1"><Chip tone="amber">GR सह प्रस्ताव (PDF) अजून तयार नाही</Chip></div>}
+                  <RepoBadge f={shown} />
                 </div>
                 <DownloadBtn f={shown} label="PDF डाउनलोड" />
               </div>
@@ -547,6 +550,7 @@ export function PackageTab({ ctx }: { ctx: CaseCtx }) {
                 <li key={f.id} className="flex items-center justify-between gap-2">
                   <div className="min-w-0">
                     <div className="truncate text-sm font-semibold" title={f.original_name}>{f.original_name}</div>
+                    <RepoBadge f={f} />
                     <div className="text-xs text-slate-500">{FILE_KIND_LABEL[f.kind]} • आवृत्ती {f.version} • {fmtDateTime(f.created_at)}{multiProposal && proposal?.id === f.id ? ' • प्रक्रियेसाठी वापरला जाणारा (नवीनतम)' : ''}</div>
                   </div>
                   <DownloadBtn f={f} label="डाउनलोड" className="btn-ghost shrink-0 px-3" />
@@ -797,7 +801,7 @@ export function LettersTab({ ctx }: { ctx: CaseCtx }) {
           <ul className="mb-3 space-y-2">
             {replies.map(r => (
               <li key={r.id} className="flex items-center justify-between gap-2">
-                <span className="min-w-0 truncate" title={r.original_name}>{r.original_name} <span className="text-sm text-slate-500">• {fmtDate(r.created_at)}</span></span>
+                <span className="min-w-0 truncate" title={r.original_name}>{r.original_name} <span className="text-sm text-slate-500">• {fmtDate(r.created_at)}</span> <RepoBadge f={r} /></span>
                 <DownloadBtn f={r} label="डाउनलोड" className="btn-ghost shrink-0 px-3" />
               </li>
             ))}

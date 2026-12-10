@@ -25,8 +25,15 @@ export interface QueryRef {
 }
 export interface CollRef extends QueryRef { doc(id?: string): DocRef }
 export interface Db { doc(path: string): DocRef; collection(path: string): CollRef }
+export interface AssetInfo { id: string; url: string; contentType: string; sizeBytes: number; createdAt: string }
+export interface AssetUsage { files: number; bytes: number; maxFiles: number; maxBytes: number }
+export interface AssetErr { code?: string; message?: string }
 export interface Assets {
   upload(blob: Blob, o?: { type?: string }): Promise<{ id: string; url: string; sizeBytes: number; contentType: string }>;
+  /** Housekeeping read (assets.d.ts 0.2.109): the assets this viewer may list, oldest first, + the artifact's usage. */
+  list(): Promise<{ assets: AssetInfo[]; usage: AssetUsage }>;
+  /** IRREVERSIBLE: only inside a deliberate user action, after the db rows holding the id are rewritten. */
+  delete(ref: string): Promise<{ deleted: boolean }>;
 }
 export interface Downloads { save(r: { filename: string; data: Blob | string | ArrayBuffer }): Promise<{ status: string }> }
 export interface McpErr { code?: string; message?: string; retryable?: boolean }

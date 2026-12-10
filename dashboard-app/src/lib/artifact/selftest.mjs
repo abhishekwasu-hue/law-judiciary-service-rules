@@ -14,7 +14,7 @@ const out = join(mkdtempSync(join(tmpdir(), 'artifact-selftest-')), 'bundle.mjs'
 const entry = `
 export { sb } from ${JSON.stringify(join(here, '../supabase.ts'))};
 export { api, uploadFile, fileBytes, fileUrl, downloadFile, ApiError, humanError } from ${JSON.stringify(join(here, '../api.ts'))};
-export { searchDocs, fireFailText, artifactSaveFile } from ${JSON.stringify(join(here, 'api.ts'))};
+export { searchDocs, fireFailText, artifactSaveFile, getFetching } from ${JSON.stringify(join(here, 'api.ts'))};
 `;
 await build({
   stdin: { contents: entry, resolveDir: here, loader: 'ts' },
@@ -50,7 +50,15 @@ function docRef(path) {
       if (l && l.holder !== holder && l.until > now) return { acquired: false };
       leases.set(path, { holder, until: now + ttlMs }); return { acquired: true };
     },
-    onSnapshot: () => () => {},
+    onSnapshot(next) {
+      const emit = () => next(snapOf(path, store.get(path)));
+      const coll = collOf(path);
+      const fn = () => setTimeout(emit, 0);
+      if (!listeners.has(coll)) listeners.set(coll, new Set());
+      listeners.get(coll).add(fn);
+      setTimeout(emit, 0);
+      return () => listeners.get(coll).delete(fn);
+    },
   };
 }
 const cmpV = (a, b) => (typeof a === 'number' && typeof b === 'number' ? a - b : String(a) < String(b) ? -1 : String(a) > String(b) ? 1 : 0);
@@ -103,9 +111,20 @@ let saves = [];
 let saveReject = null;
 // the viewer: mutable so a fresh bundle (fresh module state) sees another person
 const who = { id: 'u-owner', name: 'Abhi', email: 'abhi@example.org', isOwner: true, canWrite: true };
+let assetMax = 1e12;                 // fake asset quota (bytes)
+const assetDeletes = [];
+const usedBytes = () => [...blobs.values()].reduce((a, b) => a + b.bytes.length, 0);
 const caps = {
   db: { doc: docRef, collection: collRef },
-  assets: { upload: async (blob, o) => { const id = (++assetN).toString(16).padStart(32, '0'); blobs.set(id, { bytes: new Uint8Array(await blob.arrayBuffer()), type: o?.type || blob.type }); return { id, url: `/_blob/${id}`, sizeBytes: blob.size, contentType: o?.type }; } },
+  assets: {
+    upload: async (blob, o) => {
+      if (usedBytes() + blob.size > assetMax) throw { code: 'quota_or_state', message: 'quota' };
+      const id = (++assetN).toString(16).padStart(32, '0'); blobs.set(id, { bytes: new Uint8Array(await blob.arrayBuffer()), type: o?.type || blob.type, at: new Date().toISOString() }); return { id, url: `/_blob/${id}`, sizeBytes: blob.size, contentType: o?.type };
+    },
+    list: async () => ({ assets: [...blobs.entries()].map(([id, b]) => ({ id, url: `/_blob/${id}`, contentType: b.type, sizeBytes: b.bytes.length, createdAt: b.at || '' })),
+      usage: { files: blobs.size, bytes: usedBytes(), maxFiles: 1000, maxBytes: assetMax } }),
+    delete: async id => { assetDeletes.push(id); writes.push(`asset:${id}`); return { deleted: blobs.delete(id) }; },
+  },
   downloads: { save: async r => { if (saveReject) throw saveReject; saves.push(r); return { status: 'saved' }; } },
   mcp: { callTool: async (server, tool, input) => { mcpCalls.push({ server, tool, input }); if (mcpReject) throw mcpReject; return { payload: { ok: true } }; } },
   user: {
@@ -131,7 +150,7 @@ let copyN = 0;
 const freshLayer = async () => { const p = out.replace(/bundle\.mjs$/, `bundle${++copyN}.mjs`); copyFileSync(out, p); return import(p); };
 
 const L = await import(out);
-const { sb, api, uploadFile, fileBytes, fileUrl, downloadFile, ApiError, humanError, searchDocs, fireFailText, artifactSaveFile } = L;
+const { sb, api, uploadFile, fileBytes, fileUrl, downloadFile, ApiError, humanError, searchDocs, fireFailText, artifactSaveFile, getFetching } = L;
 let n = 0;
 const t = async (name, fn) => { await fn(); n++; console.log('ok', name); };
 const rejects = async (p, status, error) => {
@@ -564,6 +583,128 @@ await t('कार्यालयीन काम: office task — xlsx/template
   const c2 = await api('/api/cases', { body: { subject: 'फक्त उत्तर', work_type: 'office' } });
   const r2 = await api('/api/run', { body: { case_id: c2.id, instructions: 'एकूण किती?' } });
   assert.deepEqual(store.get(`runs/${r2.id}`).outputs, []);
+});
+
+
+// ---------- archive: repo = archive, page assets = cache ----------
+const pdfOf = n => new Uint8Array([...Buffer.from('%PDF-1.4\n'), ...new Uint8Array(n).fill(3)]);
+const archive = id => { const r = store.get(`case_files/${id}`); store.set(`case_files/${id}`, { ...r, repo_path: `cases/desk-${r.case_id}/files/${id}__x.pdf`, repo_parts: null, repo_sha256: 'ab'.repeat(32), repo_size: r.size_bytes, archived_at: new Date().toISOString() }); };
+const tick = ms => new Promise(r => setTimeout(r, ms));
+
+await t('archive: storage usage + free space evicts archived rows oldest first (row first, then delete), skips busy cases, logs file_evicted', async () => {
+  for (const r of [...store.values()]) if (r && (r.state === 'queued' || r.state === 'running')) r.state = 'done'; // no busy case yet
+  const a = await uploadFile(caseId, 'extra_doc', new File([pdfOf(4000)], 'जुनी.pdf'));
+  const b = await uploadFile(caseId, 'extra_doc', new File([pdfOf(4000)], 'नवी.pdf'));
+  const c = await uploadFile(4, 'extra_doc', new File([pdfOf(4000)], 'चालू.pdf'));
+  const keep = await uploadFile(caseId, 'extra_doc', new File([pdfOf(4000)], 'अजून-रेपोत-नाही.pdf'));
+  archive(a.id); archive(b.id); archive(c.id);
+  store.set(`case_files/${a.id}`, { ...store.get(`case_files/${a.id}`), created_at: '2026-01-01T00:00:00.000Z' });
+  store.set(`case_files/${b.id}`, { ...store.get(`case_files/${b.id}`), created_at: '2026-06-01T00:00:00.000Z' });
+  store.set('runs/9001', { id: 9001, case_id: 4, state: 'running', created_at: new Date().toISOString() });
+  assetMax = usedBytes() + 1000;
+  const u = await api('/api/storage');
+  assert.ok(u.pct > 99 && u.maxBytes === assetMax);
+  const oldA = store.get(`case_files/${a.id}`).asset_id;
+  const n0 = assetDeletes.length;
+  // target: only a few KB above 60 % — the oldest archived row of a non-busy case goes first, one is enough
+  assetMax = Math.ceil((usedBytes() - 4000) / 0.6) + 10;
+  const r = await api('/api/storage/free', { method: 'POST', body: {} });
+  assert.equal(r.evicted, 1);
+  assert.ok(r.freed_bytes >= 4000);
+  const ra = store.get(`case_files/${a.id}`);
+  assert.deepEqual([ra.asset_id, ra.asset_parts, ra.storage_path], [null, null, `repo:cases/desk-${caseId}/files/${a.id}__x.pdf`]);
+  assert.ok(ra.evicted_at);
+  assert.deepEqual(assetDeletes.slice(n0), [oldA]);
+  assert.ok(writes.lastIndexOf(`case_files/${a.id}`) >= 0 && writes.lastIndexOf(`case_files/${a.id}`) < writes.indexOf(`asset:${oldA}`), 'row update before the asset delete');
+  assert.ok(store.get(`case_files/${b.id}`).asset_id && store.get(`case_files/${keep.id}`).asset_id);
+  const ev = [...store.entries()].filter(([p, v]) => p.startsWith('activity/') && v.action === 'file_evicted');
+  assert.equal(ev.length, 1);
+  assert.deepEqual(ev[0][1].detail, { file_id: a.id, bytes: 4009 });
+  assert.equal(Number(ev[0][0].split('/')[1]) % 2, 0);
+  // the busy case's row and the unarchived row stay
+  assetMax = Math.floor((usedBytes() - 8000) / 0.6); // needs two more rows: b goes, c (busy case) is skipped
+  const r2 = await api('/api/storage/free', { method: 'POST', body: {} });
+  assert.equal(r2.evicted, 1);
+  assert.equal(store.get(`case_files/${b.id}`).storage_path.startsWith('repo:'), true);
+  assert.ok(store.get(`case_files/${c.id}`).asset_id, 'busy case kept');
+  assert.ok(store.get(`case_files/${keep.id}`).asset_id, 'unarchived kept');
+  assert.ok(r2.skipped_busy >= 1);
+  assetMax = 1e12;
+  store.get('runs/9001').state = 'done';
+  globalThis.__evicted = [a.id, b.id];
+});
+
+await t('archive: opening a repo-only file writes file_requests pending, fires, waits for the worker restore, then returns the bytes', async () => {
+  const [a] = globalThis.__evicted;
+  const n0 = mcpCalls.length;
+  const p = fileBytes(a);
+  await tick(30);
+  const req = store.get(`file_requests/${a}`);
+  assert.deepEqual([req.file_id, req.case_id, req.state, req.done_at, req.reason], [a, caseId, 'pending', null, null]);
+  assert.ok(req.requested_at && req.requested_by === 'u-owner');
+  assert.equal(mcpCalls.length, n0 + 1);
+  assert.deepEqual(getFetching().map(x => x.id), [a]);
+  // a second open while waiting shares the same request (no second firing)
+  const p2 = fileUrl(a);
+  await tick(10);
+  assert.equal(mcpCalls.length, n0 + 1);
+  // the worker restores: new asset + ONE batch {row update, request done}
+  const bytes = pdfOf(4000);
+  const up = await caps.assets.upload(new Blob([bytes]), { type: 'application/pdf' });
+  store.set(`case_files/${a}`, { ...store.get(`case_files/${a}`), asset_id: up.id, storage_path: `asset:${up.id}`, cached_at: new Date().toISOString(), evicted_at: null });
+  store.set(`file_requests/${a}`, { ...store.get(`file_requests/${a}`), state: 'done', done_at: new Date().toISOString() });
+  notify('case_files'); notify('file_requests');
+  const got = await p;
+  assert.ok(Buffer.from(new Uint8Array(got.data)).equals(Buffer.from(bytes)));
+  assert.equal((await p2).url, `/_blob/${up.id}`);
+  assert.deepEqual(getFetching(), []);
+});
+
+await t('archive: a failed restore surfaces its Marathi reason; a plain missing pointer stays 404', async () => {
+  const [, b] = globalThis.__evicted;
+  store.set(`file_requests/${b}`, { file_id: b, case_id: caseId, state: 'done', requested_at: 'x', requested_by: 'u-owner', done_at: 'y', reason: null });
+  const p = fileBytes(b).catch(x => x);
+  await tick(30);
+  assert.equal(store.get(`file_requests/${b}`).state, 'pending');
+  store.set(`file_requests/${b}`, { ...store.get(`file_requests/${b}`), state: 'failed', reason: 'फाइल रेपोमध्ये मिळाली नाही — कृपया मालकांना कळवावे.' });
+  notify('file_requests');
+  const e = await p;
+  assert.equal(e.status, 502);
+  assert.equal(e.message, 'fetch_failed');
+  assert.match(humanError(e, false), /रेपोमध्ये मिळाली नाही/);
+  store.set('case_files/1003', { id: 1003, case_id: caseId, kind: 'extra_doc', original_name: 'x.pdf', storage_path: 'asset-parts:0', version: 1 });
+  await rejects(fileBytes(1003), 404, 'sign 404');
+});
+
+await t('archive: upload refused for quota frees archived files and retries once; nothing evictable -> 507 Marathi, own parts deleted', async () => {
+  const z = await uploadFile(caseId, 'extra_doc', new File([pdfOf(6000)], 'जागा.pdf'));
+  archive(z.id);
+  const onPage = () => [...store.values()].filter(v => v && v.repo_sha256 && v.asset_id).length;
+  assert.equal(onPage(), 3); // c, the restored a, z
+  assetMax = usedBytes() + 500; // the next 5000-byte file fits only after two archived rows go
+  const ev0 = [...store.values()].filter(v => v?.action === 'file_evicted').length;
+  const f = await uploadFile(caseId, 'extra_doc', new File([pdfOf(5000)], 'नवीन.pdf'));
+  assert.ok(store.get(`case_files/${f.id}`).asset_id);
+  assert.equal([...store.values()].filter(v => v?.action === 'file_evicted').length, ev0 + 2);
+  assert.equal(onPage(), 1);
+  for (const v of store.values()) if (v && v.repo_sha256 && v.asset_id) { store.set(`case_files/${v.id}`, { ...v, repo_sha256: null }); } // nothing evictable below
+  // no archived file left on the page: a big docx (2 parts) fails on its 2nd part -> 507, the 1st part deleted
+  assetMax = usedBytes() + 19_300_000; // part 1 (19.2 MB of base64) fits, part 2 does not
+  const big = new Uint8Array(15_000_000); big.set([0x50, 0x4B, 0x03, 0x04]);
+  const before = new Set(blobs.keys()), d0 = assetDeletes.length;
+  const e = await rejects(uploadFile(caseId, 'extra_doc', new File([big], 'मोठी.docx')), 507, 'storage_full');
+  assert.match(humanError(e, false), /जागा मोकळी करा/);
+  assert.deepEqual([...blobs.keys()].filter(k => !before.has(k)), []);
+  assert.equal(assetDeletes.slice(d0).filter(id => !before.has(id)).length, 1); // its own part 1
+  assetMax = 1e12;
+});
+
+await t('GR: a done request whose file is gone is re-opened as pending', async () => {
+  store.set('gr_requests/k2', { key: 'k2', status: 'done', at: 'x', done_at: 'y' });
+  const r = await api('/api/gr/request', { body: { key: 'k2' } });
+  assert.equal(r.status, 'pending');
+  assert.equal(store.get('gr_requests/k2').status, 'pending');
+  assert.equal(store.get('gr_requests/k2').reopened_from, 'done');
 });
 
 console.log(`ALL ${n} PASSED`);
