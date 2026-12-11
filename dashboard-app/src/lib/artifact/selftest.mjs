@@ -676,17 +676,18 @@ await t('archive: a failed restore surfaces its Marathi reason; a plain missing 
   await rejects(fileBytes(1003), 404, 'sign 404');
 });
 
-await t('archive: upload refused for quota frees archived files and retries once; nothing evictable -> 507 Marathi, own parts deleted', async () => {
+await t('archive: upload refused for quota frees the biggest archived file first and retries once; nothing evictable -> 507 Marathi, own parts deleted', async () => {
   const z = await uploadFile(caseId, 'extra_doc', new File([pdfOf(6000)], 'जागा.pdf'));
   archive(z.id);
   const onPage = () => [...store.values()].filter(v => v && v.repo_sha256 && v.asset_id).length;
   assert.equal(onPage(), 3); // c, the restored a, z
-  assetMax = usedBytes() + 500; // the next 5000-byte file fits only after two archived rows go
+  assetMax = usedBytes() + 500; // the next 5000-byte file fits once the biggest archived row (z, 6000) goes
   const ev0 = [...store.values()].filter(v => v?.action === 'file_evicted').length;
   const f = await uploadFile(caseId, 'extra_doc', new File([pdfOf(5000)], 'नवीन.pdf'));
   assert.ok(store.get(`case_files/${f.id}`).asset_id);
-  assert.equal([...store.values()].filter(v => v?.action === 'file_evicted').length, ev0 + 2);
-  assert.equal(onPage(), 1);
+  assert.equal([...store.values()].filter(v => v?.action === 'file_evicted').length, ev0 + 1);
+  assert.equal(onPage(), 2);
+  assert.ok(store.get(`case_files/${z.id}`).storage_path.startsWith('repo:'), 'biggest first');
   for (const v of store.values()) if (v && v.repo_sha256 && v.asset_id) { store.set(`case_files/${v.id}`, { ...v, repo_sha256: null }); } // nothing evictable below
   // no archived file left on the page: a big docx (2 parts) fails on its 2nd part -> 507, the 1st part deleted
   assetMax = usedBytes() + 19_300_000; // part 1 (19.2 MB of base64) fits, part 2 does not

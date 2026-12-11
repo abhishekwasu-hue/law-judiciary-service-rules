@@ -217,7 +217,12 @@ function MoreMenu({ isOwner, onProfile, onEdit, onLogout, storage }: { isOwner: 
       </button>
       {open && (
         <div ref={menu} id="more-menu" role="menu" aria-label="अधिक पर्याय" className="card absolute right-0 top-full z-40 mt-1 w-56 overflow-hidden py-1">
-          {storage && <StorageMeter u={storage} className="border-b border-slate-200 px-4 pb-2 pt-1 dark:border-navy-800" />}
+          {storage && (
+            <div className="border-b border-slate-200 px-4 pb-2 pt-1 dark:border-navy-800">
+              <StorageMeter u={storage} />
+              {storage.pct >= 60 && <FreeSpaceButton className="btn-ghost mt-1 w-full justify-start" />}
+            </div>
+          )}
           <button role="menuitem" className={item} onClick={() => { setOpen(false); onEdit(); }}>
             <span aria-hidden="true">✏️</span> मसुद्यात सुधारणा
           </button>

@@ -590,7 +590,7 @@ export async function getStorageUsage(): Promise<{ bytes: number; maxBytes: numb
 export interface Freed { freed_bytes: number; evicted: number; skipped_busy: number; usage: Awaited<ReturnType<typeof getStorageUsage>> }
 let freeing: Promise<Freed> | null = null;
 /** Only from a deliberate user action (the "जागा मोकळी करा" button, or an upload refused for quota) — never on load.
- *  Evicts archived rows (repo_sha256 set), oldest cached_at / created_at first, skipping cases with a queued / running
+ *  Evicts archived rows (repo_sha256 set), biggest first (restored in the last 24 h last, ties oldest), skipping cases with a queued / running
  *  run, until usage ≤ targetRatio (bytes and files), or — with needBytes — until that much fits. Per row: the row update
  *  FIRST (pointer → "repo:<path>"), then assets.delete of each old id, then activity file_evicted {file_id, bytes}. */
 export function freeSpace(o: { needBytes?: number; needFiles?: number; targetRatio?: number } = {}): Promise<Freed> {
@@ -609,8 +609,13 @@ async function freeSpaceRun({ needBytes, needFiles = 1, targetRatio = FREE_TARGE
   const out: Freed = { freed_bytes: 0, evicted: 0, skipped_busy: 0, usage: null };
   if (!enough()) {
     const busy = new Set((await listRows('runs')).filter(r => r.state === 'queued' || r.state === 'running').map(r => Number(r.case_id)));
+    // Biggest stored files first (a press frees most space in its first seconds, Abhi 11.12.2026), files brought back
+    // from the repo in the last 24 h last, ties oldest first.
     const when = (r: Row) => String(r.cached_at || r.created_at || '');
-    const rows = (await listRows('case_files')).filter(r => r.repo_sha256 && pointer(r)).sort((a, b) => when(a).localeCompare(when(b)));
+    const stored = (r: Row) => { const p = pointer(r); return p ? (p.parts || [p.id!]).reduce((s, id) => s + (size.get(id) ?? 0), 0) : 0; };
+    const fresh = (r: Row) => (r.cached_at && Date.now() - Date.parse(String(r.cached_at)) < 864e5 ? 1 : 0);
+    const rows = (await listRows('case_files')).filter(r => r.repo_sha256 && pointer(r))
+      .sort((a, b) => fresh(a) - fresh(b) || stored(b) - stored(a) || when(a).localeCompare(when(b)));
     const db = await needDb();
     for (const r0 of rows) {
       if (enough()) break;

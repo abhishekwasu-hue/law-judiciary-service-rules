@@ -81,7 +81,7 @@ under `meta/` for ids (`meta` is owner-only).
   `storage_path: "repo:<repo_path | repo_parts[0]>"`, `evicted_at`.
 * Evict — PAGE only, in a deliberate user action (the sidebar / banner button "🧹 जागा मोकळी करा", or an upload refused
   for quota), never on load; the worker never deletes assets. Only rows with `repo_sha256`; rows of a case with a
-  `queued` / `running` run are skipped; oldest `cached_at` / `created_at` first; until usage ≤ 60 % of bytes and files (or,
+  `queued` / `running` run are skipped; biggest stored files first (files brought back in the last 24 h last, ties oldest first; Abhi 11.12.2026); until usage ≤ 60 % of bytes and files (or,
   for an upload, until the file fits). Per row: field update FIRST `{asset_id: null, asset_parts: null, storage_path:
   "repo:…", evicted_at}`, then `assets.delete` of each old id, then `activity` `file_evicted {file_id, bytes}` (page id =
   even). `meta/gr_library` and `meta/register_index` assets and `gr_files` are never evicted.
