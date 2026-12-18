@@ -1,0 +1,37 @@
+[
+ {
+  "page": 221,
+  "mode": "ocr",
+  "y0": 555,
+  "y1": 606,
+  "lang": "mar+eng"
+ },
+ {
+  "page": 222,
+  "mode": "ocr",
+  "y0": 92,
+  "y1": 120,
+  "lang": "mar+eng"
+ },
+ {
+  "page": 223,
+  "mode": "ocr",
+  "y0": 175,
+  "y1": 247,
+  "lang": "mar+eng"
+ },
+ {
+  "page": 223,
+  "mode": "ocr",
+  "y0": 270,
+  "y1": 447,
+  "lang": "mar+eng"
+ },
+ {
+  "page": 226,
+  "mode": "ocr",
+  "y0": 240,
+  "y1": 320,
+  "lang": "mar+eng"
+ }
+]
