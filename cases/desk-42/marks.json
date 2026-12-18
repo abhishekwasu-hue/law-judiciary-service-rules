@@ -1,0 +1,44 @@
+[
+ {
+  "page": 180,
+  "mode": "ocr",
+  "y0": 495,
+  "y1": 604,
+  "lang": "mar+eng"
+ },
+ {
+  "page": 181,
+  "mode": "ocr",
+  "y0": 90,
+  "y1": 121,
+  "lang": "mar+eng"
+ },
+ {
+  "page": 181,
+  "mode": "ocr",
+  "y0": 492,
+  "y1": 525,
+  "lang": "mar+eng"
+ },
+ {
+  "page": 181,
+  "mode": "ocr",
+  "y0": 541,
+  "y1": 576,
+  "lang": "mar+eng"
+ },
+ {
+  "page": 182,
+  "mode": "ocr",
+  "y0": 175,
+  "y1": 248,
+  "lang": "mar+eng"
+ },
+ {
+  "page": 182,
+  "mode": "ocr",
+  "y0": 268,
+  "y1": 448,
+  "lang": "mar+eng"
+ }
+]

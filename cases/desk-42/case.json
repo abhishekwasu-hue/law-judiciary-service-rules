@@ -1,0 +1,14 @@
+{
+ "case_id": "desk-42",
+ "prefix": "CR152_2026",
+ "package_name": "WP 10237 OF 2026.pdf",
+ "proposal_pages": 172,
+ "files": [
+  "spec.json",
+  "study.json",
+  "enclosures.json",
+  "marks.json",
+  "proposal.pdf"
+ ],
+ "saved_at": "2026-12-18 10:35"
+}
