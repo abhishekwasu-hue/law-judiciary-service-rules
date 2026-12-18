@@ -1,0 +1,60 @@
+{
+ "proposal_parts": [
+  {
+   "path": "cases/desk-38/src/wpn 13023 2026 manjusha s bharadkar vs state of mah.pdf",
+   "label": "वित्त विभागाचे पत्र दि. 06.11.2026 व सोबतची कागदपत्रे"
+  }
+ ],
+ "enclosures": [
+  {
+   "path": "pdf/law-judiciary/grs/GR_201702281752472812_Directions_General_Judicial_Principle_in_service_matters.pdf",
+   "pages": "",
+   "label": "विधि व न्याय विभाग शासन परिपत्रक दि. 28.02.2017",
+   "marks": [
+    {
+     "page": 2,
+     "text": "Normal rule is that when a particular set of employees is"
+    }
+   ]
+  },
+  {
+   "path": "cases/desk-38/src/20111226143055001.pdf",
+   "pages": "",
+   "label": "वित्त विभाग शासन निर्णय दि. 26.12.2011",
+   "marks": []
+  },
+  {
+   "path": "pdf/05-notional-increment-30-june-retirees/202306281613358905.pdf",
+   "pages": "",
+   "label": "वित्त विभाग शासन परिपत्रक दि. 28.06.2023",
+   "marks": [
+    {
+     "page": 3,
+     "text": "जे राज्य शासकीय कर्मचारी दि.30 जून रोजी सेवादनवृत्त झाले आहेत व ज्याांनी र्ागील 12"
+    },
+    {
+     "page": 3,
+     "text": "र्दहन्याांची अहमताकारी सेवा केलेली आहे अशा सवम सेवादनवृत्त कर्मचाऱ्याांना दि.01 जुलै रोजीची काल्पदनक"
+    },
+    {
+     "page": 3,
+     "text": "(Notional) वेतनावाढ दवचारात घेऊन, त्याांचे सेवादनवृत्तीवेतन सुधारीत करण्यासाठी सांबांदधत कायालयाांकडे"
+    },
+    {
+     "page": 3,
+     "text": "अजम करण्याबाबत सवम सांबांदधत सेवादनवृत्ताांना आवाहन करण्याबाबत, सवम र्ांत्रालयीन प्रशासकीय दवभागाांनी"
+    },
+    {
+     "page": 3,
+     "text": "त्याांच्या अदधनस्त कायालयातील दवभागप्रर्ुखाांना कळवावे."
+    }
+   ]
+  },
+  {
+   "path": "pdf/law-judiciary/litigation-law-officers/Maharashtra_Law_Officers_Rules_1984_and_Rules_for_Conduct_of_Legal_Affairs_1984.pdf",
+   "pages": "1,74,75",
+   "label": "विधीविषयक कामकाज चालविण्याचे नियम, 1984 (नियम 60)",
+   "marks": []
+  }
+ ]
+}
