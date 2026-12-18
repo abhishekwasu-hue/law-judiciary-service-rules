@@ -1,0 +1,28 @@
+{
+ "proposal_parts": [
+  {
+   "path": "/tmp/case/in/extra_doc/wpn 12046 2026  shree popat r jadhav vs state of mh.pdf",
+   "label": "अतिरिक्त कागदपत्र (निर्देशपत्र प्र.क्र.146/2026 व वित्त विभागाची पत्रे)"
+  }
+ ],
+ "enclosures": [
+  {
+   "path": "/tmp/r52/gr/20111226143055001.pdf",
+   "pages": "",
+   "label": "वित्त विभाग शा.नि. क्र. वेतन-1010/प्र.क्र.38/सेवा-3, दि. 26.12.2011",
+   "marks": []
+  },
+  {
+   "path": "pdf/law-judiciary/grs/GR_201702281752472812_Directions_General_Judicial_Principle_in_service_matters.pdf",
+   "pages": "",
+   "label": "विधि व न्याय विभाग शासन परिपत्रक क्र. 681-2016/Misc./E, दि. 28.02.2017",
+   "marks": []
+  },
+  {
+   "path": "pdf/02-mcs-revised-pay-rules-2009/20250128285560749.pdf",
+   "pages": "",
+   "label": "वित्त विभाग शासन परिपत्रक क्र. वेपुर 1209/प्र.क्र.69/सेवा-9, दि. 29.04.2009",
+   "marks": []
+  }
+ ]
+}

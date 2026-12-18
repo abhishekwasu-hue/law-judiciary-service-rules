@@ -1,0 +1,14 @@
+{
+ "case_id": "desk-40",
+ "prefix": "CR146_2026",
+ "package_name": "WP.NO. 12046 OF 2026 LETTER DTD 10.09.2026_0001.pdf",
+ "proposal_pages": 164,
+ "files": [
+  "spec.json",
+  "study.json",
+  "enclosures.json",
+  "marks.json",
+  "proposal.pdf"
+ ],
+ "saved_at": "2026-12-18 09:20"
+}
