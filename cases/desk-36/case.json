@@ -2,7 +2,7 @@
  "case_id": "desk-36",
  "prefix": "CR148_2026",
  "package_name": "wpn 8740 2026 ashok m khadekar vs state of mh with writ petition.pdf",
- "proposal_pages": 219,
+ "proposal_pages": null,
  "files": [
   "spec.json",
   "study.json",
@@ -10,5 +10,5 @@
   "marks.json",
   "proposal.pdf"
  ],
- "saved_at": "2026-12-18 10:41"
+ "saved_at": "2026-12-21 07:20"
 }
