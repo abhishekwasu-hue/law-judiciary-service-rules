@@ -63,6 +63,74 @@ FONT = "DVOT-SurekhMR"
 T = os.path.join(os.path.dirname(os.path.abspath(__file__)), "templates")
 NOTE_T, LET_T = os.path.join(T, "NOTE_TEMPLATE.docx"), os.path.join(T, "LETTER_TEMPLATE.docx")
 
+
+# INSTRUCTIONS §4.54 (Abhi 22.12.2026): one digit script per statement in the note and the letter(s) — Marathi text gets
+# Marathi digits (०-९), an English stretch (font_rule.segments; a “…” quote / bracket with no Devanagari; a number that
+# leads into an English token, e.g. "6863 Civil/7620/2026") keeps English digits. Done on the saved .docx after the
+# font rule, paragraph by paragraph (body, tables, headers, footers). Parawise / affidavit / orders / Study: untouched.
+_DEV_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
+_QUOTE_RE = re.compile(r"“[^”]*”|\([^()]*\)")
+_LEAD_NUM_RE = re.compile(r"[0-9][0-9/.\-]* ?$")
+
+
+def english_spans(text):
+    """Character indices of `text` that belong to an English statement (keep English digits)."""
+    import font_rule
+    keep = set()
+    if not font_rule.deva(text):
+        return set(range(len(text)))
+    for m in _QUOTE_RE.finditer(text):
+        if not font_rule.deva(m.group(0)) and font_rule.LATIN_RE.search(m.group(0)):
+            keep.update(range(m.start(), m.end()))
+    i = 0
+    for piece, eng in font_rule.segments(text):
+        if eng:
+            keep.update(range(i, i + len(piece)))
+            lead = _LEAD_NUM_RE.search(text[:i])
+            if lead:
+                keep.update(range(lead.start(), i))
+        i += len(piece)
+    return keep
+
+
+def marathi_digits_docx(path):
+    """Rewrite the saved .docx in place per §4.54; returns the number of digits converted."""
+    if os.environ.get("LJ_ASCII_DIGITS") == "1":   # tests/conftest.py: layout tests read ASCII digits
+        return 0
+    import zipfile, tempfile, shutil
+    from lxml import etree
+    W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+    parts = re.compile(r"word/(document|header\d*|footer\d*)\.xml")
+    total = 0
+    fd, tmp = tempfile.mkstemp(suffix=".docx", dir=os.path.dirname(os.path.abspath(path))); os.close(fd)
+    try:
+        with zipfile.ZipFile(path) as zin, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+            for it in zin.infolist():
+                data = zin.read(it.filename)
+                if parts.fullmatch(it.filename):
+                    root = etree.fromstring(data); n = 0
+                    for p in root.iter(W + "p"):
+                        ts = [t for t in p.iter(W + "t")]
+                        text = "".join(t.text or "" for t in ts)
+                        if not re.search(r"[0-9]", text):
+                            continue
+                        keep = english_spans(text); pos = 0
+                        for t in ts:
+                            s = t.text or ""
+                            new = "".join(c.translate(_DEV_DIGITS) if (c.isascii() and c.isdigit() and pos + k not in keep)
+                                          else c for k, c in enumerate(s))
+                            n += sum(1 for a, b in zip(s, new) if a != b)
+                            t.text = new; pos += len(s)
+                    if n:
+                        total += n
+                        data = etree.tostring(root, xml_declaration=True, encoding="UTF-8", standalone=True)
+                zout.writestr(it, data)
+        shutil.move(tmp, path)
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
+    return total
+
 def setfont(run):
     rpr = run._element.get_or_add_rPr(); rf = rpr.get_or_add_rFonts()
     for a in ("w:ascii", "w:hAnsi", "w:cs", "w:eastAsia"): rf.set(qn(a), FONT)
@@ -114,6 +182,7 @@ def add(body, sect, proto, doc, text, bold=None, left=None, first=None):
 
 
 TABLE_PT = 11   # table text size (pt)
+NOTE_PT, NOTE_LINE = 14, 1.5   # §4.54: note text size (pt) and line spacing (multiple)
 CELL_PAD_CM = 0.40   # Word's default left + right cell margins (0.19 cm each) + the border
 _ZERO = set(range(0x0900, 0x0903)) | {0x093A, 0x093C, 0x094D, 0x0962, 0x0963} | set(range(0x0941, 0x0949)) \
     | set(range(0x0951, 0x0958))
@@ -305,6 +374,15 @@ def build_note(spec, out):
             up.paragraph_format.right_indent = Cm(0); up.alignment = 0
     # INSTRUCTIONS §4.52 (Abhi 22.12.2026): the Note_and_Letter holds only the note and the letter(s); the `related`
     # extracts stay in spec.json (lint / verify / extract_check) and in the Study (part 3), never printed here.
+    # INSTRUCTIONS §4.54 (Abhi 22.12.2026): the NOTE only — text 14 pt and line spacing 1.5 (the template's body lines were
+    # 12 pt / 1.33); tables keep TABLE_PT, the signer block keeps its own spacing; letters and other drafts unchanged.
+    from docx.shared import Pt
+    for para in d.paragraphs:
+        for r in para.runs:
+            r.font.size = Pt(NOTE_PT)
+        ls = para.paragraph_format.line_spacing
+        if isinstance(ls, float) and 1.2 < ls < 1.45:
+            para.paragraph_format.line_spacing = NOTE_LINE
     rel = spec.get("related", []) if spec.get("print_related") else []
     if rel:
         # new page via "page break before" on the heading (13.11.2026): a separate break paragraph spilled onto an empty
@@ -320,7 +398,7 @@ def build_note(spec, out):
                 # verify reverses it)
                 src = re.sub(r"\s*\((पृ\.[^()]*?/\s*प\.वि\.)\)\s*$", r", \1", it["source"])
                 add(body, sect, numbered, d, f"\t({src})", left=Cm(0.8))
-    nomirror(d); d.save(out); clean_docx(out, spec.get("doc_author"))
+    nomirror(d); d.save(out); clean_docx(out, spec.get("doc_author")); marathi_digits_docx(out)
 
 def letters_of(spec):
     """The letters of a spec in build order: "letter" (one object), then each of "letters" (list; §4.28)."""
@@ -412,7 +490,7 @@ def build_do_letter(spec, out, L):
     add(body, sect, P[19], d, "")
     for ln in L.get("to") or []:   # addressee: name and designation at the foot, left (12.27)
         line(P[17], ln.strip(), bold=False, left=Cm(0))
-    nomirror(d); d.save(out); clean_docx(out, spec.get("doc_author"))
+    nomirror(d); d.save(out); clean_docx(out, spec.get("doc_author")); marathi_digits_docx(out)
 
 
 # Letter layout (INSTRUCTIONS §4.38, Abhi 06.11.2026), cm from the left margin
@@ -607,7 +685,7 @@ def build_letter(spec, out, L=None):
         p.paragraph_format.tab_stops.add_tab_stop(Cm(COPY_NO))
         p.paragraph_format.keep_together = True
         if k < len(rows) - 1: p.paragraph_format.keep_with_next = True   # the copy list never splits across pages
-    nomirror(d); d.save(out); clean_docx(out, spec.get("doc_author"))
+    nomirror(d); d.save(out); clean_docx(out, spec.get("doc_author")); marathi_digits_docx(out)
 
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1], encoding="utf-8-sig")); od, pre = sys.argv[2], sys.argv[3]

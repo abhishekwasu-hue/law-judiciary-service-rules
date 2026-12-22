@@ -487,6 +487,10 @@ def full_gr_problems(ents, encs, enc_dir):
     return [f"{lab}: पाने {tot} पैकी {got}" for got, tot, lab in seen.values() if got < tot]
 
 
+def qn_w(tag):
+    return "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}" + tag
+
+
 def main(argv):
     argv = list(argv); orig = None; desk_arg = None; meta = None
     set_details(details_arg(argv), "verify_outputs " + " ".join(argv[1:]))   # audit S-F3
@@ -553,6 +557,13 @@ def main(argv):
     fn = os.path.join(out, f"{pre}_Note_and_Letter.docx")
     try:
         NL = docx.Document(fn)
+        # INSTRUCTIONS §4.54 (22.12.2026): the builder prints Marathi digits in Marathi text; the checks below read the
+        # numbers / forms in ASCII digits, so the in-memory copy is read back with ASCII digits (the file is not changed)
+        _a = str.maketrans("०१२३४५६७८९", "0123456789")
+        for part in [NL.element] + [s.header._element for s in NL.sections] + [s.footer._element for s in NL.sections]:
+            for _t in part.iter(qn_w("t")):
+                if _t.text:
+                    _t.text = _t.text.translate(_a)
     except Exception as e:
         check("Note_and_Letter opens", [f"{fn}: {e}"]); NL = None
     if NL is not None:
