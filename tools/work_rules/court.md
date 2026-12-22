@@ -26,4 +26,5 @@ binding rules exactly (pointers, not copies — the rule text is in INSTRUCTIONS
   samples/specs/WP35697_2026_parawise_GP-letter.json (parawise + GP letter: §4.35 joint affidavit); parawise office format
   only: samples/specs/COURT_wp_parawise_example.json. Research and decisions B1–B10: docs/COURT_AND_ORDERS_RESEARCH.md.
 - Tools: tools/build_parawise.py, tools/lint_parawise.py, tools/build_affidavit.py, tools/lint_affidavit.py.
-- Default drafts: parawise + letter (C33 contract; the existing court_notice suggestion logic stays).
+- Default drafts: parawise + letter (C33 contract; the existing court_notice suggestion logic stays). INSTRUCTIONS §4.53
+  (22.12.2026): no final order on record -> parawise + GP vetting letter ALWAYS, ticked or not, any work_type.

@@ -285,7 +285,9 @@ the note and the package PDF are ALWAYS made.
     or `orders` with one item); build_order.py writes ONE `<PREFIX>_Order_Draft.docx`, each order on a new page. Ticked
     without Finance/GAD concurrence (or the decision) on record -> still drafted (unknown references "____") + warning
     "पडताळणी अपूर्ण — शासन निर्णय: वित्त/सा.प्र.वि. सहमती अभिलेखावर नाही (B7)".
-  - parawise -> spec `parawise` (court mode below; build_parawise.py).
+  - parawise -> spec `parawise` (court mode below; build_parawise.py). INSTRUCTIONS §4.53 (22.12.2026): a writ petition
+    (O.A. / contempt / SLP) with no final court order on record gets `parawise` + the GP/AGP letter forwarding it EVEN
+    WHEN NOT TICKED (any work_type); only `instructions` saying otherwise drops it. List it in `outputs_extra`.
   - do_letter (अर्धशासकीय पत्र) -> a letter with `"kind": "do"` in `letter` / `letters` (mkdocs.py docstring; it goes
     into the same Note_and_Letter). uo_note (अनौपचारिक संदर्भ नोंद) -> note `uo` {to, no, date} (the note goes to that
     department; its last para sends the file there).
@@ -309,7 +311,8 @@ kne, adhisuchna, dhynapan tayar krne". Both live in the SAME spec.json as the no
 (spec format: their docstrings in TOOL_DOCS). `tools/lint_spec.py` lints the `order` / `parawise` keys too (it calls
 tools/lint_order.py / tools/lint_parawise.py); build them in step 6 after build_note_letter, before verify.
 
-**Court mode** (the proposal is a court matter: a notice/letter of a Government Pleader / AGP / सरकारी वकील, the High
+**Court mode** (also for a writ petition proposal filed under another work_type, e.g. service — INSTRUCTIONS §4.53: no final
+order on record -> parawise + GP vetting letter ALWAYS; model samples/specs/WP35697_2026_parawise_GP-letter.json) (the proposal is a court matter: a notice/letter of a Government Pleader / AGP / सरकारी वकील, the High
 Court or MAT about a writ petition (रिट याचिका), O.A. (मूळ अर्ज), contempt (अवमान याचिका), SLP — look for these words
 on the page images):
 - Note (INSTRUCTIONS §4.32, brief [I4.32]; model samples/specs/WP35697_2026_old-pension_finance-opinion.json): para 1 as

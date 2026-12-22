@@ -128,6 +128,7 @@ Copy the structure of the nearest sample in `samples/specs/` and fill your facts
 - **Build:** `python3 tools/build_note_letter.py spec.json <outdir> <PREFIX>`. This writes `<PREFIX>_Note_and_Letter.docx` + a PDF preview. LOOK at the preview pages.
 
 ## Step 4b — Court cases and order drafts (02.11.2026; research + decisions B1–B10: docs/COURT_AND_ORDERS_RESEARCH.md)
+- INSTRUCTIONS §4.53 (22.12.2026): a writ petition with no final court order on record (any work_type) ALWAYS gets the `parawise` draft + a letter asking the GP/AGP to examine it and submit the joint affidavit draft, ticked or not; model samples/specs/WP35697_2026_parawise_GP-letter.json.
 Both are optional keys of the same spec.json; engine detail: tools/ENGINE_PROMPT.md "Court cases and order drafts".
 - **Court cases** (GP/AGP/High Court/MAT notice on a writ petition, O.A., contempt, SLP):
   - Note (B9; INSTRUCTIONS §4.32 (०), Abhi 05.11.2026 C3 option अ): para 1 "<सहायक सरकारी वकील, …> यांच्या पृ.N/प.वि. वरील

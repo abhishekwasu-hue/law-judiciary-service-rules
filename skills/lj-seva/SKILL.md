@@ -44,6 +44,7 @@ Abhi (कार्यासन अधिकारी, कार्यासन-6
 - आधी तयार साहित्य: `docs/cards/00-INDEX.md` (मागणी-प्रकाराचे कार्ड), `python3 tools/gr_text.py grep …` (मजकूर-कोश; पान-प्रतिमा फक्त उद्धृत पानाची), `docs/gr_study/` (docs/RULES_DIGEST.md).
 - रेपो: `register/`, `pdf/`, `pdf/gr/INDEX.tsv`, `service-rules/`, `precedent-library/` (unzip, `00-INDEX.docx`), `working-notes/CASE-REGISTER.md`, `medical-bill/` (वैद्यकीय प्रतिपूर्ती — INSTRUCTIONS §8), `सन ... प्रकरणे.zip` (याच कर्मचाऱ्याची / विषयाची नस्ती — पूर्वीचा वित्त अभिप्राय).
 - GR नसेल तर स्वतः मिळवा: archive.org `advancedsearch.php?q=collection:maharashtragr+AND+date:[…]` (सांकेतांकाचे शेवटचे 2 अंक: 12 विधि व न्याय, 05 वित्त); PDF `archive.org/download/in.gov.maharashtra.gr.<code>/<code>.pdf` किंवा `gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/<code>.pdf`; नाहीतर `tools/gr-request.txt` + `python3 tools/gr_request.py` / push. → `pdf/gr/` + `INDEX.tsv`. तरीही नाही → सांकेतांक एका ओळीत विचारा, काम चालू.
+- **रिट याचिका (सेवाविषयक असली तरी) व अभिलेखावर मा. न्यायालयाचा अंतिम आदेश नाही** → INSTRUCTIONS §4.53: परिच्छेदनिहाय अभिप्राय (spec `parawise`, इंग्रजी) + सरकारी वकिलांना "प्रारूप तपासून शासनास सादर करावे" पत्र + त्याप्रमाणे शेवटचा परिच्छेद — टिक केलेले नसले तरी; नमुना `samples/specs/WP35697_2026_parawise_GP-letter.json`; रचना skill lj-nyayalayin §4.
 - न्यायालयीन आदेश फक्त api.sci.gov.in / bombayhighcourt.nic.in (`pdf/sc/`); तृतीय-पक्ष स्रोत नाही (§1.3).
 - उतारे मूळ पान-प्रतिमा पाहून शब्दशः (legacy font चा मजकूर-स्तर बिघडलेला).
 
