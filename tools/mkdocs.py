@@ -303,7 +303,9 @@ def build_note(spec, out):
         for t in ul:
             up = add(body, sect, close, d, t, bold=False, left=Cm(0), first=Cm(0))
             up.paragraph_format.right_indent = Cm(0); up.alignment = 0
-    rel = spec.get("related", [])
+    # INSTRUCTIONS §4.52 (Abhi 22.12.2026): the Note_and_Letter holds only the note and the letter(s); the `related`
+    # extracts stay in spec.json (lint / verify / extract_check) and in the Study (part 3), never printed here.
+    rel = spec.get("related", []) if spec.get("print_related") else []
     if rel:
         # new page via "page break before" on the heading (13.11.2026): a separate break paragraph spilled onto an empty
         # page whenever the note filled its last page (case 6: a blank page 4)

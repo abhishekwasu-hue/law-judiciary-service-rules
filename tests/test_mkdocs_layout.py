@@ -1,6 +1,6 @@
 """Layout of the note built by tools/mkdocs.py: table column widths from content, and the signer chain kept on the page
 of the last body para (live run CR 14/2026: "28.02.19 / 70" split in a 7-column table; signers alone on a new page)."""
-import os, sys, tempfile, shutil, unittest
+import json, os, subprocess, sys, tempfile, shutil, unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -191,3 +191,18 @@ def test_date_column_fits():
     import mkdocs as M
     w = M.col_widths([["अ.क्र.", "तपशील", "दिनांक"], ["1", "सिंधुदुर्ग जिल्हा न्यायालयाच्या आस्थापनेवर कनिष्ठ लिपिक पदावर प्रथम नियुक्ती " * 2, "24.08.2020"]], 15.0)
     assert w[2] >= 2.7, w
+
+
+class RelatedNotPrinted(unittest.TestCase):
+    """INSTRUCTIONS §4.52 (Abhi 22.12.2026): the Note_and_Letter holds only the note and the letter(s)."""
+    def test_default_build_has_no_related_part(self):
+        import glob, docx, tempfile
+        sp = sorted(glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                           "samples", "specs", "*.json")))
+        spec = next(s for s in sp if json.load(open(s, encoding="utf-8")).get("related"))
+        with tempfile.TemporaryDirectory() as d:
+            r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                "tools", "build_note_letter.py"), spec, d, "T52", "--no-lint"], capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            doc = docx.Document(os.path.join(d, "T52_Note_and_Letter.docx"))
+            self.assertFalse(any("संबंधित माहिती" in p.text for p in doc.paragraphs))

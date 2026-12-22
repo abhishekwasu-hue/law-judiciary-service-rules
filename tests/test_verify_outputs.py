@@ -36,7 +36,10 @@ def py(*args):
     return subprocess.run([sys.executable, *args], capture_output=True, text=True, encoding="utf-8", env=ENV)
 
 
-def build_note(spec, outdir):
+def build_note(spec, outdir, legacy_related=True):
+    """legacy_related: print `related` as files made before INSTRUCTIONS §4.52 (22.12.2026) did, so verify's checks of
+    a printed "संबंधित माहिती" part stay covered; the default build no longer prints it."""
+    spec = dict(spec, print_related=True) if legacy_related else spec
     sp = os.path.join(outdir, "_spec.json")
     with open(sp, "w", encoding="utf-8") as f:
         json.dump(spec, f, ensure_ascii=False)
