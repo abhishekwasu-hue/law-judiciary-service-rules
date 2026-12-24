@@ -1,0 +1,130 @@
+{
+ "state": "Jammu & Kashmir (UT)",
+ "state_mr": "जम्मू व काश्मीर (केंद्रशासित प्रदेश)",
+ "matrix_note_mr": "जम्मू व काश्मीर नागरी सेवा (सुधारित वेतन) नियम, 2018 (SRO 193, दि. 24.04.2018) — जम्मू-काश्मीर वेतन मॅट्रिक्स (स्तर व प्रारंभिक वेतन); दुय्यम न्यायालय अनुसूची-अ मधील वेतनश्रेणी या मॅट्रिक्सनुसार स्तरात दर्शविल्या",
+ "rows": [
+  {
+   "post_hc_mr": "कनिष्ठ सहायक",
+   "hc": "स्तर 4 (25,500)",
+   "post_dc_mr": "कनिष्ठ सहायक",
+   "dc": "स्तर 4 (25,500)",
+   "state_emp_mr": "कनिष्ठ सचिवालय सहायक (नागरी सचिवालय) स्तर 4 (25,500)",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC Adv. 02/2025 (Level-4); DC Adv. dt 28.08.2024 (Level-4) and Rules 2016 Schedule A (25500-81100); J&K GAD S.O. 80 dt. 30.03.2026 - J&K Secretariat (Subordinate) Service Recruitment Rules, 2026, Schedule I/II (read online at law.jk.gov.in; the PDF could not be downloaded from here)"
+  },
+  {
+   "post_hc_mr": "वरिष्ठ सहायक",
+   "hc": "स्तर 5 (29,200)",
+   "post_dc_mr": "वरिष्ठ सहायक",
+   "dc": "स्तर 5 (29,200)",
+   "state_emp_mr": "वरिष्ठ सचिवालय सहायक (नागरी सचिवालय) स्तर 5 (29,200)",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC Order 92/2026 (Level-5); DC Order 173/2025 (Level-5) and Schedule A (29200-92300); J&K GAD S.O. 80 dt. 30.03.2026 - J&K Secretariat (Subordinate) Service Recruitment Rules, 2026, Schedule I/II (read online at law.jk.gov.in; the PDF could not be downloaded from here)"
+  },
+  {
+   "post_hc_mr": "कक्ष अधिकारी (सेक्शन ऑफिसर)",
+   "hc": "स्तर 7 (44,900)",
+   "post_dc_mr": "कक्ष अधिकारी (सेक्शन ऑफिसर)",
+   "dc": "स्तर 7 (44,900)",
+   "state_emp_mr": "कक्ष अधिकारी (नागरी सचिवालय) स्तर 7 (44,900)",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC Order 92/2026 (Level-7); DC Order 173/2025 (Level-7) and Schedule A (44900-142400); J&K GAD S.O. 80 dt. 30.03.2026 - J&K Secretariat (Subordinate) Service Recruitment Rules, 2026, Schedule I/II (read online at law.jk.gov.in; the PDF could not be downloaded from here)"
+  },
+  {
+   "post_hc_mr": "लघुटंकलेखक (स्टेनो-टायपिस्ट)",
+   "hc": "स्तर 5 (29,200)",
+   "post_dc_mr": "लघुटंकलेखक (स्टेनो-टायपिस्ट)",
+   "dc": "स्तर 5 (29,200)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC Adv. 02/2025 (Level-5); DC Adv. dt 28.08.2024 (Level-5) and Schedule A (29200-92300)"
+  },
+  {
+   "post_hc_mr": "कनिष्ठ श्रेणी लघुलेखक",
+   "hc": "स्तर 6B (35,600)",
+   "post_dc_mr": "कनिष्ठ श्रेणी लघुलेखक",
+   "dc": "स्तर 6B (35,600)",
+   "state_emp_mr": "कनिष्ठ लघुलेखक (नागरी सचिवालय) स्तर 6B (35,600)",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC Adv. 02/2025 (Level-6B); DC Schedule A 35600-112800 = Level 6B of the J&K pay matrix (SRO 193); J&K GAD S.O. 80 dt. 30.03.2026 - J&K Secretariat (Subordinate) Service Recruitment Rules, 2026, Schedule I/II (read online at law.jk.gov.in; the PDF could not be downloaded from here)"
+  },
+  {
+   "post_hc_mr": "वरिष्ठ श्रेणी लघुलेखक",
+   "hc": "स्तर 7 (44,900)",
+   "post_dc_mr": "स्वीय सहायक तथा वरिष्ठ श्रेणी लघुलेखक (कार्यकारी सहायक)",
+   "dc": "स्तर 7 (44,900)",
+   "state_emp_mr": "वरिष्ठ लघुलेखक (नागरी सचिवालय) स्तर 7 (44,900)",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name (Senior Scale Stenographer); HC Adv. 02/2025 (Level-7); DC Schedule A 44900-142400 = Level 7; J&K GAD S.O. 80 dt. 30.03.2026 - J&K Secretariat (Subordinate) Service Recruitment Rules, 2026, Schedule I/II (read online at law.jk.gov.in; the PDF could not be downloaded from here)"
+  },
+  {
+   "post_hc_mr": "सहायक प्रबंधक-II (असिस्टंट रजिस्ट्रार-II)",
+   "hc": "स्तर 8 (47,600)",
+   "post_dc_mr": "मुख्य प्रशासकीय अधिकारी",
+   "dc": "स्तर 8 (47,600)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (next post above Section Officer in each establishment); HC Order 92/2026 (Level-8); DC Schedule A 47600-151100 = Level 8"
+  },
+  {
+   "post_hc_mr": "वाहनचालक श्रेणी-II",
+   "hc": "स्तर 2 (19,900)",
+   "post_dc_mr": "वाहनचालक श्रेणी-II",
+   "dc": "स्तर 2 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC Notification dt 20.10.2022 (Level-2); DC Adv. 03/2025 (Level-2) and Schedule A (19900-63200)"
+  },
+  {
+   "post_hc_mr": "ग्रंथालय सहायक",
+   "hc": "स्तर 2 (19,900)",
+   "post_dc_mr": "ग्रंथालय सहायक",
+   "dc": "स्तर 2 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC Order dt 01.03.2025 (Level-2); DC Schedule A 19900-63200 = Level 2"
+  },
+  {
+   "post_hc_mr": "डेटा एंट्री ऑपरेटर",
+   "hc": "स्तर 5 (29,200)",
+   "post_dc_mr": "डेटा एंट्री ऑपरेटर",
+   "dc": "स्तर 4 (25,500)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "same post name; HC Adv. 01/2025 (Level-5; advertisement withdrawn by HC Notification 1060 dt 24.03.2025 for re-notification, level unchanged); DC Schedule A S.No.16 25500-81100 = Level 4"
+  },
+  {
+   "post_hc_mr": "संगणक चालक (कॉम्प्युटर ऑपरेटर)",
+   "hc": "स्तर 4 (25,500)",
+   "post_dc_mr": "डेटा एंट्री ऑपरेटर / संगणक चालक (जिल्हा संवर्ग)",
+   "dc": "स्तर 2 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "same post name; HC Adv. 01/2025 (Level-4; withdrawn by Notification 1060 dt 24.03.2025 for re-notification); DC Schedule A S.No.21 19900-63200 = Level 2"
+  }
+ ],
+ "q1": {
+  "answer_mr": "नाही",
+  "basis_mr": "जम्मू व काश्मीर उच्च न्यायालय कर्मचारी (सेवाशर्ती) नियम, 1968 च्या नियम 7 नुसार उच्च न्यायालय कर्मचाऱ्यांचे वेतन शासनाने वेळोवेळी सुधारित केल्याप्रमाणे लागू असून सर्वांसाठी एकच वेतन मॅट्रिक्स (SRO 193/2018) आहे; उच्च न्यायालयातील कनिष्ठ सहायक स्तर 4, वरिष्ठ सहायक स्तर 5, कक्ष अधिकारी स्तर 7, कनिष्ठ/वरिष्ठ लघुलेखक स्तर 6B/7 हे नागरी सचिवालयातील समकक्ष पदांइतकेच आहेत (सा.प्र.वि. S.O. 80, दि. 30.03.2026)."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "उच्च न्यायालयाचे वेतन शासकीय वेतनापेक्षा वाढविलेले नसल्याने दुय्यम न्यायालय कर्मचारी (नियम 2016, अनुसूची-अ, उच्च न्यायालय अधिसूचना क्र. 1094, दि. 02.09.2022) कनिष्ठ सहायक, वरिष्ठ सहायक, कक्ष अधिकारी, लघुलेखक व वाहनचालक या संवर्गांत आधीच उच्च न्यायालयाइतक्याच स्तरावर आहेत; फरक फक्त डेटा एंट्री ऑपरेटर (उ.न्या. स्तर 5 / दु.न्या. स्तर 4) व संगणक चालक (स्तर 4 / स्तर 2) या पदांत आहे."
+ },
+ "sources": [
+  "J&K High Court Staff (Conditions of Service) Rules, 1968 - Rule 7 — https://jkhighcourt.nic.in/high%20court%20staff%20rules%201968.pdf",
+  "HC Advertisement Notice No. 02 of 2025/RR/RC dt. 26.05.2025 (HC posts) — https://jkhighcourt.nic.in/upload/notices/Advertisement%20for%20the%20posts%20in%20different%20categories.pdf",
+  "HC Advertisement Notice No. 01 of 2025/RR/RC dt. 19.03.2025 (HC posts) — https://jkhighcourt.nic.in/upload/notices/adv_01_19032025.pdf",
+  "HC Notification No. 1060 dt. 24.03.2025 (withdrawal of advertised DEO / Computer Operator posts) — https://jkhighcourt.nic.in/upload/notices/noti_1060_24032025.pdf",
+  "HC Order No. 92 of 2026/RG/NG-487(1) dt. 23.01.2026 (HC staff promotions) — https://jkhighcourt.nic.in/upload/orders&cir/order_23012026.pdf",
+  "HC Notification dt. 20.10.2022 (HC Driver-II) — https://jkhighcourt.nic.in/upload/notices/notice_21102022.pdf",
+  "HC Order dt. 01.03.2025 (HC Librarian / Library Assistant) — https://jkhighcourt.nic.in/upload/orders&cir/order_290_01032025.pdf",
+  "HC Notification No. 1094 of 2022/RG/NG-380(1) dt. 02.09.2022 - J&K Ministerial Staff of Subordinate Courts Rules 2016, Schedule A — https://cdnbbsr.s3waas.gov.in/s3ec04b071cfa81605a94ad80cfa2bbc74/uploads/2023/12/2023120923.pdf",
+  "HC Order No. 173 of 2025/Psy dt. 06.02.2025 (District Judiciary promotions) — https://jkhighcourt.nic.in/upload/orders&cir/order_173_06022025.pdf",
+  "HC Advertisement Notification dt. 28.08.2024 (Subordinate Courts: Junior Assistant, Steno-Typist) — https://jkhighcourt.nic.in/upload/notices/adv_06_28082024.pdf",
+  "HC Advertisement Notification No. 03 of 2025/Psy dt. 26.06.2025 (District Cadre Drivers Grade-II) — https://jkhighcourt.nic.in/upload/notices/Advertisement%20for%20the%20District%20Cadre%20posts%20of%20Drivers.pdf",
+  "J&K Civil Services (Revised Pay) Rules, 2018 - SRO 193 dt. 24.04.2018 (Finance Dept), Pay Matrix — https://cag.gov.in/uploads/media/SRO-193-OF-2018-DATED-24-04-2018-20210218141645.pdf",
+  "J&K GAD S.O. 80 dt. 30.03.2026 - J&K Secretariat (Subordinate) Service Recruitment Rules, 2026, Schedule I/II (read online at law.jk.gov.in; the PDF could not be downloaded from here) — https://law.jk.gov.in/download.php?id=5630",
+  "J&K Law Dept Govt Order No. 9941-JK(LD) of 2023 dt 17.07.2023 (Junior Assistant, Level-4; read online) — https://law.jk.gov.in/archive-site/JkLawData/orders/2023/order_9941.pdf"
+ ]
+}

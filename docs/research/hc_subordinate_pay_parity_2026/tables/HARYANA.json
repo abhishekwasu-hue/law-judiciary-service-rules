@@ -1,0 +1,106 @@
+{
+ "state": "Haryana",
+ "state_mr": "हरियाणा",
+ "matrix_note_mr": "जिल्हा न्यायालय व हरियाणा शासन: हरियाणा नागरी सेवा (सुधारित वेतन) नियम 2016 मधील वेतन मॅट्रिक्स (अनुसूची I; ग्रेड वेतन -> स्तर), स्तर व प्रारंभिक वेतन; उच्च न्यायालय (पंजाब व हरियाणा उच्च न्यायालय, चंडीगढ — कर्मचाऱ्यांना पंजाब शासनाचे नियम लागू): पंजाब नागरी सेवा (सुधारित वेतन) नियम 2021 मधील स्तर व प्रारंभिक वेतन. दोन्ही मॅट्रिक्स दि. 01.01.2016 पासूनचे; तुलना प्रारंभिक वेतनाने.",
+ "rows": [
+  {
+   "post_hc_mr": "लिपिक",
+   "hc": "पंजाब स्तर 9 (35,600) + सचिवालय वेतन रु. 400",
+   "post_dc_mr": "लिपिक (पदवीधर लिपिक)",
+   "dc": "स्तर 2 (19,900); पदवीधर लिपिक स्तर 4 (25,500)",
+   "state_emp_mr": "लिपिक (हरियाणा शासन, ग्रेड वेतन 1900) स्तर 2 (19,900)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "same post; HC Sch I Clerk GP 3200 -> Punjab RP Rules 2021 Level 9; DC Panchkula RTI Clerks GP 1900 / Graduate Clerks GP 2400 -> HR RP Rules 2016 Sch I Level 2 / Level 4; Haryana clerk GP 1900: Haryana Pay Anomalies Commission report pp. 112, 240"
+  },
+  {
+   "post_hc_mr": "स्टेनो-टायपिस्ट",
+   "hc": "पंजाब स्तर 9 (35,600) + अतिरिक्त वेतन 20% + सचिवालय वेतन रु. 400",
+   "post_dc_mr": "लघुलेखक श्रेणी-3",
+   "dc": "स्तर 4 (25,500)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (entry stenographer post); DC Panchkula RTI Steno Gr. III GP 2400 -> HR Level 4"
+  },
+  {
+   "post_hc_mr": "वरिष्ठ श्रेणी लघुलेखक",
+   "hc": "पंजाब स्तर 13 (46,000)",
+   "post_dc_mr": "लघुलेखक श्रेणी-2",
+   "dc": "स्तर 6 (35,400)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (second stenographer grade); DC Panchkula RTI Steno Gr. II GP 4000 -> HR Sch I (GP 3600 & 4000 merged with 4200) Level 6"
+  },
+  {
+   "post_hc_mr": "निर्णय लेखक (जजमेंट रायटर)",
+   "hc": "पंजाब स्तर 15 (48,200)",
+   "post_dc_mr": "लघुलेखक श्रेणी-1",
+   "dc": "स्तर 6 (35,400)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (third stenographer grade); DC Panchkula RTI Steno Gr. I GP 4200 -> HR Level 6"
+  },
+  {
+   "post_hc_mr": "न्यायमूर्तींचे खाजगी सचिव",
+   "hc": "पंजाब स्तर 18 (56,100)",
+   "post_dc_mr": "वाचक (रीडर) श्रेणी-1",
+   "dc": "स्तर 6 (35,400)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (senior personal staff of a Judge); DC Panchkula RTI Reader Grade I GP 4200 -> HR Level 6"
+  },
+  {
+   "post_hc_mr": "अधीक्षक श्रेणी-1",
+   "hc": "पंजाब स्तर 18 (56,100) + सचिवालय वेतन रु. 2000",
+   "post_dc_mr": "मुख्य प्रशासकीय अधिकारी-नि-अधीक्षक",
+   "dc": "स्तर 10 (56,100)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (head of ministerial establishment); DC Panchkula RTI PB 15600-39100 GP 5400 -> HR Sch I PB-3 GP 5400 Level 10 (56,100); entry pay equal"
+  },
+  {
+   "post_hc_mr": "वाहनचालक",
+   "hc": "पंजाब स्तर 6 (25,600) + अतिरिक्त वेतन 20% + सचिवालय वेतन रु. 1400",
+   "post_dc_mr": "वाहनचालक",
+   "dc": "स्तर 4 (25,500)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "same post; HC Sch I Driver PB-2 5910-20200 GP 2400 -> Punjab Level 6; DC Panchkula RTI Drivers GP 2400 -> HR Level 4"
+  },
+  {
+   "post_hc_mr": "दफ्तरी / अशर",
+   "hc": "पंजाब स्तर 1 (18,000)",
+   "post_dc_mr": "अशर",
+   "dc": "स्तर डी.एल. (16,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "same post (Usher); HC Sch I Usher PB-1 GP 1650 -> Punjab Level 1; DC Panchkula RTI Usher 4440-7440 GP 1650 -> HR Sch I Level DL"
+  },
+  {
+   "post_hc_mr": "शिपाई",
+   "hc": "पंजाब स्तर 1 (18,000) + सचिवालय वेतन रु. 240",
+   "post_dc_mr": "शिपाई / आदेशिका वाहक (प्रोसेस सर्व्हर)",
+   "dc": "स्तर डी.एल. (16,900)",
+   "state_emp_mr": "शिपाई (हरियाणा शासन, ग्रेड वेतन 1300) स्तर डी.एल. (16,900)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "same post; HC Sch I Peon PB-1 GP 1650 -> Punjab Level 1; DC Panchkula RTI Peon GP 1300 / Process Server GP 1650 -> HR Level DL; District & Sessions Judge Rohtak notice 2025: Process Server and Peon Rs. 16900-53500 (Level DL); Haryana peon GP 1300: Pay Anomalies Commission report p. 112"
+  }
+ ],
+ "q1": {
+  "answer_mr": "होय",
+  "basis_mr": "पंजाब व हरियाणा उच्च न्यायालयाच्या कर्मचाऱ्यांना पंजाब शासनाचे वेतननियम लागू आहेत (उच्च न्यायालय भरती सूचना क्र. 01/CLK/HC/2023; आस्थापना नियम 1973, नियम 26(2), अनुसूची I-A: पंजाब नागरी सचिवालयाशी समकक्षता), त्यामुळे उच्च न्यायालयातील लिपिक पंजाब स्तर 9 (35,600) तर हरियाणा शासनाचा लिपिक ग्रेड वेतन 1900 = स्तर 2 (19,900) आणि शिपाई पंजाब स्तर 1 (18,000) विरुद्ध हरियाणा शिपाई स्तर डी.एल. (16,900); हरियाणा वेतन विसंगती आयोगाच्या अहवालात (पृ. 240) पंजाबने लिपिकाचे ग्रेड वेतन “1900/- to 3200/-” केल्याचे नमूद आहे."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "हरियाणातील जिल्हा न्यायालय कर्मचाऱ्यांचे वेतन “latest rules and instructions issued by the Government of Haryana and duly adopted for the Subordinate Courts of Haryana” नुसार आहे (एस.एस.एस.सी. जाहिरात क्र. 36C/SSSC/HR/2026, दि. 22.05.2026) व पंचकुला जिल्हा न्यायालयाच्या माहिती अधिकार पुस्तिकेतील श्रेणी हरियाणा शासनाच्या आहेत; हरियाणा वेतन विसंगती आयोगाने सोनीपत अहलमद-नि-लिपिकांच्या उच्च न्यायालयाशी तुलनेच्या मागणीबाबत “Any alleged disparity in treatment between Ahlmads of subordinate Courts and the High Court is for the affected party to settle by approaching the High Court/Supreme Court or the Govt. initiating action in the matter” असे नमूद केले आहे."
+ },
+ "sources": [
+  "High Court Establishment (Appointment and Conditions of Service) Rules, 1973 (updated as on 04.05.2024), Rule 26(2), Schedule I (pp. 47-48) and Schedule I-A (p. 56) — https://highcourtchd.gov.in/sub_pages/submenu_upload/3_High%20Court%20Establishment%20Rules,1973_200524_042535.pdf",
+  "High Court of Punjab and Haryana, Detailed Employment Notice No. 01/CLK/HC/2023 dated 24.02.2023 (Clerk) — official: https://www.highcourtchd.gov.in (copy used: https://adda247.com/jobs/wp-content/uploads/sites/19/2023/02/25135448/Punjab-Haryana-High-Court-clerk.pdf)",
+  "District and Sessions Courts, Panchkula (Haryana) — Right to Information, Manual 10 (2023) — https://cdnbbsr.s3waas.gov.in/s3ec0238811c5285e34e2e3319ab7d9f2c/uploads/2023/05/2023052289.pdf",
+  "Office of the District and Sessions Judge, Rohtak — Notice of Public Employment, Process Server / Peon (last date 03.03.2025) — https://cdnbbsr.s3waas.gov.in/s3ec033f7bcd0b3ea822683bba8fc530f1/uploads/2025/02/2025021387.pdf",
+  "Haryana Govt, Finance Dept Notification No. 1/20/2016(RP)-5PR(FD) dated 28.10.2016, Haryana Civil Services (Revised Pay) Rules, 2016, Schedule I Pay Matrix, Haryana Govt Gazette (Extra) — https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/2022012827.pdf",
+  "Govt of Punjab, Dept of Finance Notification No. 09/01/2021-5FP1/671 dated 05.07.2021, Punjab Civil Services (Revised Pay) Rules, 2021, Punjab Govt Gazette (Extra) — Schedule (pay matrix, 6th PPC levels) — copy: https://online.gndu.ac.in/pdf/Final_Gazette_Report_Pay%20Commission.pdf",
+  "Haryana Govt, Finance Department — Report of the Pay Anomalies Commission (with Annexure D: Punjab Finance Dept letters dated 15.12.2011) — https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/20220131100.pdf",
+  "S.S.S.C. Detailed Employment Notice No. 36C/SSSC/HR/2026 dated 22.05.2026, Clerk, Subordinate Courts of Haryana — https://sssc.gov.in/storage/notices/haryana%20clerk%2036C.pdf"
+ ]
+}

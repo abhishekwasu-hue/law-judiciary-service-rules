@@ -1,0 +1,41 @@
+{
+ "state": "Tripura",
+ "state_mr": "त्रिपुरा",
+ "matrix_note_mr": "त्रिपुरा राज्य वेतन मॅट्रिक्स 2018 (Tripura State Civil Services (Revised Pay) (First Amendment) Rules, 2018) — स्तर व प्रारंभिक वेतन",
+ "rows": [
+  {
+   "post_hc_mr": "कनिष्ठ प्रशासकीय सहायक (Junior Administrative Assistant — निम्न श्रेणी लिपिक संवर्ग)",
+   "hc": "स्तर 7 (21,400)",
+   "post_dc_mr": "निम्न श्रेणी लिपिक (LDC)",
+   "dc": "स्तर 7 (21,400)",
+   "state_emp_mr": "निम्न श्रेणी लिपिक (ग्रामविकास विभाग, त्रिपुरा शासन) स्तर 7 (21,400)",
+   "result_mr": "समान",
+   "equivalence_basis": "entry clerical (LDC grade) post: HC Services Rules 2014 Schedule-I heading 'Non-gazetted ministerial staff of LDC grade' (JAA, Level-7); HC Advt HC-02/2026 dt. 07.07.2026 (Level-7, entry Rs.21,400); DC Advt DC 01/2025 dt. 23.05.2025 (LDC, Level-07, entry Rs.21,400); State LDC: Rural Development Dept revised RR (Aug 2024) Cell-1 Level-7 of Tripura State Pay Matrix 2018"
+  },
+  {
+   "post_hc_mr": "चालक (Driver)",
+   "hc": "स्तर 7 (21,400)",
+   "post_dc_mr": "चालक (Driver)",
+   "dc": "स्तर 7 (21,400)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC Advt HC 04/2024 dt. 05.12.2024 (regular pay Rs.21,400 = entry of Level 7, GP 2200 column, Tripura State Pay Matrix 2018 Schedule-I); DC Advt DC 01/2025 dt. 23.05.2025 (Driver, Level-07, entry Rs.21,400)"
+  }
+ ],
+ "q1": {
+  "answer_mr": "नाही",
+  "basis_mr": "उच्च न्यायालय सेवा नियम, 2014 मधील नियम 16(1) नुसार उच्च न्यायालय कर्मचाऱ्यांचे वेतन राज्य शासकीय सेवेतील समकक्ष वर्ग/श्रेणीच्या वेतनसुधारणेनुसार बदलते; उच्च न्यायालयातील कनिष्ठ प्रशासकीय सहायक व चालक स्तर 7 (21,400) वर असून, राज्य शासनाचा निम्न श्रेणी लिपिक (ग्रामविकास विभाग) देखील स्तर 7 (21,400) वर आहे."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "उच्च न्यायालयाचे वेतन राज्य वेतनश्रेणीपेक्षा वाढविलेले नसल्याने वेगळी वाढ देणारा आदेश नाही; उच्च न्यायालयाच्या जाहिरात क्र. DC 01/2025, दि. 23.05.2025 नुसार जिल्हा न्यायालयातील निम्न श्रेणी लिपिक व चालक हे उच्च न्यायालयातील समकक्ष पदांप्रमाणेच स्तर 7 (21,400) वर आहेत."
+ },
+ "sources": [
+  "High Court of Tripura Services (Appointment, Conditions of Service and Conduct) Rules, 2014 (as amended upto 17th Amendment dt. 01.10.2026) — https://www.thc.nic.in/Tripura%20State%20Lagislation%20Rules/High%20Court%20of%20Tripura%20Services%20(%20Appointment,Conditions%20of%20Service%20and%20Conduct)%20Rules,%202014%20(As%20Amended%20upto%2017th%20Amendment%20dt.01.10.2026%20&%20Order%20dt.%2022.09.2026).pdf",
+  "High Court of Tripura, Advertisement No. HC-02/2026 (Junior Administrative Assistant), No.F.4(22)-HC/2026/15909 dt. 07.07.2026 — https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26662",
+  "High Court of Tripura, Advertisement No. HC 04/2024 (Driver), No.F.11(26)-HC/2024/28522 dt. 05.12.2024 — https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26059",
+  "High Court of Tripura, Advertisement No. DC 01/2025 (District & Subordinate Judiciary: PA-II, LDC, Driver, Group-D), No.F.13(13)-HC/2025/14009 dt. 23.05.2025 — https://cdnbbsr.s3waas.gov.in/s3ec01b922ede9c9eb9eabec1c1fecbdec/uploads/2025/05/2025052366.pdf",
+  "Tripura State Civil Services (Revised Pay) Rules, 2017 (as amended by 1st Amendment Rules, 2018), Finance Dept No.F.7(2)-FIN(PC)/2017 dt. 11.07.2017, Schedule-I Tripura State Pay Matrix 2018 — https://www.thc.nic.in/Tripura%20State%20Lagislation%20Rules/Tripura%20State%20Civil%20Services%20(Revised%20Pay)%20Rules,%202017.pdf",
+  "Govt of Tripura, Rural Development Dept, revised Recruitment Rules for LDC (Aug 2024) — https://rural.tripura.gov.in/sites/default/files/2024-08/Revised%20RR%20LDC.pdf"
+ ]
+}

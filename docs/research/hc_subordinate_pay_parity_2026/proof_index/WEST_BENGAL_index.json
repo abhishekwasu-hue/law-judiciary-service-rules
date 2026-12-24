@@ -1,0 +1,75 @@
+{
+ "state_mr": "पश्चिम बंगाल",
+ "docs": [
+  {
+   "title": "High Court at Calcutta, Appellate Side, Notification No. 6785-RG dt. 01.08.2024 (Lower Division Assistant) - page 1",
+   "url": "https://calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994 (official site not reachable for download; page 1 copy used: https://adda247.com/jobs/wp-content/uploads/sites/7/2024/08/05135048/notice-11994-01-Aug-2024-1-1.pdf)",
+   "orig_pages": "1",
+   "proof_pages": "1"
+  },
+  {
+   "title": "Office of the District Judge, Uttar Dinajpur, Employment Notification No. 10/DRC dt. 24.07.2024",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec05882735cbdfd9f810814d17892ae5/uploads/2024/07/2024072414.pdf",
+   "orig_pages": "1",
+   "proof_pages": "2"
+  },
+  {
+   "title": "Office of the City Civil Court at Calcutta, Employment Notification No. 01-2024 dt. 18.06.2024",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec05781397bc0630d47ab531ea850bdd/uploads/2024/06/2024061918.pdf",
+   "orig_pages": "1",
+   "proof_pages": "3"
+  },
+  {
+   "title": "Public Service Commission, West Bengal, Clerkship Examination 2024, Advertisement No. 12/2024",
+   "url": "https://wbpsc.gov.in (official site not reachable for download; copy used: https://cdn.testbook.com/1791273263665-CLERKSHIP2024.pdf/1791273264.pdf)",
+   "orig_pages": "1",
+   "proof_pages": "4"
+  },
+  {
+   "title": "Finance Dept (Audit), Govt of West Bengal, Notification No. 5562-F dt. 25.09.2019 - WBS (ROPA) Rules, 2019 (rule 2; Schedule I pay matrix)",
+   "url": "https://finance.wb.gov.in/writereaddata/ (official site not reachable for download; copy used: https://geod.in/wp-content/uploads/2019/09/West-Bengal-Pay-Matrix-Revised-Pay-Rule.pdf)",
+   "orig_pages": "1,12",
+   "proof_pages": "5-6"
+  },
+  {
+   "title": "High Court at Calcutta, Appellate Side — RTI s. 4(1)(b) disclosure, staff pay table (Court's Notification No. 3094-RG dt. 26.08.2020) — मूळ प्रत जोडलेली नाही",
+   "url": "https://calcuttahighcourt.gov.in/Notice-Files/RTI/16054",
+   "orig_pages": "",
+   "proof_pages": ""
+  },
+  {
+   "title": "High Court at Calcutta — Employment Notice No. 2026-RG dt. 22.02.2024 (P.A./Stenographer Grade-C) — मूळ प्रत जोडलेली नाही",
+   "url": "https://calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10771",
+   "orig_pages": "",
+   "proof_pages": ""
+  }
+ ],
+ "rows": [
+  {
+   "n": 1,
+   "hc_ref": "उ.न्या. अधिसूचना 6785-RG पृ. 1; ROPA 2019 अनुसूची I पृ. 6 (स्तर 6 टप्पा 3 = 24,100)",
+   "dc_ref": "उत्तर दिनाजपूर 10/DRC पृ. 2",
+   "state_ref": "PSC प.बं. लिपिक परीक्षा 2024 पृ. 4; ROPA 2019 पृ. 6"
+  },
+  {
+   "n": 2,
+   "hc_ref": "उ.न्या. RTI 4(1)(b) वेतन तक्ता SL 44 — मूळ प्रत जोडलेली नाही (https://calcuttahighcourt.gov.in/Notice-Files/RTI/16054); ROPA 2019 पृ. 6 (स्तर 9 टप्पा 2 = 29,800)",
+   "dc_ref": "उत्तर दिनाजपूर 10/DRC पृ. 2",
+   "state_ref": ""
+  },
+  {
+   "n": 3,
+   "hc_ref": "उ.न्या. अधिसूचना 2026-RG व RTI वेतन तक्ता SL 39 — मूळ प्रत जोडलेली नाही (https://calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10771); ROPA 2019 पृ. 6 (स्तर 9 टप्पा 5 = 32,500)",
+   "dc_ref": "उत्तर दिनाजपूर 10/DRC पृ. 2; सिटी सिव्हिल कोर्ट 01-2024 पृ. 3",
+   "state_ref": ""
+  },
+  {
+   "n": 4,
+   "hc_ref": "उ.न्या. RTI 4(1)(b) वेतन तक्ता SL 5 — मूळ प्रत जोडलेली नाही (https://calcuttahighcourt.gov.in/Notice-Files/RTI/16054); ROPA 2019 पृ. 6 (स्तर 1 टप्पा 2 = 17,500)",
+   "dc_ref": "उत्तर दिनाजपूर 10/DRC पृ. 2; सिटी सिव्हिल कोर्ट 01-2024 पृ. 3",
+   "state_ref": ""
+  }
+ ],
+ "q1_ref": "ROPA 2019 नियम 2(2)(e) पृ. 5; उ.न्या. 6785-RG पृ. 1; PSC प.बं. पृ. 4; अनुसूची I पृ. 6; अधिसूचना 3094-RG (RTI प्रकटन) — मूळ प्रत जोडलेली नाही",
+ "q2_ref": "उत्तर दिनाजपूर 10/DRC पृ. 2; सिटी सिव्हिल कोर्ट 01-2024 पृ. 3 ('Level of Pay as per revised W.B.S.(ROPA) Rules 2019 of Govt. of W.B.')"
+}

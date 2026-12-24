@@ -1,0 +1,134 @@
+{
+ "state": "Goa",
+ "state_mr": "गोवा",
+ "matrix_note_mr": "मुंबई उच्च न्यायालय, गोवा खंडपीठ — 'High Court of Bombay at Goa ... Rules, 2024' (गोवा राजपत्र दि. 15.11.2024) मधील वेतन: काही पदे केंद्रीय 7 वा वेतन आयोग मॅट्रिक्स 'स्तर' (Level) व काही पदे महाराष्ट्राच्या 7 व्या वेतन आयोग मॅट्रिक्सचे 'S-स्तर'; गोवा जिल्हा न्यायालये व गोवा शासकीय कर्मचारी — केंद्रीय 7 वा वेतन आयोग मॅट्रिक्स (स्तर व प्रारंभिक वेतन)",
+ "rows": [
+  {
+   "post_hc_mr": "सहायक प्रबंधक (पदोन्नत)",
+   "hc": "S-26 (82,200)",
+   "post_dc_mr": "मुख्य प्रशासकीय अधिकारी, जिल्हा व सत्र न्यायालय, दक्षिण गोवा",
+   "dc": "स्तर 10 (56,100)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Cadre position (senior-most ministerial officer post); HC: Goa Gazette S-I No.33 dt 15.11.2024, Schedule Sr.4 (PB-3 GP 7900, S-26 Rs.82200-211500; nominee: pay in judiciary); DC: South Goa DSC organisational chart dt 05.06.2024 (Pay Matrix 56100-177500)"
+  },
+  {
+   "post_hc_mr": "उच्च न्यायालय कक्ष अधिकारी",
+   "hc": "स्तर 10 (56,100); 4 वर्षांच्या नियमित सेवेनंतर स्तर 11 (67,700)",
+   "post_dc_mr": "अधीक्षक, जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 7 (44,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Cadre position (head of a section); HC: Goa Gazette 15.11.2024 Schedule Sr.9 (Level 10, Level 11 after 4 years regular service); DC: South Goa chart 05.06.2024 (Superintendents row, Pay Matrix 44900-142400); entry pay of Levels 10/11 per Central 7th CPC pay matrix (Gazette of India Resolution 1-2/2016-IC dt 25.07.2016, Annex-I)"
+  },
+  {
+   "post_hc_mr": "सहायक कक्ष अधिकारी",
+   "hc": "S-14 (38,600)",
+   "post_dc_mr": "सहायक शिरस्तेदार / मुख्य लिपिक, जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 6 (35,400)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Cadre position (first promotion post above clerk); HC: Goa Gazette 15.11.2024 Schedule Sr.12 (PB-2 GP 4300, S-14 Rs.38600-122800); DC: South Goa chart 05.06.2024 (Asst Sheristedar/Head Clerk row, Pay Matrix 35400-112400)"
+  },
+  {
+   "post_hc_mr": "लेखापाल",
+   "hc": "स्तर 6 (35,400)",
+   "post_dc_mr": "लेखापाल, जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 6 (35,400)",
+   "state_emp_mr": "लेखापाल, लेखा संचालनालय, गोवा शासन — स्तर 6 (35,400)",
+   "result_mr": "समान",
+   "equivalence_basis": "Same designation; HC: Goa Gazette 15.11.2024 Schedule Sr.15 (Level 6); DC: South Goa chart 05.06.2024 (Accountant, Pay Matrix 35400-112400); Goa Govt: GSSC Advt No.2 of 2025 dt 18.07.2025, post 1 (Level 6); entry pay per Central 7th CPC matrix"
+  },
+  {
+   "post_hc_mr": "न्यायमूर्तींचे स्वीय सहायक",
+   "hc": "स्तर 11 (67,700)",
+   "post_dc_mr": "लघुलेखक श्रेणी-1, जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 7 (44,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Cadre position (highest stenographer grade attached to judges); HC: Goa Gazette 15.11.2024 Schedule Sr.8 (Level 11); DC: South Goa chart 05.06.2024 (Stenographers Grade-I row, Pay Matrix 44900-142400); entry pay of Level 11 per Central 7th CPC matrix"
+  },
+  {
+   "post_hc_mr": "लघुलेखक (उच्च श्रेणी)",
+   "hc": "S-15 (41,800)",
+   "post_dc_mr": "लघुलेखक श्रेणी-2, जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 6 (35,400)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Cadre position (stenographer grades in order); HC: Goa Gazette 15.11.2024 Schedule Sr.10 (PB-2 GP 4400, S-15 Rs.41800-132300); DC: South Goa chart 05.06.2024 (Stenographers Grade-II row, Pay Matrix 35400-112400)"
+  },
+  {
+   "post_hc_mr": "लघुलेखक (निम्न श्रेणी)",
+   "hc": "S-14 (38,600)",
+   "post_dc_mr": "लघुलेखक श्रेणी-3, जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 4 (25,500) + न्या. शेट्टी आयोगाच्या शिफारशीनुसार एक वेतनवाढ",
+   "state_emp_mr": "कनिष्ठ लघुलेखक, कामगार व रोजगार आयुक्त कार्यालय, गोवा शासन — स्तर 4 (25,500)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Cadre position (entry stenographer grade); HC: Goa Gazette 15.11.2024 Schedule Sr.11 (PB-2 GP 4300, S-14 Rs.38600-122800); DC: North Goa DSC Advt No. DSC/REMP-73/2025/3545 dt 15.03.2025, Stenographer Grade-III (Level-4 Rs.25,500-81,000 plus one increment, Justice Shetty Commission) and South Goa chart 05.06.2024; Goa Govt: Labour & Employment advt No.1/169/2014-ADM (2021), Junior Stenographer (GP 2400, Level-4)"
+  },
+  {
+   "post_hc_mr": "लिपिक",
+   "hc": "स्तर 2 (19,900)",
+   "post_dc_mr": "कनिष्ठ श्रेणी लिपिक, जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 2 (19,900) + न्या. शेट्टी आयोगाच्या शिफारशीनुसार एक वेतनवाढ",
+   "state_emp_mr": "कनिष्ठ श्रेणी लिपिक, कामगार व रोजगार आयुक्त कार्यालय, गोवा शासन — स्तर 2 (19,900)",
+   "result_mr": "समान",
+   "equivalence_basis": "Entry clerical post; same Level 2 (DC advert adds one increment per Justice Shetty Commission); HC: Goa Gazette 15.11.2024 Schedule Sr.18 (Level 2); DC: North Goa DSC Advt 3545 dt 15.03.2025, LDC (Level-2 Rs.19,900-63,200 plus one increment); Goa Govt: Labour & Employment advt (2021), LDC (GP 1900, Level-2)"
+  },
+  {
+   "post_hc_mr": "वाहनचालक (स्टाफ कार)",
+   "hc": "स्तर 2 (19,900)",
+   "post_dc_mr": "वाहनचालक, जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 2 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "Same designation; HC: Goa Gazette 15.11.2024 Schedule Sr.19 (Level 2); DC: South Goa chart 05.06.2024 (LDC / System Assistant / Drivers row, Pay Matrix 19900-63200)"
+  },
+  {
+   "post_hc_mr": "बाइंडर",
+   "hc": "स्तर 2 (19,900)",
+   "post_dc_mr": "बुक बाइंडर, जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 2 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "Same designation; HC: Goa Gazette 15.11.2024 Schedule Sr.22 (Level 2); DC: South Goa chart 05.06.2024 (Bailiffs / Book Binder / Havildar row, Pay Matrix 19900-63200)"
+  },
+  {
+   "post_hc_mr": "शिपाई (बहुकार्य कर्मचारी)",
+   "hc": "स्तर 1 (18,000)",
+   "post_dc_mr": "शिपाई (बहुकार्य कर्मचारी), जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 1 (18,000) + न्या. शेट्टी आयोगाच्या शिफारशीनुसार एक वेतनवाढ",
+   "state_emp_mr": "बहुकार्य कर्मचारी, कामगार व रोजगार आयुक्त कार्यालय, गोवा शासन — स्तर 1 (18,000)",
+   "result_mr": "समान",
+   "equivalence_basis": "Same designation; same Level 1 (DC advert adds one increment); HC: Goa Gazette 15.11.2024 Schedule Sr.24 (Level 1); DC: North Goa DSC Advt 3545 dt 15.03.2025, Peon (MTS) (Level-1 Rs.18,000-56,900 plus one increment); Goa Govt: Labour & Employment advt (2021), Multi-tasking Staff (GP 1800, Level-1)"
+  },
+  {
+   "post_hc_mr": "पहारेकरी (बहुकार्य कर्मचारी)",
+   "hc": "स्तर 1 (18,000)",
+   "post_dc_mr": "पहारेकरी (बहुकार्य कर्मचारी), जिल्हा व सत्र न्यायालय",
+   "dc": "स्तर 1 (18,000) + न्या. शेट्टी आयोगाच्या शिफारशीनुसार एक वेतनवाढ",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "Same designation; same Level 1 (DC advert adds one increment); HC: Goa Gazette 15.11.2024 Schedule Sr.25 (Level 1); DC: North Goa DSC Advt 3545 dt 15.03.2025, Watchman (MTS) (Level-1 Rs.18,000-56,900 plus one increment)"
+  }
+ ],
+ "q1": {
+  "answer_mr": "अंशतः",
+  "basis_mr": "मा. मुख्य न्यायमूर्तींनी केलेल्या व गोवा शासनाने दि. 15.11.2024 रोजी राजपत्रात प्रसिद्ध केलेल्या 'High Court of Bombay at Goa ... Rules, 2024' नुसार गोवा खंडपीठातील सहायक प्रबंधक व खाजगी सचिव S-26 (82,200), लघुलेखक (उच्च श्रेणी) S-15 (41,800), लघुलेखक (निम्न श्रेणी) व सहायक कक्ष अधिकारी S-14 (38,600) या महाराष्ट्र वेतन मॅट्रिक्समधील स्तरांवर, तर स्वीय सहायक स्तर 11 (67,700) व कक्ष अधिकारी स्तर 10/11 वर आहेत; गोवा शासनाचे कनिष्ठ लघुलेखक स्तर 4 (25,500) वर आहेत. मात्र लिपिक व वाहनचालक स्तर 2, शिपाई स्तर 1 व लेखापाल स्तर 6 हे गोवा शासनाच्या कनिष्ठ श्रेणी लिपिक (स्तर 2), बहुकार्य कर्मचारी (स्तर 1) व लेखापाल (स्तर 6) यांच्या समान आहेत."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "दक्षिण गोवा जिल्हा व सत्र न्यायालयाच्या दि. 05.06.2024 च्या संरचना तक्त्यानुसार व उत्तर गोवा प्रधान जिल्हा व सत्र न्यायाधीश यांच्या जाहिरात क्र. DSC/REMP-73/2025/3545, दि. 15.03.2025 नुसार दुय्यम न्यायालयीन कर्मचारी केंद्रीय 7 व्या वेतन आयोग स्तरांवर आहेत (अधीक्षक व लघुलेखक श्रेणी-1 स्तर 7, सहायक शिरस्तेदार/मुख्य लिपिक व लघुलेखक श्रेणी-2 स्तर 6, लघुलेखक श्रेणी-3 स्तर 4, कनिष्ठ श्रेणी लिपिक स्तर 2, शिपाई स्तर 1); भरतीच्या जाहिरातीत न्या. शेट्टी आयोगाच्या शिफारशीनुसार एक अतिरिक्त वेतनवाढ नमूद आहे. त्यामुळे उच्च न्यायालयातील समकक्ष पदांचे S-26 / S-15 / S-14 / स्तर 11 हे वेतनस्तर दुय्यम न्यायालयीन कर्मचाऱ्यांना लागू नाहीत."
+ },
+ "sources": [
+  "Official Gazette, Govt of Goa, Series I No. 33 (Extraordinary) dt 15.11.2024 — Notification No. 14/06/2018-LD(Estt) dt 15.11.2024: High Court of Bombay at Goa Officers and the Members of the Staff on the Establishment (Recruitment and Conditions of Service) Rules, 2024 — https://goaprintingpress.gov.in/downloads/2425/2425-33-SI-EOG-1.pdf",
+  "District & Sessions Court, South Goa, Margao — Structural Organizational Chart (Annexure-I, RTI), dt 05.06.2024 — https://cdnbbsr.s3waas.gov.in/s3ec0207c4b1fdd1ef8da2d7e939307120/uploads/2024/06/2024060682.pdf",
+  "Principal District & Sessions Judge, North Goa — Advertisement No. DSC/REMP-73/2025/3545 dt 15.03.2025, Lower Division Clerk — https://www.goa.gov.in/wp-content/uploads/2025/03/Advt-DSC-LDC.pdf",
+  "Principal District & Sessions Judge, North Goa — Advertisement No. DSC/REMP-73/2025/3545 dt 15.03.2025, Stenographer Grade-III — https://www.goa.gov.in/wp-content/uploads/2025/03/Advt-DSC-Stenographer.pdf",
+  "Principal District & Sessions Judge, North Goa — Advertisement No. DSC/REMP-73/2025/3545 dt 15.03.2025, Peon (MTS) — https://www.goa.gov.in/wp-content/uploads/2025/03/Advt-DSC-Peon.pdf",
+  "Principal District & Sessions Judge, North Goa — Advertisement No. DSC/REMP-73/2025/3545 dt 15.03.2025, Watchman (MTS) — https://www.goa.gov.in/wp-content/uploads/2025/03/Advt-DSC-Watchman.pdf",
+  "Government of Goa, Office of the Commissioner, Labour and Employment — Advertisement No. 1/169/2014-ADM (last date 10.08.2021): Junior Stenographer Level-4, LDC Level-2, MTS Level-1 — https://labour.goa.gov.in/wp-content/uploads/2021/07/Advertisement-for-various-post-2021.pdf",
+  "Goa Staff Selection Commission — Advertisement No. 2 of Year 2025, No. 1/76/2025-GSSC/411 dt 18.07.2025: Accountant (Directorate of Accounts) Level-6 — https://www.goa.gov.in/wp-content/uploads/2025/07/GSSC-Advt-2-Year-2025.pdf",
+  "Government of India, Ministry of Finance (Dept of Expenditure) Resolution No. 1-2/2016-IC dt 25.07.2016, Gazette of India Extraordinary Part I Sec 1, Annex-I Pay Matrix (copy in compilation hosted by National Institute of Immunology) — https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf"
+ ]
+}

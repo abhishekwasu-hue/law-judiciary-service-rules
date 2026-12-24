@@ -1,0 +1,63 @@
+{
+ "state": "West Bengal",
+ "state_mr": "पश्चिम बंगाल",
+ "matrix_note_mr": "पश्चिम बंगाल वेतन सुधारणा नियम (ROPA) 2019 — वेतन मॅट्रिक्स (दि. 01.01.2016 पासून; अधिसूचना क्र. 5562-F, दि. 25.09.2019); उच्च न्यायालय कर्मचारी: न्यायालयाची अधिसूचना क्र. 3094-RG, दि. 26.08.2020 (अंतरिम सुधारित वेतन संरचना, ROPA 2019) — आकडे 'स्तर (प्रवेश वेतन)'",
+ "rows": [
+  {
+   "post_hc_mr": "निम्न श्रेणी सहायक (Lower Division Assistant) — प्रवेश लिपिक",
+   "hc": "स्तर 6 (24,100)",
+   "post_dc_mr": "निम्न श्रेणी लिपिक (LDC) — प्रवेश लिपिक",
+   "dc": "स्तर 6 (22,700)",
+   "state_emp_mr": "सचिवालय / संचालनालय / जिल्हा कार्यालये — निम्न श्रेणी सहायक / निम्न श्रेणी लिपिक: स्तर 6 (22,700)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (entry clerical post). HC: Notification No. 6785-RG dt. 01.08.2024 para 2 'Level - 6 (Rs. 22,700/- - Rs. 58,500/-) with minimum pay at Rs. 24,100/-' (= 3rd cell of Level 6, ROPA 2019 Sch. I); also HC RTI 4(1)(b) pay table SL 28. DC: Uttar Dinajpur Notification No. 10/DRC dt. 24.07.2024 (LDC, Pay Level 6, Rs. 22,700-58,500). State: PSC West Bengal Clerkship Examination 2024, Advt. No. 12/2024 (Level 6, Rs. 22,700-58,500)."
+  },
+  {
+   "post_hc_mr": "उच्च श्रेणी सहायक (Upper Division Assistant)",
+   "hc": "स्तर 9 (29,800)",
+   "post_dc_mr": "उच्च श्रेणी लिपिक (U.D.C.)",
+   "dc": "स्तर 9 (28,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (UDA/UDC). HC: HC RTI 4(1)(b) disclosure, pay table SL 44 'U.D. Assistant' 28,900-74,500, Level 9, minimum 29,800 (= 2nd cell of Level 9); DC: Uttar Dinajpur Notification No. 10/DRC dt. 24.07.2024 (U.D.C., Pay Level 9, Rs. 28,900-74,500)."
+  },
+  {
+   "post_hc_mr": "स्वीय सहायक / लघुलेखक श्रेणी-C (P.A./Stenographer Grade-C) — प्रवेश लघुलेखक",
+   "hc": "स्तर 9 (32,500)",
+   "post_dc_mr": "इंग्रजी लघुलेखक श्रेणी-III (English Stenographer Grade-III)",
+   "dc": "स्तर 10 (32,100)",
+   "state_emp_mr": "",
+   "result_mr": "दुय्यम न्यायालय जास्त",
+   "equivalence_basis": "cadre position (entry stenographer). HC: Employment Notice No. 2026-RG dt. 22.02.2024 'Pay Matrix : 9 (Rs. 28,900/- - Rs. 74,500/-) with minimum pay at Rs. 32,500/-' (= 5th cell of Level 9) and HC RTI pay table SL 39; DC: Uttar Dinajpur 10/DRC dt. 24.07.2024 and City Civil Court 01-2024 dt. 18.06.2024 (Pay Level 10, Rs. 32,100-82,900). DC level and maximum (82,900) higher; HC entry pay higher by Rs. 400."
+  },
+  {
+   "post_hc_mr": "गट-ड (नियमित) / शिपाई (Group-D Regular / Peon)",
+   "hc": "स्तर 1 (17,500)",
+   "post_dc_mr": "गट-ड (शिपाई / फराश / रात्रपहारेकरी)",
+   "dc": "स्तर 1 (17,000)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (Group D). HC: HC RTI 4(1)(b) pay table SL 5, 17,000-43,600, Level 1, minimum 17,500 (= 2nd cell of Level 1); DC: Uttar Dinajpur 10/DRC dt. 24.07.2024 and City Civil Court 01-2024 dt. 18.06.2024 (Pay Level 1, Rs. 17,000-43,600)."
+  }
+ ],
+ "q1": {
+  "answer_mr": "अंशतः",
+  "basis_mr": "ROPA नियम 2019 चा नियम 2(2)(e) नुसार हे नियम कोलकाता उच्च न्यायालयाचे अधिकारी व कर्मचारी यांना लागू नाहीत; उच्च न्यायालयाची स्वतंत्र वेतन संरचना (अधिसूचना क्र. 3094-RG, दि. 26.08.2020) आहे. त्यात स्तर तोच परंतु प्रवेश वेतन वरच्या टप्प्यावर आहे (निम्न श्रेणी सहायक स्तर 6 — रु. 24,100, तर राज्य शासनाचे निम्न श्रेणी सहायक / लिपिक स्तर 6 — रु. 22,700); लघुलेखक संवर्गात मात्र दुय्यम न्यायालयाचा स्तर 10 उच्च न्यायालयाच्या स्तर 9 पेक्षा वरचा आहे."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "दुय्यम न्यायालयांच्या 2024-25 मधील भरती अधिसूचनांनुसार (उत्तर दिनाजपूर क्र. 10/DRC, दि. 24.07.2024; सिटी सिव्हिल कोर्ट, कलकत्ता क्र. 01-2024, दि. 18.06.2024) दुय्यम न्यायालयातील कर्मचाऱ्यांना राज्य शासनाच्या ROPA 2019 नुसारच स्तर व प्रवेश वेतन लागू आहे (निम्न श्रेणी लिपिक स्तर 6 — रु. 22,700, गट-ड स्तर 1 — रु. 17,000); उच्च न्यायालयाचे वरचे प्रवेश वेतन (रु. 24,100 / रु. 17,500) त्यांना लागू केलेले नाही."
+ },
+ "sources": [
+  "High Court at Calcutta, Appellate Side — Notification No. 6785-RG dt. 01.08.2024 (Lower Division Assistant) — https://calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994",
+  "High Court at Calcutta — Employment Notice No. 2026-RG dt. 22.02.2024 (P.A./Stenographer Grade-C) — https://calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10771",
+  "High Court at Calcutta — Employment Notice No. 1531-RG dt. 06.02.2024 (Driver, Pay Matrix 6, minimum pay Rs. 24,100) — https://calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10648",
+  "High Court at Calcutta, Appellate Side — RTI Act s. 4(1)(b) disclosure (staff pay table; Interim Revised Pay Structure of Officers and Employees (ROPA 2019), Court's Notification No. 3094-RG dt. 26.08.2020) — https://calcuttahighcourt.gov.in/Notice-Files/RTI/16054",
+  "Office of the District Judge, Uttar Dinajpur — Employment Notification No. 10/DRC dt. 24.07.2024 — https://cdnbbsr.s3waas.gov.in/s3ec05882735cbdfd9f810814d17892ae5/uploads/2024/07/2024072414.pdf",
+  "Office of the City Civil Court at Calcutta — Employment Notification No. 01-2024 dt. 18.06.2024 — https://cdnbbsr.s3waas.gov.in/s3ec05781397bc0630d47ab531ea850bdd/uploads/2024/06/2024061918.pdf",
+  "Office of the City Civil Court at Calcutta — Employment Notification No. 02-2025 dt. 27.01.2025 (LDC Level 6, Summon Bailiff Level 5) — https://calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/11587",
+  "District Recruitment Committee, Purba Medinipur — Employment Notification No. 01/DRC/Purba Medinipur dt. 30.01.2025 — https://cdnbbsr.s3waas.gov.in/s3ec02c20a7ce2a627ba838cfbff082db3/uploads/2025/02/2025021345.pdf",
+  "Public Service Commission, West Bengal — Clerkship Examination 2024, Advertisement No. 12/2024 — https://wbpsc.gov.in",
+  "Finance Department (Audit Branch), Govt. of West Bengal — Notification No. 5562-F dt. 25.09.2019, West Bengal Services (Revision of Pay and Allowance) Rules, 2019 — https://finance.wb.gov.in"
+ ]
+}

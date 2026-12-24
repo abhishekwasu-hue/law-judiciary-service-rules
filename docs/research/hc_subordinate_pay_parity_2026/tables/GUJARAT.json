@@ -1,0 +1,119 @@
+{
+ "state": "Gujarat",
+ "state_mr": "गुजरात",
+ "matrix_note_mr": "गुजरात राज्य 7 वा वेतन आयोग वेतन मॅट्रिक्स — उच्च न्यायालयासाठी नियम 2011 अनुसूची-ड मधील 'Level Pay Matrix and Minimum Pay' (स्तर व प्रारंभिक वेतन); दुय्यम न्यायालयांसाठी उच्च न्यायालयाच्या भरती जाहिरातींमधील 7 व्या वेतन आयोगाचे वेतन मॅट्रिक्स (प्रारंभिक–कमाल)",
+ "rows": [
+  {
+   "post_hc_mr": "उप कक्ष अधिकारी (सहायक / कनिष्ठ लिपिक पदाचे पुनर्नामकरण व श्रेणीवाढ)",
+   "hc": "स्तर 7 (39,900)",
+   "post_dc_mr": "सहायक (कनिष्ठ लिपिक)",
+   "dc": "रु. 19,900–63,200",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "HC Rules 2011 Schedule-D: Deputy Section Officer = re-designation of the post of Assistant (Junior Clerk) and upgradation/merger of Assistants (Junior Clerks); DC figure from HC advt RC/1434/2022(II) dt. 28.04.2023 (2017 Rules Schedule-A: Assistant, PB-1, GP 1900)"
+  },
+  {
+   "post_hc_mr": "कक्ष अधिकारी",
+   "hc": "स्तर 8 (44,900)",
+   "post_dc_mr": "अधीक्षक (नगर दिवाणी न्यायालय, अहमदाबाद)",
+   "dc": "रु. 39,900–1,26,600",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (first supervisory post above the entry clerk). DC figure: 2017 Rules Schedule-A gives Superintendent PB-2 GP 4400, the same scale as District Court English/Gujarati Stenographer Grade-III, whose 7th-pay matrix in the HC advertisements dt. 05.2024 is Rs. 39,900-1,26,600"
+  },
+  {
+   "post_hc_mr": "इंग्रजी लघुलेखक श्रेणी-2 (गट-क)",
+   "hc": "स्तर 7 (39,900)",
+   "post_dc_mr": "इंग्रजी लघुलेखक श्रेणी-2 (गट-ब)",
+   "dc": "रु. 44,900–1,42,400",
+   "state_emp_mr": "",
+   "result_mr": "दुय्यम न्यायालय जास्त",
+   "equivalence_basis": "same designation; HC Gr-II is Group-C (Schedule-D; HC advt RC/1304/2026), DC Gr-II is Group-B / Class-II gazetted (2017 Rules Schedule-A GP 4600; DC advts 2024 and RC/1434/2026)"
+  },
+  {
+   "post_hc_mr": "इंग्रजी लघुलेखक श्रेणी-2 (गट-क)",
+   "hc": "स्तर 7 (39,900)",
+   "post_dc_mr": "इंग्रजी लघुलेखक श्रेणी-3 (वर्ग-3)",
+   "dc": "रु. 39,900–1,26,600",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (entry English stenographer post of each establishment, both Group-C / Class-III)"
+  },
+  {
+   "post_hc_mr": "खाजगी सचिव (इंग्रजी लघुलेखक श्रेणी-1, गट-ब)",
+   "hc": "स्तर 8 (44,900)",
+   "post_dc_mr": "इंग्रजी लघुलेखक श्रेणी-2 (गट-ब)",
+   "dc": "रु. 44,900–1,42,400",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (both Group-B / Class-II gazetted stenographer posts)"
+  },
+  {
+   "post_hc_mr": "गुजराती लघुलेखक श्रेणी-1 (गट-ब)",
+   "hc": "स्तर 8 (44,900)",
+   "post_dc_mr": "गुजराती लघुलेखक श्रेणी-2 (वर्ग-2)",
+   "dc": "रु. 44,900–1,42,400",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (both Class-II / Group-B gazetted Gujarati stenographer posts)"
+  },
+  {
+   "post_hc_mr": "गुजराती लघुलेखक श्रेणी-1 (गट-ब)",
+   "hc": "स्तर 8 (44,900)",
+   "post_dc_mr": "गुजराती लघुलेखक श्रेणी-3 (वर्ग-3)",
+   "dc": "रु. 39,900–1,26,600",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (entry Gujarati stenographer post: HC has only Grade-I by direct recruitment)"
+  },
+  {
+   "post_hc_mr": "सहायक ग्रंथपाल",
+   "hc": "स्तर 8 (44,900)",
+   "post_dc_mr": "ग्रंथपाल",
+   "dc": "रु. 25,500–81,100",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (HC library post below Librarian; DC Librarian is the only library post, Group-C, 2017 Rules GP 2400)"
+  },
+  {
+   "post_hc_mr": "वाहनचालक (शोफर)",
+   "hc": "स्तर 2 (19,900)",
+   "post_dc_mr": "वाहनचालक",
+   "dc": "रु. 19,900–63,200",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post (HC Schedule-D Chauffeur; DC advt RC/1434/2025, 7th pay; 2017 Rules GP 1900)"
+  },
+  {
+   "post_hc_mr": "शिपाई / न्यायालय परिचर / कार्यालय परिचर",
+   "hc": "IS-1 (14,800)",
+   "post_dc_mr": "शिपाई / चौकीदार / गृह परिचर (वर्ग-4)",
+   "dc": "रु. 14,800–47,100",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post (Class-IV; DC advt RC/1434/2022 (Peon), 7th pay; 2017 Rules GP 1300)"
+  }
+ ],
+ "q1": {
+  "answer_mr": "अंशतः",
+  "basis_mr": "गुजरात उच्च न्यायालयाने सहायक (कनिष्ठ लिपिक) पदांचे उप कक्ष अधिकारी असे पुनर्नामकरण व श्रेणीवाढ करून ते पद स्तर 7 (रु. 39,900) वर ठेवले आहे (उच्च न्यायालय (भरती व सेवाशर्ती) नियम, 2011, अनुसूची-ड); राज्य शासनाने निश्चित केलेल्या वेतनश्रेणीवर (2017 नियमांचा नियम 14) असलेल्या दुय्यम न्यायालयातील सहायक (कनिष्ठ लिपिक) पदाचे वेतन रु. 19,900–63,200 आहे. तसेच कक्ष अधिकारी (स्तर 8, रु. 44,900) व सहायक ग्रंथपाल (स्तर 8) ही पदे जास्त आहेत; परंतु लघुलेखक (गट-ब रु. 44,900, गट-क रु. 39,900), वाहनचालक (रु. 19,900) व शिपाई (रु. 14,800) यांचे वेतन दोन्हीकडे समान आहे आणि इंग्रजी लघुलेखक श्रेणी-2 हे पद दुय्यम न्यायालयात (गट-ब, रु. 44,900) उच्च न्यायालयापेक्षा (गट-क, रु. 39,900) जास्त आहे."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "दुय्यम न्यायालयातील कर्मचाऱ्यांचे वेतन न्यायालयांतील न्यायेतर अधिकारी व कर्मचारी (भरती व सेवाशर्ती) नियम, 2017 (विधि विभाग अधिसूचना दि. 10.04.2017) च्या नियम 14 नुसार अनुसूची-अ मधील किंवा शासनाने वेळोवेळी निश्चित केलेले आहे; त्या अनुसूचीत सहायक पद वेतनबँड-1, ग्रेड वेतन 1900 वर आहे आणि उच्च न्यायालयाच्या दि. 28.04.2023 च्या भरती जाहिरातीत दुय्यम न्यायालयातील सहायक पदाचे वेतन रु. 19,900–63,200 आहे, म्हणजे उच्च न्यायालयातील उप कक्ष अधिकारी (स्तर 7, रु. 39,900) इतके नाही. 2017 नियमांतील दि. 05.08.2024 (राजपत्र दि. 22.08.2024) व दि. 03.12.2024 च्या सुधारणा अधिसूचना अनुसूची-ब (भरती पद्धती) व गट-नावांबाबत आहेत; त्यात वेतनाचा बदल नाही."
+ },
+ "sources": [
+  "The High Court of Gujarat (Recruitment and Conditions of Service of Officers and Staff) Rules, 2011 (amended as on 06.02.2026), Schedule-D — https://gujarathighcourt.nic.in/hccms/sites/default/files/rules_files/RECRUITMENT_RULES_-_2011_AMENDED_ON__06.02.2026.pdf",
+  "The Non-Judicial Officers and Staff of the Courts (Recruitment and Conditions of Service) Rules, 2017, Legal Dept. Notification dt. 10.04.2017, Rule 14 and Schedule-A — https://gujarathighcourt.nic.in/hccms/sites/default/files/rules_files/rules_of_subordinate_court_staff_and_officer_2017-new.pdf",
+  "Legal Dept. Notification No. GK/59/2024/MIS/102023/3108/D dt. 05.08.2024 (Gazette 22.08.2024), amendment of 2017 Rules — https://gujarathighcourt.nic.in/hccms/sites/default/files/rules_files/The_Non_Judicial_Officers_and_Staff_of_the_Courts_(Recruitment_and_Conditions_of_Service)_(amendment)_Rules_2024_GAZETTE.pdf",
+  "Legal Dept. Notification No. GK/72/2024/MIS/102015/3108/D dt. 03.12.2024, amendment of 2017 Rules — https://gujarathighcourt.nic.in/hccms/sites/default/files/rules_files/The_Non_Judicial_Officers_and_Staff(3rd_Amendment)_Rules_2024.pdf",
+  "High Court of Gujarat, Advt. No. RC/1304/2026-(ES2), English Stenographer Grade-II, High Court — https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_248.pdf",
+  "High Court of Gujarat, Advt. No. RC/1434/2022(II), Assistant, Subordinate Courts (28.04.2023) — https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2023_4_27_520.pdf",
+  "High Court of Gujarat, Advt. No. RC/1434/2022(I) & RC-ILC/1434/2022(II), English Stenographers Gr-II & III, Subordinate Courts (2024) — https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2024_5_4_189.pdf",
+  "High Court of Gujarat, Advt. No. HCG/NTA/01/2024/[II] 1 & 2, Gujarati Stenographers Gr-II & III, District Courts (22.05.2024) — https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2024_5_22_131.pdf",
+  "High Court of Gujarat, Advt. No. RC/1434/2026-(ES2), English Stenographer Gr-II, District Judiciary — https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_145.pdf",
+  "High Court of Gujarat, Advt. No. RC/B/1458/2026 (Librarian), District Judiciary — https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_9_28_170.pdf",
+  "High Court of Gujarat, Advt. No. RC/1434/2025 (Driver), District Judiciary (14.05.2025) — https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2025_5_14_99.pdf",
+  "High Court of Gujarat, Advt. No. RC/1434/2022 (Peon), Subordinate Courts (06.05.2023) — https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2023_5_6_241.pdf"
+ ]
+}

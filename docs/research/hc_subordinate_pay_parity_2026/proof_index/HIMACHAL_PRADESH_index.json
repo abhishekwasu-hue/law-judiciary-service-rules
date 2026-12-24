@@ -1,0 +1,63 @@
+{
+ "state_mr": "हिमाचल प्रदेश",
+ "docs": [
+  {
+   "title": "HP High Court - Advertisement Notice No. HC-Misc./2026 (1), No. HHC/Recruit./HC/Clerk/2025-I dt. 27.02.2026 (HC establishment: Clerk/Proof Reader, Driver) - copy displayed by D&SJ Hamirpur",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec027a98af17e63a0ac09ce2e96d0399/uploads/2026/03/2026030314.pdf",
+   "orig_pages": "1",
+   "proof_pages": "1"
+  },
+  {
+   "title": "HP High Court - Advertisement Notice No. HHC/Recruit./HC/Steno./2025-I dt. 26.07.2025 (Junior Scale Stenographer, HC establishment) - copy displayed by D&SJ Kullu",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec03d5d7f5bba709f5cbbe1f74977096/uploads/2025/07/2025072941.pdf",
+   "orig_pages": "1",
+   "proof_pages": "2"
+  },
+  {
+   "title": "HP High Court - Advertisement Notice No. HC-Advt./2026 (3) dt. 19.09.2026 (Peon, HC establishment) - copy displayed by D&SJ Kullu",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec03d5d7f5bba709f5cbbe1f74977096/uploads/2026/10/2026100895.pdf",
+   "orig_pages": "1",
+   "proof_pages": "3"
+  },
+  {
+   "title": "HP High Court - Advertisement Notice No. DJ-ADVT./2026 (1) dt. 05.08.2026 (District Judiciary: Clerk, Stenographer Grade-III, Driver, Peon) - copy displayed by D&SJ Kullu",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec03d5d7f5bba709f5cbbe1f74977096/uploads/2026/08/2026081139.pdf",
+   "orig_pages": "1-3",
+   "proof_pages": "4-6"
+  },
+  {
+   "title": "HP High Court - CWP No. 534 of 2018, judgment dt. 09.01.2023 (CIS download dt. 09.01.2023; copy hosted by LiveLaw because highcourt.hp.gov.in could not be fetched)",
+   "url": "https://www.livelaw.in/pdf_upload/doc-20230109-wa0003-453713.pdf",
+   "orig_pages": "1,9,10,11,20,62,64,65",
+   "proof_pages": "7-14"
+  }
+ ],
+ "rows": [
+  {
+   "n": 1,
+   "hc_ref": "HC जाहिरात 27.02.2026 पृ. 1",
+   "dc_ref": "DJ-ADVT./2026 (1) पृ. 4",
+   "state_ref": ""
+  },
+  {
+   "n": 2,
+   "hc_ref": "HC जाहिरात 27.02.2026 पृ. 1",
+   "dc_ref": "DJ-ADVT./2026 (1) पृ. 5",
+   "state_ref": ""
+  },
+  {
+   "n": 3,
+   "hc_ref": "HC जाहिरात 26.07.2025 पृ. 2",
+   "dc_ref": "DJ-ADVT./2026 (1) पृ. 5",
+   "state_ref": ""
+  },
+  {
+   "n": 4,
+   "hc_ref": "HC-Advt./2026 (3) पृ. 3",
+   "dc_ref": "DJ-ADVT./2026 (1) पृ. 6",
+   "state_ref": ""
+  }
+ ],
+ "q1_ref": "CWP 534/2018 निर्णय पृ. 7 (शीर्षपान), 8 (परि. 15), 9-10 (परि. 18), 11 (परि. 32), 12 (परि. 89), 13-14 (परि. 94-95); वेतन स्तर: पृ. 1-6",
+ "q2_ref": "CWP 534/2018 निर्णय पृ. 9-10 (परि. 18), 11 (परि. 32); वेतन स्तर: पृ. 1, 3-6"
+}

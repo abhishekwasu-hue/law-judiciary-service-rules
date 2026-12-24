@@ -1,0 +1,97 @@
+{
+ "state": "Punjab",
+ "state_mr": "पंजाब",
+ "matrix_note_mr": "पंजाब 6 वा वेतन आयोग वेतन मॅट्रिक्स (पंजाब नागरी सेवा (सुधारित वेतन) नियम 2021, दि. 01.01.2016 पासून) — स्तर व प्रारंभिक वेतन; उच्च न्यायालयाच्या आस्थापना नियम 1973 मधील वेतनबँड + ग्रेड वेतन त्या नियमांच्या अनुसूचीनुसार स्तरात रूपांतरित. दि. 17.07.2020 नंतर नव्याने भरती झालेल्यांना केंद्रीय 7 व्या वेतन आयोगाचे स्तर लागू (उदा. जिल्हा न्यायालय लिपिक स्तर 5 (29,200)).",
+ "rows": [
+  {
+   "post_hc_mr": "लिपिक",
+   "hc": "स्तर 9 (35,600) + सचिवालय वेतन रु. 400",
+   "post_dc_mr": "अहलमद / प्रत लिपिक / नाझर (लिपिक संवर्ग)",
+   "dc": "स्तर 9 (35,600)",
+   "state_emp_mr": "लिपिक (पंजाब शासन, वित्त विभाग पत्र दि. 15.12.2011, ग्रेड वेतन 3200) स्तर 9 (35,600)",
+   "result_mr": "समान",
+   "equivalence_basis": "HC Rules Sch I: Clerk PB-3 10300-34800 GP 3200, secretariat pay 400 -> Punjab RP Rules 2021 Schedule GP 3200 = Level 9 (35,600); DC: Bathinda RTI 2024 (Ahlmads, Copy Clerks... Level 9) and Jalandhar RTI (Graduate Clerks Level 9); Sch I-A Clerk = Punjab Civil Secretariat Clerk; Punjab FD letter No. 5/10/09-5FP1/983 dt 15.12.2011 Clerk GP 3200"
+  },
+  {
+   "post_hc_mr": "स्टेनो-टायपिस्ट",
+   "hc": "स्तर 9 (35,600) + अतिरिक्त वेतन 20% + सचिवालय वेतन रु. 400",
+   "post_dc_mr": "लघुलेखक श्रेणी-3",
+   "dc": "स्तर 7 (28,900)",
+   "state_emp_mr": "स्टेनो-टायपिस्ट (पंजाब शासन, पत्र दि. 15.12.2011, ग्रेड वेतन 3200) स्तर 9 (35,600)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (entry stenographer post); HC Sch I Steno-typist PB-3 GP 3200 -> Level 9; DC Bathinda/Jalandhar RTI Steno Gr. III Level 7"
+  },
+  {
+   "post_hc_mr": "वरिष्ठ श्रेणी लघुलेखक",
+   "hc": "स्तर 13 (46,000)",
+   "post_dc_mr": "लघुलेखक श्रेणी-2",
+   "dc": "स्तर 11 (38,500)",
+   "state_emp_mr": "वरिष्ठ श्रेणी लघुलेखक (पंजाब शासन, पत्र दि. 15.12.2011, ग्रेड वेतन 4400) स्तर 13 (46,000)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (second stenographer grade); HC Sch I Senior Scale Stenographer PB-3 GP 4400 -> Level 13; Punjab FD letter No. 5/10/09-5FP1/958 dt 15.12.2011; DC RTI Steno Gr. II Level 11"
+  },
+  {
+   "post_hc_mr": "निर्णय लेखक (जजमेंट रायटर)",
+   "hc": "स्तर 15 (48,200)",
+   "post_dc_mr": "लघुलेखक श्रेणी-1",
+   "dc": "स्तर 12 (43,000)",
+   "state_emp_mr": "स्वीय सहायक (पंजाब शासन, पत्र दि. 15.12.2011, ग्रेड वेतन 4800) स्तर 15 (48,200)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (third stenographer grade); HC Sch I Judgment Writer PB-3 GP 4800 -> Level 15; Sch I-A Judgment Writer = P.A. to Secretary; DC RTI Steno Gr. I Level 12"
+  },
+  {
+   "post_hc_mr": "न्यायमूर्तींचे खाजगी सचिव",
+   "hc": "स्तर 18 (56,100)",
+   "post_dc_mr": "वाचक (रीडर) श्रेणी-1",
+   "dc": "स्तर 16 (48,700)",
+   "state_emp_mr": "खाजगी सचिव (पंजाब शासन, पत्र दि. 15.12.2011, PB-4 ग्रेड वेतन 5400) स्तर 18 (56,100)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (senior personal staff of a Judge); HC Sch I Pvt. Secy PB-4 15600-39100 GP 5400 -> Level 18; DC RTI Reader Gr. I Level 16"
+  },
+  {
+   "post_hc_mr": "अधीक्षक श्रेणी-1",
+   "hc": "स्तर 18 (56,100)",
+   "post_dc_mr": "मुख्य प्रशासकीय अधिकारी-नि-अधीक्षक",
+   "dc": "स्तर 17 (53,600)",
+   "state_emp_mr": "अधीक्षक श्रेणी-1 (पंजाब शासन, पत्र दि. 15.12.2011, PB-4 ग्रेड वेतन 5400) स्तर 18 (56,100)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (head of ministerial establishment); HC Sch I Supdt. Grade-I PB-4 GP 5400 -> Level 18; DC Bathinda RTI Superintendent Level 17, Jalandhar RTI CAO-cum-Superintendent level 17"
+  },
+  {
+   "post_hc_mr": "दफ्तरी / अशर",
+   "hc": "स्तर 1 (18,000)",
+   "post_dc_mr": "अशर / रेकॉर्ड लिफ्टर",
+   "dc": "स्तर 1 (18,000)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post (Usher); HC Sch I Daftri/Usher PB-1 4900-10680 GP 1650 -> Level 1; DC RTI Ushers, Record Lifters Level 1"
+  },
+  {
+   "post_hc_mr": "शिपाई",
+   "hc": "स्तर 1 (18,000) + सचिवालय वेतन रु. 240",
+   "post_dc_mr": "शिपाई / माळी / चौकीदार",
+   "dc": "स्तर 1 (18,000)",
+   "state_emp_mr": "शिपाई (पंजाब शासन, पत्र दि. 15.12.2011, ग्रेड वेतन 1650) स्तर 1 (18,000)",
+   "result_mr": "समान",
+   "equivalence_basis": "same post; HC Sch I Peon PB-1 GP 1650, secretariat pay 240 -> Level 1; Punjab FD letter No. 5/10/09-5FP1/1023 dt 15.12.2011 Group-D GP 1650; DC RTI Peon Level 1"
+  }
+ ],
+ "q1": {
+  "answer_mr": "अंशतः",
+  "basis_mr": "उच्च न्यायालय आस्थापना नियम 1973 च्या नियम 26(2) व अनुसूची I-A नुसार उच्च न्यायालयातील पदे पंजाब नागरी सचिवालयातील समकक्ष पदांच्या बरोबरीची मानली असून मूळ वेतनश्रेणी पंजाब शासनाच्या समकक्ष पदांइतकीच आहे (उदा. लिपिक ग्रेड वेतन 3200 = स्तर 9 (35,600), अधीक्षक श्रेणी-1 PB-4 ग्रेड वेतन 5400 = स्तर 18 (56,100); पंजाब वित्त विभाग पत्रे दि. 15.12.2011); याशिवाय अनुसूची I मध्ये उच्च न्यायालय कर्मचाऱ्यांना ‘सचिवालय वेतन’ (उदा. लिपिक रु. 400, अधीक्षक श्रेणी-1 रु. 2000) व अनेक पदांना ‘अतिरिक्त वेतन 20%’ नमूद आहे."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "पंजाबमधील जिल्हा न्यायालय कर्मचाऱ्यांचे वेतन “latest rules and instructions issued by Government of Punjab and duly adopted for Subordinate Courts of Punjab” नुसार आहे (एस.एस.एस.सी. जाहिरात क्र. 34S/SSSC/PB/2025, दि. 25.03.2025; 37C/SSSC/PB/2026, दि. 03.10.2026); बठिंडा व जालंधर जिल्हा न्यायालयांच्या माहिती अधिकार पुस्तिकेनुसार लिपिक व शिपाई उच्च न्यायालयाच्या स्तरावर (स्तर 9, स्तर 1) आहेत, तर लघुलेखक श्रेणी-3 स्तर 7, श्रेणी-2 स्तर 11, श्रेणी-1 स्तर 12 व अधीक्षक स्तर 17 हे उच्च न्यायालयातील समकक्ष पदांपेक्षा (स्तर 9, 13, 15, 18) कमी आहेत."
+ },
+ "sources": [
+  "High Court Establishment (Appointment and Conditions of Service) Rules, 1973 (updated as on 04.05.2024), Rule 26(2), Schedule I (pp. 47-48) and Schedule I-A (p. 56) — https://highcourtchd.gov.in/sub_pages/submenu_upload/3_High%20Court%20Establishment%20Rules,1973_200524_042535.pdf",
+  "High Court of Punjab and Haryana, Detailed Employment Notice No. 01/CLK/HC/2023 dated 24.02.2023 (Clerk) — official: https://www.highcourtchd.gov.in (copy used: https://adda247.com/jobs/wp-content/uploads/sites/19/2023/02/25135448/Punjab-Haryana-High-Court-clerk.pdf)",
+  "District & Sessions Courts, Bathinda — Information on 17 Manuals u/s 4(1)(b) RTI Act, Manual X (2024) — https://cdnbbsr.s3waas.gov.in/s3ec01e9fb2eda3d9c55a0d89c98d6c54b/uploads/2024/04/20240426100.pdf",
+  "Office of District & Sessions Judge, Jalandhar — RTI Act 2005 manuals, updated 29.11.2023, Manual 10 — https://cdnbbsr.s3waas.gov.in/s3ec03d54ce9de9df77c579775a7b6b1a4/uploads/2024/05/2024052428.pdf",
+  "Haryana Govt, Finance Department — Report of the Pay Anomalies Commission (with Annexure D: Punjab Finance Dept letters dated 15.12.2011) — https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2022/01/20220131100.pdf",
+  "Govt of Punjab, Dept of Finance Notification No. 09/01/2021-5FP1/671 dated 05.07.2021, Punjab Civil Services (Revised Pay) Rules, 2021, Punjab Govt Gazette (Extra) — Schedule (pay matrix, 6th PPC levels) — copy: https://online.gndu.ac.in/pdf/Final_Gazette_Report_Pay%20Commission.pdf",
+  "S.S.S.C. (High Court of Punjab and Haryana) Detailed Employment Notice No. 37C/SSSC/PB/2026 dated 03.10.2026, Clerk, District Courts of Punjab — https://sssc.gov.in/storage/notices/Advt%20dated%2003.10.2026%20Pb%20Clerk.pdf",
+  "S.S.S.C. Detailed Employment Notice No. 34S/SSSC/PB/2025 dated 25.03.2025, Stenographer Grade-III, Subordinate Courts of Punjab — https://sssc.gov.in/storage/notices/jEqzynxnOc38hVpuEfY4oXGvDDHxNwPx7LOjduua.pdf"
+ ]
+}

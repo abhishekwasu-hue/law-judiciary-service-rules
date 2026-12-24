@@ -1,0 +1,81 @@
+{
+ "state": "Meghalaya",
+ "state_mr": "मेघालय",
+ "matrix_note_mr": "मेघालय 5 वा वेतन आयोग वेतन मॅट्रिक्स (Meghalaya Services (Revision of Pay) Rules, 2018, दि. 01.01.2017 पासून) — स्तर व प्रारंभिक वेतन",
+ "rows": [
+  {
+   "post_hc_mr": "कनिष्ठ प्रशासकीय सहायक (JAA)",
+   "hc": "स्तर 10 (35,100)",
+   "post_dc_mr": "निम्न श्रेणी सहायक (LDA)",
+   "dc": "स्तर 5 (24,700)",
+   "state_emp_mr": "निम्न श्रेणी सहायक, विभाग प्रमुख कार्यालये (मेघालय शासन) स्तर 6 (26,500)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "entry clerical post filled by direct recruitment of graduates (cadre position); HC: Law Dept OM No.LJ(A)58/2003/Pt.II/206 dt. 21.08.2018 (JAA Level-10) + HC Advt HCM.II/109/2020-Rect/49 dt. 14.07.2026 (Rs.35,100); DC: D&SJ South West Khasi Hills Advt dt. 23.02.2022 and dt. 30.03.2026 (LDA Level-5); State: MPSC Advt 15/Pt-1/2025 dt. 15.07.2025 (LDA under Heads of Department, Level 6); entry pays from Meghalaya ROP Rules 2018 First Schedule"
+  },
+  {
+   "post_hc_mr": "लघुलेखक श्रेणी-2",
+   "hc": "स्तर 11 (37,800)",
+   "post_dc_mr": "लघुलेखक श्रेणी-2",
+   "dc": "स्तर 11 (37,800)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC: OM dt. 21.08.2018 (Level-11) + HC Advt Rect/31 dt. 16.06.2025 (Rs.37,800); DC: D&SJ East Garo Hills Advt dt. 12.03.2026 (Level 11: Rs.37,800-86,400) and SWKH Advt dt. 23.02.2022 (Level-11)"
+  },
+  {
+   "post_hc_mr": "ग्रंथालय सहायक (Library Assistant)",
+   "hc": "स्तर 5 (24,700)",
+   "post_dc_mr": "सहायक ग्रंथपाल (Assistant Librarian)",
+   "dc": "स्तर 5 (24,700)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "library post requiring a degree or diploma in Library Science + computer knowledge in both; HC: OM dt. 21.08.2018 (Level-5) + HC Advt Rect/52 dt. 24.09.2026 (Rs.24,700); DC: SWKH Advt dt. 23.02.2022 (Level-5)"
+  },
+  {
+   "post_hc_mr": "चालक (Driver)",
+   "hc": "स्तर 3 (20,600)",
+   "post_dc_mr": "चालक (Driver)",
+   "dc": "स्तर 3 (20,600)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC: OM dt. 21.08.2018 (Level-3) + HC Advt Rect/52 dt. 24.09.2026 (Rs.20,600); DC: SWKH Advt dt. 23.02.2022 (Level-3)"
+  },
+  {
+   "post_hc_mr": "चौकीदार",
+   "hc": "स्तर 1 (17,400)",
+   "post_dc_mr": "चौकीदार (चतुर्थ श्रेणी)",
+   "dc": "स्तर 1 (17,400)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC: OM dt. 21.08.2018 (Level-1) + HC Advt Rect/37 dt. 24.09.2025 (Rs.17,400); DC: SWKH Advt dt. 23.02.2022 (Grade IV Chowkidar Level-1)"
+  },
+  {
+   "post_hc_mr": "अटेंडर (चतुर्थ श्रेणी)",
+   "hc": "स्तर 1 (17,400)",
+   "post_dc_mr": "शिपाई (चतुर्थ श्रेणी)",
+   "dc": "स्तर 1 (17,400)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (entry Grade IV post); HC: OM dt. 21.08.2018 (Attender Level-1); DC: SWKH Advt dt. 23.02.2022 (Grade IV Peon Level-1); entry pay Rs.17,400 from Meghalaya ROP Rules 2018 First Schedule"
+  }
+ ],
+ "q1": {
+  "answer_mr": "अंशतः",
+  "basis_mr": "मेघालय शासनाच्या विधि विभागाच्या कार्यालयीन ज्ञापन क्र. LJ(A)58/2003/Pt.II/206, दि. 21.08.2018 अन्वये उच्च न्यायालयाच्या अधिकारी व कर्मचाऱ्यांना दि. 23.03.2013 पासून 'better pay structure' मंजूर असून, त्यानुसार कनिष्ठ प्रशासकीय सहायक स्तर 10 (35,100) वर आहे, तर राज्य शासनाचा निम्न श्रेणी सहायक स्तर 6 (26,500) व जिल्हा न्यायालयातील निम्न श्रेणी सहायक स्तर 5 (24,700) वर आहे. तथापि, लघुलेखक श्रेणी-2, ग्रंथालय पद, चालक व चतुर्थ श्रेणी पदांचे स्तर उच्च न्यायालय व जिल्हा न्यायालयात समान आहेत."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "ज्ञापन दि. 21.08.2018 केवळ उच्च न्यायालयाच्या अधिकारी व कर्मचाऱ्यांसाठी आहे; दक्षिण-पश्चिम खासी हिल्स जिल्हा न्यायालयाच्या दि. 30.03.2026 च्या जाहिरातीत निम्न श्रेणी सहायकाचा स्तर 5 च आहे (उच्च न्यायालयातील कनिष्ठ प्रशासकीय सहायक स्तर 10)."
+ },
+ "sources": [
+  "Govt of Meghalaya, Law Department O.M. No.LJ(A)58/2003/Pt.II/206 dt. 21.08.2018 (better pay structure for Officers and Staff of Meghalaya High Court), Gazette of Meghalaya Part-IIA No.36 dt. 20.09.2018 — https://megpns.gov.in/gazette/2018/09/20-09-18-IIA.pdf",
+  "High Court of Meghalaya Advertisement HCM.II/109/2020-Rect/49 dt. 14.07.2026 (Court Officer, JAA, Computer Operator) — https://meghalayahighcourt.nic.in/sites/default/files/recruitment/R219.pdf",
+  "High Court of Meghalaya Advertisement HCM.II/109/2020-Rect/31 dt. 16.06.2025 (Stenographer Gr I, Gr II, Computer Operator) — https://meghalayahighcourt.nic.in/sites/default/files/recruitment/R176.pdf",
+  "High Court of Meghalaya Advertisement HCM.II/109/2020-Rect/52 dt. 24.09.2026 (Stenographer Gr I, Library Assistant, Driver) — https://meghalayahighcourt.nic.in/sites/default/files/recruitment/R222.pdf",
+  "High Court of Meghalaya Advertisement HCM.II/109/2020-Rect/37 dt. 24.09.2025 (System Analyst, Asst Protocol Officer, Chowkidar) — https://meghalayahighcourt.nic.in/sites/default/files/recruitment/R189.pdf",
+  "District & Sessions Judge, South West Khasi Hills, Mawkyrwat — Advertisement dt. 23.02.2022 — https://cdnbbsr.s3waas.gov.in/s3ec0338a77aa456fc813af07bb428f236/uploads/2023/10/2023101890.pdf",
+  "District Selection & Promotion Committee, South West Khasi Hills, Mawkyrwat — Advertisement No.SWK/DSJ.42/2020/326 dt. 30.03.2026 — https://cdnbbsr.s3waas.gov.in/s3ec0338a77aa456fc813af07bb428f236/uploads/2026/03/2026033055.pdf",
+  "District & Sessions Judge, East Garo Hills, Williamnagar — Advertisement dt. 12.03.2026 — https://cdnbbsr.s3waas.gov.in/s3ec0420125fd9b2d43e340a35fb0278da/uploads/2026/03/2026031354.pdf",
+  "Meghalaya Public Service Commission Advt No. 15/Pt-1/2025 dt. 15.07.2025 (LDA under Heads of Department, Level 6) — https://mpsc.meghalaya.gov.in/advt/Advt15July2025a.pdf",
+  "Govt of Meghalaya, Finance (Pay Revision) Dept Notification No.F(PR)-77/2017/117 dt. 01.03.2018 — Meghalaya Services (Revision of Pay) Rules, 2018, First Schedule (Pay Matrix) — https://megpolice.gov.in/sites/default/files/Meghalaya_services_revision_of_pay_rules_2018.pdf"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "state": "Odisha",
+ "state_mr": "ओडिशा",
+ "matrix_note_mr": "ओडिशा सुधारित वेतनश्रेणी नियम, 2017 (ORSP Rules, 2017) — वेतन मॅट्रिक्स (स्तर व प्रारंभिक वेतन)",
+ "rows": [
+  {
+   "post_hc_mr": "सहायक कक्ष अधिकारी (Assistant Section Officer, गट-ब; प्रवेश स्तर, पदवीधर, सरळसेवा)",
+   "hc": "स्तर 9 (35,400)",
+   "post_dc_mr": "कनिष्ठ लिपिक-नि-प्रतिलिपिक (Junior Clerk-cum-Copyist; प्रवेश स्तर, +3 पदवीधर, सरळसेवा)",
+   "dc": "स्तर 4 (19,900)",
+   "state_emp_mr": "सहायक कक्ष अधिकारी (गट-ब), महाधिवक्ता कार्यालय — ओडिशा सचिवालय सेवा नियम 2016 नुसार भरती: स्तर 9 (35,400)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position: both are the entry-level direct-recruit ministerial posts with graduation as qualification (HC Rules 2019 App-1 Sl.26; DC Advt 02/2026 eligibility (I)(b)); HC level from HC office order No.3580 dt 22.02.2024"
+  },
+  {
+   "post_hc_mr": "प्रतिलिपिक (Copyist)",
+   "hc": "स्तर 4 (19,900)",
+   "post_dc_mr": "कनिष्ठ लिपिक-नि-प्रतिलिपिक (Junior Clerk-cum-Copyist)",
+   "dc": "स्तर 4 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same designation/function (copyist); HC scale Rs.19,900-63,200 (App-1 Sl.46) = Level-4 of ORSP 2017 matrix as stated in DC Advt 02/2026"
+  },
+  {
+   "post_hc_mr": "कनिष्ठ श्रेणी टंकलेखक / डेटा एंट्री ऑपरेटर (Junior Grade Typist)",
+   "hc": "स्तर 4 (19,900)",
+   "post_dc_mr": "कनिष्ठ टंकलेखक (Junior Typist)",
+   "dc": "स्तर 4 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same designation (typist, entry); HC App-1 Sl.44 Rs.19,900-63,200 = Level-4 per DC Advt 02/2026"
+  },
+  {
+   "post_hc_mr": "कनिष्ठ लघुलेखक (Junior Stenographer)",
+   "hc": "स्तर 7 (25,500)",
+   "post_dc_mr": "लघुलेखक श्रेणी-3 (Stenographer Grade-III)",
+   "dc": "स्तर 7 (25,500)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "entry stenographer post in each establishment; HC App-1 Sl.37 Rs.25,500-81,100 = Level-7 per DC Advt 02/2026"
+  },
+  {
+   "post_hc_mr": "वाहनचालक (Driver)",
+   "hc": "स्तर 4 (19,900)",
+   "post_dc_mr": "वाहनचालक (Driver)",
+   "dc": "स्तर 4 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same designation; HC App-1 Sl.47 Rs.19,900-63,200 = Level-4 per DC Advt 02/2026"
+  }
+ ],
+ "q1": {
+  "answer_mr": "अंशतः",
+  "basis_mr": "उच्च न्यायालयातील प्रवेश स्तरावरील लिपिकवर्गीय पद सहायक कक्ष अधिकारी स्तर 9 (रु. 35,400) वर आहे (उच्च न्यायालय आदेश क्र. 3580 दि. 22.02.2024); हाच स्तर ओडिशा सचिवालय सेवा नियम 2016 अंतर्गत भरल्या जाणाऱ्या राज्य शासनाच्या सहायक कक्ष अधिकारी पदाचा आहे (OPSC जाहिरात क्र. 02/2025-26), आणि सुओ मोटो रिट याचिका 1273/2014 मधील दि. 03.01.2020 च्या आदेशात (परि. 4.1) उच्च न्यायालयाच्या समितीने पदे 'State Secretariat Staffing Pattern' च्या धर्तीवर सुचविल्याचे नमूद आहे. मात्र टंकलेखक, लघुलेखक, प्रतिलिपिक, वाहनचालक ही पदे उच्च न्यायालय व दुय्यम न्यायालयात समान स्तरावर (स्तर 4 / स्तर 7) आहेत."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "दुय्यम न्यायालयातील प्रवेश स्तरावरील लिपिक पद (कनिष्ठ लिपिक-नि-प्रतिलिपिक, +3 पदवी अर्हता) जिल्हा न्यायाधीश, जगतसिंगपूर यांच्या जाहिरात क्र. 02/2026 दि. 21.05.2026 नुसार स्तर 4 (रु. 19,900) वरच आहे, तर उच्च न्यायालयातील प्रवेश स्तरावरील सहायक कक्ष अधिकारी स्तर 9 (रु. 35,400) वर आहे."
+ },
+ "sources": [
+  "The High Court of Orissa (Appointment of Staff and Conditions of Service) Rules, 2019, consolidated till 31.10.2026, Appendix-1 — https://www.orissahighcourt.nic.in/uploads/ascsr/Consolidated_ascsr_Rules.pdf",
+  "High Court of Orissa office order No. 3580 dt. 22.02.2024 (ASO, Level-9) — https://www.orissahighcourt.nic.in/uploads/recruitment/recruitment-1708600332.pdf",
+  "Office of the District Judge, Jagatsinghpur, Advertisement No. 02/2026 dt. 21.05.2026 — https://cdnbbsr.s3waas.gov.in/s3ec03f7cfdde9db36af8e0d9a6d123d5c/uploads/2026/05/2026052118.pdf",
+  "OPSC Advertisement No. 02 of 2025-26 (ASO, Office of the Advocate General, Odisha) — https://opsc.gov.in/wp-content/uploads/2025/05/022526.pdf",
+  "High Court of Orissa, Suo motu W.P.(C) No. 1273 of 2014, order dt. 03.01.2020 — https://www.orissahighcourt.nic.in/uploads/pil_orders/WPC_1273_2014_2020_01_03.pdf",
+  "Also consistent (not in proof PDF): HC Advt. No. 01 of 2021 (ASO Rs.35,400-1,12,400) https://www.orissahighcourt.nic.in/uploads/recruitment/recruitment_1613551559.pdf; HC RTI 4(1)(b) staff list https://www.orissahighcourt.nic.in/4(1)(b)RTI.pdf; DC Balasore Advt 01/2025 https://cdnbbsr.s3waas.gov.in/s3ec030a2a51dac6138826127f09350046/uploads/2025/05/2025052671.pdf; DC Ganjam Advt 01/2025 (6th-pay GP 1900->L4, 2400->L7, 2000->L5) https://cdnbbsr.s3waas.gov.in/s3ec03334467d41d5cf21e234465a1530b/uploads/2025/07/2025070937.pdf"
+ ]
+}
