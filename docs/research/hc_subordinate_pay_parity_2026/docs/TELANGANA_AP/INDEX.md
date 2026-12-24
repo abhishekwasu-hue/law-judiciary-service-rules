@@ -1,0 +1,9 @@
+# TELANGANA_AP — saved documents
+
+| File | Document | Official URL | What it confirms |
+|---|---|---|---|
+| TS_GO51_2021.pdf | Telangana G.O.Ms.No.51, Finance (HRM.IV), 11.06.2021 — RPS 2020 (GO body + Schedule I, 17 pp.) | https://cag.gov.in/uploads/media/T-S-G-O-Ms-No-51-063086719565106-07241759.pdf | In force 01.07.2018, benefit 01.04.2020, fitment 30%; para 5 (all State employees); para 7 (separate orders for HC officers and staff); para 8(b) judicial officers excluded; master scale |
+| TS_GO51_2021_ScheduleII_extract.txt | Same GO, full copy with Schedule II (text extract via WebFetch; curl returned HTML) | https://pjtau.edu.in/files/budget/2021/01-GOMsNO51Dt11-06-2021.pdf | Section 03 High Court of Telangana (pp.27-29), Secretariat (pp.33-38), 20(e) Judicial Department (pp.232-234): all TS HC and district-court figures |
+| AP_RPS2022_CirMemo_13032023_extract.txt | AP Finance (PC-TA) Circular Memo No.1960939/5/PC-TA/2023, 13.03.2023 — RPS 2022 cadre scales (text extract via WebFetch; curl returned HTML) | https://apfinance.gov.in/uploads/index-docs/Pay_Scales_RPS_2022_Cir.Memo.pdf | Section 03 High Court of AP (pp.9-11, footnote G.O.Ms.No.121 dt 15.06.2022), 21(e) Judicial Department (pp.189-190): all AP HC and district-court figures |
+| AP_HC_Notif_01_2026.pdf | HC of AP Notification No.01/2026/Estt., 20.03.2026 | https://aphc.gov.in/docs/notification_1774248554_0.pdf | HC pay: Section Officer 57100-147760, Computer Operator 40970-124380, U.D. Steno printed 34580-127480, Assistant/Examiner/Typist/Copyist 25220-80910, Office Subordinate 20000-61960 |
+| AP_HC_Notif_02_2026.pdf | HC of AP Notification No.02/2026/Estt., 20.03.2026 | https://aphc.gov.in/docs/notification_1774248753_0.pdf | Court Master/PS 57100-…-147760; 12 of 32 posts by transfer incl. District Judiciary employees |

@@ -1,0 +1,10 @@
+# UTTAR PRADESH — saved documents
+
+| File | Document | Official URL | Confirms |
+|---|---|---|---|
+| hc_advt_ro_aro_2026.pdf | Allahabad HC Abridged Advt. No. 02/2026 (RO/ARO/Computer Assistant), 01.06.2026 | https://www.allahabadhighcourt.in/event/event_25859_01-06-2026.pdf | RO Level-8 (47600-151100), ARO Level-7 (44900-142400), Computer Assistant Level-04 (25500-81100) |
+| hc_advt_ps1_2026.pdf | Allahabad HC Advt. No. 01/2026 (Private Secretary Grade-I), 12.03.2026 | https://allahabadhighcourt.in/event/event_24973_12-03-2026.pdf | PS Grade-I Level 10 (56100-177500) |
+| hc_notif_promotion_JR_DR_AR_01-07-2025.pdf | Allahabad HC Establishment Section Notification Nos. 23-26, 01.07.2025 | https://www.allahabadhighcourt.in/event/event_22550_01-07-2025.pdf | Joint Registrar Level-13 (123100-215900), Deputy Registrar Level-12 (78800-209200), Assistant Registrar Level-11 (67700-208700), Section Officer Level-10 (56100-177500) |
+| hc_staff_rules_1976.pdf | Allahabad HC Officers and Staff (Conditions of Service and Conduct) Rules, 1976 (to 01.07.2025) | https://www.allahabadhighcourt.in/rules/TheHighCourtOfficersStaffRules1976_01-07-2025.pdf | Art. 229(2) rules; Rule 3(I)-(III) strength and Secretariat ratio; Rule 36 pay by Chief Justice with Governor's approval (verbatim) |
+| dc_service_rules_2013.pdf | U.P. State District Court Service Rules, 2013 (amended to 2026), Notification 1060/VII-nyaya-2-2013, 04.07.2013 | https://www.allahabadhighcourt.in/rules/UttarPradeshStateDistrictCourtServiceRules2013_10-07-2026.pdf | Art. 309 proviso, Governor in consultation with HC; Shetty Commission basis; Schedule A pay bands / grade pay of all posts; note "subject to revision by the State Government" |
+| up_GO_65-2016_7thCPC_pay_matrix_20-12-2016.pdf | U.P. Finance (Vetan Aayog) Anubhag-2 GO No. 65/2016, 20.12.2016 (copy on uppolice.gov.in) | https://www.uppolice.gov.in/site/writereaddata/siteContent/201705121752489243ACP_7_Pay.pdf | State 7th CPC pay matrix from 01.01.2016; grade pay to level table (GP 2000 = L3, 2800 = L5, 4200 = L6, 4600 = L7, PB-3 GP 5400 = L10 etc.) |

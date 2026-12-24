@@ -1,0 +1,40 @@
+Andhra Pradesh Finance (PC-TA) Department Circular Memo No.1960939/5/PC-TA/2023, dated 13.03.2023 - RPS 2022 Department-wise Cadre Scales
+Official URL: https://apfinance.gov.in/uploads/index-docs/Pay_Scales_RPS_2022_Cir.Memo.pdf
+(curl got an HTML page, not the PDF; text read through WebFetch text extraction on 24.12.2026.)
+
+Section 03. HIGH COURT OF ANDHRA PRADESH (printed pp.9-11): Sl. | Category | RPS 2015 | RPS 2022
+1 Registrar General | 96110-120930 | 147760-195840 (From Judicial Service)
+2-10 Registrars / Principal Secretary to CJ | 87130-110850 | 133900-179000
+11 Joint Registrar | 73270-108330 | 112610-174790
+12-14 Deputy Registrar / PPS / PS to CJ | 56870-105810 | 87480-170580
+15 Assistant Registrar | 46060-98440 | 70850-158880
+17 Court Masters/Personal Secretaries to Judges and Registrars | 37100-91450 | 57100-147760
+18 Section Officer/Scrutiny/Court/Accounts Officer | 37100-91450 | 57100-147760
+19 Translator Deputy Section Officer | 28940-78910 | 44570-127480
+20-23 Overseer / Assistant Section Officer / Computer Operator / Assistant Librarian | 26600-77030 | 40970-124380
+24 Librarian Gr-II | 23100-67990 | 35570-109910
+25 U.D. Steno | 22460-66330 | 34580-107210
+26-33 Assistants / Typist / Asst Overseer / Reader & Examiner / Copyist / Telex Op / Telephone Op / Stenographer | 16400-49870 | 25220-80910
+34-36 Drivers / Shroff / Book-Keeper | 15460-47330 | 23780-76730
+37-42 Lift Op / Record Assistant / Roneo Op / Copying Machine Op / Binder / Book Bearer | 15030-46060 | 23120-74770
+43 Jamedar | 14600-44870 | 22460-72810 ; 44 Dafedar | 13390-41380 | 20600-63660
+45-46 Office Subordinate / Watchmen | 13000-40270 | 20000-61960
+Footnote: "* As per G.O. Ms. No.121 Finance (PC-TA) Department, dated 15.06.2022."
+
+Section 21(e). JUDICIAL DEPARTMENT (printed pp.189-190):
+12 Chief Administrative Officer | 42490-96110 | 65360-154980
+13 Senior Sheristedar/Senior Superintendent | 29760-80930 | 45830-130580
+14 Stenographer Gr-I | 29760-80930 | 45830-130580
+15 Superintendent/Sheristedar | 28940-78910 | 44570-127480
+16 Stenographer Gr-II | 25140-73270 | 38720-118390
+17 Senior Assistant | 22460-66330 | 34580-107210
+18 Stenographer Gr-III | 22460-66330 | 34580-107210 (p.190)
+19 Junior Assistant | 16400-49870 | 25220-80910
+20 Typist | 16400-49870 | 25220-80910
+21 Field Assistant | 16400-49870 | 25220-80910
+22 Examiner | 15460-47330 | 23780-76730
+23 Copyist | 15460-47330 | 23780-76730
+24 Driver | 15460-47330 | 23780-76730
+25 Process Server | 15460-47330 | 23780-76730
+28 Record Assistant | 15030-46060 | 23120-74770
+31 Office Subordinate | 13000-40270 | 20000-61960

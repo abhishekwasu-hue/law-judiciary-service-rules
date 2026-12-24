@@ -1,0 +1,9 @@
+# KARNATAKA — saved documents
+| File | Document | Official URL | What it confirms |
+|---|---|---|---|
+| citycivil2022.pdf | City Civil Court, Bengaluru, Notification ADM-I(A)/246/2022, 20.04.2022 | https://cdnbbsr.s3waas.gov.in/s3ec01366f0bc7bd1d4bf414073cabbadf/uploads/2023/08/2023080252.pdf | 2022 State scales: Steno Gr-III 27650–52650, Typist 21400–42000, Process Server 19950–37900, Peon 17000–28950 |
+| chikkaballapur.pdf (+ chk_p2/p4/p6/p7.png page images) | Prl. District & Sessions Judge, Chikkaballapur, Notification ADM.01/2026, 09.12.2026 (Kannada scan) | https://cdnbbsr.s3waas.gov.in/s3ec01e4a93f0332b2519177ed55741ea4/uploads/2026/12/2026121914.pdf | 2026 State scales: Steno Gr-III 44425–83700 (p.2), Typist 34100–67600 (p.4), Process Server 31775–61300 (p.6), Peon 27000–46675 (p.7); recruitment under 1982 Rules + 2007 amendment |
+| hc_typist_2019.txt | High Court of Karnataka, HCRB 6/2019, 09.04.2019 (text extract) | https://karnatakajudiciary.kar.nic.in/recruitmentNotifications/Typing_2019_Notification.pdf | HC Typist Rs.25,500–81,100 under HC (O&O) Revised Pay Rules 2018 |
+| hc_driver_2023.txt | High Court of Karnataka, HCRB 13/2022, 06.03.2023 (text extract) | https://recruitmenthck.kar.nic.in/hck/drvr/N202317.pdf | HC Driver 25500–81100 (Level-4) |
+| hc_cableoperator_2023.txt | High Court of Karnataka, HCRB 12/2022, 16.06.2023 (text extract) | https://karnatakajudiciary.kar.nic.in/recruitmentNotifications/gdc2023/Notification_cableoperator.pdf | HC Group D 19,900–63,200 (Level-2) |
+| wp2851.pdf | WP 2851/2022, High Court of Karnataka, order Feb 2024 (copy published by LiveLaw) | https://www.livelaw.in/pdf_upload/wp2851-22-22-02-2024-526181.pdf | 2018 Rules (notified 06.03.2018, w.e.f. 06.10.2004) adopt CCS (RP) Rules 2008 and 2016 for HC staff (para 10); Rule 6(b) text (para 15) |

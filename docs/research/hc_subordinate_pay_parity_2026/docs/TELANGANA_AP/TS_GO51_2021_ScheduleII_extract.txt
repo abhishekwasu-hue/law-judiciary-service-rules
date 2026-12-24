@@ -1,0 +1,41 @@
+Telangana G.O.Ms.No.51, Finance (HRM.IV) Department, dated 11.06.2021 - Revised Pay Scales 2020
+Full copy (with Schedule II, department-wise scales): https://pjtau.edu.in/files/budget/2021/01-GOMsNO51Dt11-06-2021.pdf
+(curl got an HTML page, not the PDF; text read through WebFetch text extraction on 24.12.2026. GO body + Schedule I saved separately as TS_GO51_2021.pdf from cag.gov.in.)
+
+Schedule II, section 03. HIGH COURT OF TELANGANA (printed pp.27-29): Sl. | Category | Posts | Existing (RPS 2015) | Revised (RPS 2020)
+1  Registrar General | 96110-120930 | 140470-176830
+   Registrars (Vigilance, Admn., Judicial etc.) | 87130-110850 | 127310-162070
+   Joint Registrar | 73270-108330 | 106990-158380
+   Deputy Registrar | 56870-105810 | 89780-154690
+   Assistant Registrar | 46060-98440 | 67300-143890
+   Court Masters/P.S. to Judges/P.S. to Registrar (Sl.21 and 26, 149 posts) | 37100-91450 | 54220-133630
+   Section Officer / Scrutiny Officer / Court Officer | 37100-91450 | 54220-133630
+27 Translator | 28940-78910 | 42300-115270 ; Deputy Section Officer | 28940-78910 | 42300-115270
+31 Computer Operator (19) | 26600-77030 | 38890-112510 ; Assistant Section Officer (102) | 26600-77030 | 38890-112510
+33 U.D. Steno (2) | 22460-66330 | 32810-96890
+37 Reader & Examiner (69) | 16400-49870 | 24280-72850
+38 Typist (70) | 16400-49870 | 24280-72850
+39 Copyist (81) | 16400-49870 | 24280-72850
+41 Assistant (218) | 16400-49870 | 24280-72850
+46 Record Assistant (85) | 15030-46060 | 22240-67300
+   Office Subordinate (493) | 13000-40270 | 19000-58850
+
+Secretariat (GAD S.U., printed pp.33-38): Assistant Secretary 46060-98440 -> 67300-143890; Section Officer 37100-91450 -> 54220-133630; ASO 26600-77030 -> 38890-112510.
+
+Schedule II, section 20(e). JUDICIAL DEPARTMENT (printed pp.232-234); rows 1-11 judicial officers.
+12 Chief Administrative Officer | 42490-96110 | 62110-140470 (p.232)
+13 Senior Sheristedar/Senior Superintendent | 29760-80930 | 43490-118230 (p.232)
+14 Superintendent/Sheristedar | 28940-78910 | 42300-115270 (p.233)
+15 Senior Assistant | 22460-66330 | 32810-96890
+16 Junior Assistant | 16400-49870 | 24280-72850
+17 Stenographer Gr-III | 22460-66330 | 32810-96890
+18 Stenographer Gr-II | 25140-73270 | 36750-106990
+19 Stenographer Gr-I | 29760-80930 | 43490-118230
+20 Typist | 16400-49870 | 24280-72850
+21 Field Assistant | 16400-49870 | 24280-72850
+22 Examiner | 15460-47330 | 22900-69150
+23 Copyist | 15460-47330 | 22900-69150
+24 Driver | 15460-47330 | 22900-69150
+25 Process Server | 15460-47330 | 22900-69150
+28 Record Assistant | 15030-46060 | 22240-67300 (p.234)
+31 Office Subordinate | 13000-40270 | 19000-58850 (p.234)
