@@ -77,8 +77,8 @@ def english_spans(text):
     """Character indices of `text` that belong to an English statement (keep English digits)."""
     import font_rule
     keep = set()
-    if not font_rule.deva(text):
-        return set(range(len(text)))
+    if not font_rule.deva(text):   # digits-only text (a table cell "4200") is Marathi; Latin text is English
+        return set(range(len(text))) if font_rule.LATIN_RE.search(text) else set()
     for m in _QUOTE_RE.finditer(text):
         if not font_rule.deva(m.group(0)) and font_rule.LATIN_RE.search(m.group(0)):
             keep.update(range(m.start(), m.end()))
