@@ -182,7 +182,8 @@ def add(body, sect, proto, doc, text, bold=None, left=None, first=None):
 
 
 TABLE_PT = 11   # table text size (pt)
-NOTE_PT, NOTE_LINE = 14, 1.5   # §4.54: note text size (pt) and line spacing (multiple)
+NOTE_PT, NOTE_LINE = 14, 1.5
+NOTE_SUB_LETTERS = ["अ", "ब", "क", "ड", "ई", "फ", "ग", "ह", "ज", "झ", "ट", "ठ", "ण", "त", "थ"]   # §4.55   # §4.54: note text size (pt) and line spacing (multiple)
 CELL_PAD_CM = 0.40   # Word's default left + right cell margins (0.19 cm each) + the border
 _ZERO = set(range(0x0900, 0x0903)) | {0x093A, 0x093C, 0x094D, 0x0962, 0x0963} | set(range(0x0941, 0x0949)) \
     | set(range(0x0951, 0x0958))
@@ -311,7 +312,7 @@ def uo_lines(spec):
             f"क्रमांक {_blank(u.get('no'))} दिनांक {_blank(u.get('date'))}"]
 
 
-SUB_MARK_RE = re.compile(r"^\s*(\(\s*(?:[0-9०-९]{1,3}|[अ-औ]|[a-z]{1,4})\s*\)|[0-9०-९]{1,3}\))\s*")
+SUB_MARK_RE = re.compile(r"^\s*(\(\s*(?:[0-9०-९]{1,3}|[अ-ह]|[a-z]{1,4})\s*\)|[0-9०-९]{1,3}\))\s*")
 
 
 def build_note(spec, out):
@@ -330,12 +331,15 @@ def build_note(spec, out):
         if isinstance(t, dict):
             add_table(d, sect, t["table"], t.get("bold_last", False)); last = None; continue
         last = add(body, sect, numbered, d, f"{k}.\t{t}"); k += 1
-        for s in subs.get(str(i), []):
+        for si, s in enumerate(subs.get(str(i), [])):
             # INSTRUCTIONS §4.37 D1 (05.11.2026): a sub-point "(1) …" / "(अ) …" / "1) …" hangs like the office's Word
             # numbering — marker at 1 cm, text and its wrapped lines at 2 cm; an item without a marker stays as before
             m = SUB_MARK_RE.match(s)
             if m:
-                last = add(body, sect, numbered, d, f"{m.group(1)}\t{s[m.end():]}", left=Cm(2.0), first=Cm(-1.0))
+                # INSTRUCTIONS §4.55 (Abhi 24.12.2026): note sub-points are lettered (अ), (ब), (क), (ड), (ई) … in order,
+                # whatever marker the spec carries
+                mark = f"({NOTE_SUB_LETTERS[si]})" if si < len(NOTE_SUB_LETTERS) else m.group(1)
+                last = add(body, sect, numbered, d, f"{mark}\t{s[m.end():]}", left=Cm(2.0), first=Cm(-1.0))
             else:
                 last = add(body, sect, numbered, d, f"\t{s}", left=Cm(1.0), first=Cm(-0.0))
     # The signatures never stand alone on a page: the last body para ("सबब, …"), the blank line and every signer line but
@@ -380,6 +384,14 @@ def build_note(spec, out):
     for para in d.paragraphs:
         for r in para.runs:
             r.font.size = Pt(NOTE_PT)
+            rpr = r._element.get_or_add_rPr()   # Marathi runs are complex script: their size is w:szCs (22.12.2026 fix)
+            for e in rpr.findall(qn("w:szCs")): rpr.remove(e)
+            szcs = rpr.makeelement(qn("w:szCs"), {qn("w:val"): str(NOTE_PT * 2)}); rpr.append(szcs)
+        ppr = para._p.pPr
+        mrk = ppr.find(qn("w:rPr")) if ppr is not None else None
+        if mrk is not None:   # the paragraph mark too (empty lines keep the same height)
+            for tag in ("w:sz", "w:szCs"):
+                for e in mrk.findall(qn(tag)): e.set(qn("w:val"), str(NOTE_PT * 2))
         ls = para.paragraph_format.line_spacing
         if isinstance(ls, float) and 1.2 < ls < 1.45:
             para.paragraph_format.line_spacing = NOTE_LINE
