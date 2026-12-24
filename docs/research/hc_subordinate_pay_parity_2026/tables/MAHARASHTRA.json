@@ -1,0 +1,232 @@
+{
+ "state": "Maharashtra",
+ "state_mr": "महाराष्ट्र",
+ "matrix_note_mr": "महाराष्ट्र नागरी सेवा (सुधारित वेतन) नियम, 2019 — वेतन मॅट्रिक्स (S-स्तर व प्रारंभिक वेतन); 6 व्या वेतन आयोगातील वेतनश्रेणी त्या नियमांच्या परिशिष्ट-एक व दोननुसार रूपांतरित",
+ "rows": [
+  {
+   "post_hc_mr": "सहायक प्रबंधक",
+   "hc": "S-26 (82,200)",
+   "post_dc_mr": "प्रबंधक, जिल्हा व सत्र न्यायालय",
+   "dc": "S-20 (56,100)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.2 & report para 6(1): at par with Asst. Registrar, HC; HC scale GR 19.04.2022 (C.R.95) Sr.12; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "सहायक प्रबंधक",
+   "hc": "S-26 (82,200)",
+   "post_dc_mr": "प्रबंधक / अतिरिक्त प्रबंधक, नगर दिवाणी व सत्र न्यायालय, मुंबई",
+   "dc": "S-23 (67,700)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee report para 6(1), Annex-A p.1-2: same pay for Registrars of all establishments at par with Asst. Registrar, HC; GR 19.04.2022 (C.R.95) Sr.12; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "सहायक प्रबंधक",
+   "hc": "S-26 (82,200)",
+   "post_dc_mr": "प्रबंधक, लघुवाद न्यायालय, मुंबई / मुख्य न्यायदंडाधिकारी न्यायालय, मुंबई",
+   "dc": "S-16 (44,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee report para 6(1), Annex-A p.1-2; GR 19.04.2022 (C.R.95) Sr.12; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "सहायक प्रबंधक",
+   "hc": "S-26 (82,200)",
+   "post_dc_mr": "प्रबंधक, कौटुंबिक न्यायालय",
+   "dc": "S-20 (56,100)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee report para 6(1), Annex-A p.1-2 (Family Courts Registrar PB-3 GP 5400); GR 19.04.2022 (C.R.95) Sr.12; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "कक्ष अधिकारी",
+   "hc": "S-20 (56,100), 4 वर्षांनंतर S-23 (67,700)",
+   "post_dc_mr": "अधीक्षक / शिरस्तेदार, जिल्हा व सत्र न्यायालय",
+   "dc": "S-16 (44,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.5 & report para 6(2): at par with Section Officer, HC; HC scale GR 19.04.2022 (C.R.95) Sr.16; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "कक्ष अधिकारी",
+   "hc": "S-20 (56,100), 4 वर्षांनंतर S-23 (67,700)",
+   "post_dc_mr": "अधीक्षक, कौटुंबिक न्यायालय",
+   "dc": "S-16 (44,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.5: Superintendent of all establishments at par with Superintendent of District Establishment (= Section Officer, HC); GR 19.04.2022 (C.R.95) Sr.16; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "कक्ष अधिकारी",
+   "hc": "S-20 (56,100), 4 वर्षांनंतर S-23 (67,700)",
+   "post_dc_mr": "सहायक प्रबंधक / मुख्य अधीक्षक, नगर दिवाणी व सत्र न्यायालय, मुंबई",
+   "dc": "S-14 (38,600)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.4-5: recommended at par with Superintendent of District Establishment (= Section Officer, HC); GR 19.04.2022 (C.R.95) Sr.16; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "लेखा अधिकारी",
+   "hc": "S-20 (56,100)",
+   "post_dc_mr": "लेखा अधिकारी, नगर दिवाणी व सत्र न्यायालय, मुंबई",
+   "dc": "S-16 (44,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Same designation; Special Committee Annex-A p.4-5 recommends PB-2 GP 5400; HC scale GR 19.04.2022 (C.R.95) Sr.19; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "सहायक कक्ष अधिकारी",
+   "hc": "S-18 (49,100)",
+   "post_dc_mr": "अतिरिक्त / सहायक अधीक्षक, जिल्हा व सत्र न्यायालय",
+   "dc": "S-15 (41,800)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.7: at par with Asst. Section Officer, HC; HC scale GR 11.01.2023 (C.R.104) Sr.11; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "सहायक कक्ष अधिकारी",
+   "hc": "S-18 (49,100)",
+   "post_dc_mr": "अधीक्षक / शिरस्तेदार / नाझिर, नगर दिवाणी व सत्र न्यायालय, मुंबई",
+   "dc": "S-14 (38,600)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.6-7: at par with Asst. Superintendent of District Establishment (= ASO, HC); GR 11.01.2023 (C.R.104) Sr.11; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "सहायक कक्ष अधिकारी",
+   "hc": "S-18 (49,100)",
+   "post_dc_mr": "न्यायिक लिपिक / मुख्य लिपिक, मुख्य न्यायदंडाधिकारी न्यायालय, मुंबई",
+   "dc": "S-13 (35,400)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.6-7: at par with Asst. Superintendent of District Establishment (= ASO, HC); GR 11.01.2023 (C.R.104) Sr.11; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "न्यायमूर्तींचे स्वीय सहायक",
+   "hc": "S-23 (67,700)",
+   "post_dc_mr": "लघुलेखक (श्रेणी-1), जिल्हा व सत्र न्यायालय",
+   "dc": "S-17 (47,600)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.23 & report para 6(4): at par with Personal Assistant, HC; HC scale GR 19.04.2022 (98/C.R.32) Sr.4; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "लघुलेखक (उच्च श्रेणी)",
+   "hc": "S-20 (56,100)",
+   "post_dc_mr": "लघुलेखक (श्रेणी-2), जिल्हा व सत्र न्यायालय",
+   "dc": "S-15 (41,800)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.23 & report para 6(4); HC scale GR 11.01.2023 (C.R.104) Sr.7; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "लघुलेखक (निम्न श्रेणी)",
+   "hc": "S-18 (49,100)",
+   "post_dc_mr": "लघुलेखक (श्रेणी-3), जिल्हा व सत्र न्यायालय",
+   "dc": "S-14 (38,600)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.23 & report para 6(4); HC scale GR 11.01.2023 (C.R.104) Sr.8; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "लिपिक / लिपिक-टंकलेखक / सेक्शन रायटर",
+   "hc": "S-10 (29,200)",
+   "post_dc_mr": "लिपिक-टंकलेखक, जिल्हा व सत्र न्यायालय",
+   "dc": "S-6 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.14 & report para 6(5): transferable post, at par with Clerk, HC; HC scale GR 11.01.2023 (C.R.104) Sr.18; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "लिपिक / लिपिक-टंकलेखक / सेक्शन रायटर",
+   "hc": "S-10 (29,200)",
+   "post_dc_mr": "टंकलेखक / सेक्शन रायटर / कोर्ट कीपर, नगर दिवाणी व सत्र न्यायालय, मुंबई",
+   "dc": "S-6 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.12, 14: at par with Clerk of District Establishment (= Clerk, HC); GR 11.01.2023 (C.R.104) Sr.18; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "लिपिक / लिपिक-टंकलेखक / सेक्शन रायटर",
+   "hc": "S-10 (29,200)",
+   "post_dc_mr": "दूरध्वनी चालक / ग्रंथपाल, नगर दिवाणी व सत्र न्यायालय व लघुवाद न्यायालय, मुंबई",
+   "dc": "S-7 (21,700)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.11: upgraded at par with Clerk and Driver; GR 11.01.2023 (C.R.104) Sr.18; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "स्टाफ कार चालक",
+   "hc": "S-10 (29,200)",
+   "post_dc_mr": "वाहनचालक, जिल्हा व सत्र न्यायालय",
+   "dc": "S-6 (19,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.14 & report para 6(5): transferable post, at par with Driver, HC; HC scale GR 11.01.2023 (C.R.104) Sr.19; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "बुक बाइंडर / बाइंडर",
+   "hc": "S-10 (29,200)",
+   "post_dc_mr": "बुक बाइंडर, जिल्हा व सत्र न्यायालय",
+   "dc": "S-5 (18,000)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Same designation; Special Committee Annex-A p.14 recommends GP 2400 in proportion to the HC Group C post; HC scale GR 11.01.2023 (C.R.104) Sr.22; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "हवालदार",
+   "hc": "S-10 (29,200)",
+   "post_dc_mr": "हवालदार / मुकादम, जिल्हा व सत्र न्यायालय",
+   "dc": "S-4 (17,100)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Same designation; Special Committee Annex-A p.15, 17 recommends PB-1 GP 1800; HC scale GR 11.01.2023 (C.R.104) Sr.28; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "नाईक / लिफ्टमन",
+   "hc": "S-4 (17,100)",
+   "post_dc_mr": "नाईक / लिफ्टमन, जिल्हा व सत्र न्यायालय",
+   "dc": "S-3 (16,600)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.15, 17: at par with Naik, Liftman, etc. of HC; HC scale GR 11.01.2023 (C.R.104) Sr.40-41; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "शिपाई",
+   "hc": "S-3 (16,600)",
+   "post_dc_mr": "शिपाई, जिल्हा व सत्र न्यायालय",
+   "dc": "S-1 (15,000)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.19 & report para 6(5): transferable post, at par with Peon, HC; HC scale GR 11.01.2023 (C.R.104) Sr.47; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  },
+  {
+   "post_hc_mr": "हमाल / पहारेकरी / गार्डन मजदूर",
+   "hc": "S-3 (16,600)",
+   "post_dc_mr": "हमाल / सफाईगार / पहारेकरी / माळी, जिल्हा व सत्र न्यायालय",
+   "dc": "S-1 (15,000)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Special Committee Annex-A p.18-19: at par with Peon of District Establishment (= Peon, HC); HC scale GR 11.01.2023 (C.R.104) Sr.45-50; 6th-pay grade pay converted to S-level/entry pay per MCS (Revised Pay) Rules 2019, Annexure-II pay matrix"
+  }
+ ],
+ "q1": {
+  "answer_mr": "होय",
+  "basis_mr": "विधि व न्याय विभागाच्या, वित्त विभागाच्या सहमतीने निर्गमित शासन निर्णय दि. 19.04.2022 (दोन) व दि. 11.01.2023 अन्वये उच्च न्यायालयातील कर्मचाऱ्यांची 6 व्या वेतन आयोगानुसारची विद्यमान (राज्य शासकीय) वेतनश्रेणी उंचावण्यात आली आहे (उदा. लिपिक S-6 (19,900) वरून S-10 (29,200), लघुलेखक (उच्च श्रेणी) S-15 (41,800) वरून S-20 (56,100), शिपाई S-1 (15,000) वरून S-3 (16,600)), प्रत्यक्ष लाभ दि. 01.04.2011 पासून. दुय्यम न्यायालयातील कर्मचारी महाराष्ट्र नागरी सेवा (सुधारित वेतन) नियमांनुसार राज्य शासकीय वेतनश्रेणीवरच आहेत (उच्च न्यायालयाचे पत्र दि. 31.01.2025)."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "मा. न्यायमूर्ती श्री. एस. व्ही. कोतवाल व श्री. एन. जे. जामदार यांच्या विशेष समितीच्या दि. 30.01.2025 च्या अहवालानुसार दुय्यम न्यायालयातील सर्व संवर्गांना दि. 01.01.2006 पासून उच्च न्यायालयाप्रमाणे वेतनश्रेणी देण्याचा प्रस्ताव मा. उच्च न्यायालयाने दि. 31.01.2025 रोजी शासनास सादर केला आहे. वित्त विभागाने प्रस्ताव मान्य करता येणार नाही असे अभिप्राय दिले असून (थकबाकी रु. 5,131.62 कोटी), प्रस्ताव मा. मुख्यमंत्री स्तरावर शासनाच्या विचाराधीन आहे; शासनाने दि. 20.11.2026 रोजी मागविलेली खर्चाची माहिती मा. उच्च न्यायालयाने दि. 23.11.2026 रोजी सादर केली आहे."
+ },
+ "sources": [
+  "शासन निर्णय संकीर्ण-2021/प्र.क्र.95/का.6, दि. 19.04.2022 (संकेतांक 202204191549468012) — https://gr.maharashtra.gov.in",
+  "शासन निर्णय संकीर्ण-2021/98/प्र.क्र.32/का.6, दि. 19.04.2022 (संकेतांक 202204191851066912) — https://gr.maharashtra.gov.in",
+  "शासन निर्णय संकीर्ण-2022/प्र.क्र.104/का-6, दि. 11.01.2023 (संकेतांक 202301111807499612) — https://gr.maharashtra.gov.in",
+  "शासन शुद्धिपत्रक संकीर्ण-2021/प्र.क्र.95/का.6, दि. 10.01.2025 (संकेतांक 202501101845352212) — https://gr.maharashtra.gov.in",
+  "महाराष्ट्र नागरी सेवा (सुधारित वेतन) नियम, 2019, वित्त विभाग अधिसूचना क्र. RPS-2019/CR-1/SER-9, दि. 30.01.2019 (परिशिष्ट-एक व दोन, वेतन मॅट्रिक्स) — विधि व न्याय विभाग नस्ती संकिर्ण-2025/143/प्र.क्र.28/का.6",
+  "मा. उच्च न्यायालय, मुंबई यांचे पत्र क्र. B(Gen)-1001/2025/256, दि. 31.01.2025 व विशेष समितीचा अहवाल दि. 30.01.2025 (परिशिष्ट 'अ') — विधि व न्याय विभाग नस्ती संकिर्ण-2025/143/प्र.क्र.28/का.6",
+  "मा. उच्च न्यायालय, मुंबई यांचे पत्र क्र. B(Gen)-1001/2026/2144, दि. 23.11.2026 — विधि व न्याय विभाग नस्ती संकिर्ण-2025/143/प्र.क्र.28/का.6",
+  "विधि व न्याय विभाग, कार्यासन-6 — प्र.क्र.28/2025 अद्ययावत सारांश (दि. 02.11.2026 रोजीची स्थिती) — विधि व न्याय विभाग नस्ती संकिर्ण-2025/143/प्र.क्र.28/का.6"
+ ]
+}

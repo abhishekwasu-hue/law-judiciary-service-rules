@@ -1,0 +1,138 @@
+{
+ "state": "Andhra Pradesh",
+ "state_mr": "आंध्र प्रदेश",
+ "matrix_note_mr": "आंध्र प्रदेश सुधारित वेतनश्रेणी 2022 (RPS 2022) — वेतनश्रेणी (वेतन मॅट्रिक्स नाही)",
+ "rows": [
+  {
+   "post_hc_mr": "सहायक",
+   "hc": "रु. 25,220–80,910",
+   "post_dc_mr": "कनिष्ठ सहायक",
+   "dc": "रु. 25,220–80,910",
+   "state_emp_mr": "कनिष्ठ सहायक (सामायिक संवर्ग) रु. 25,220–80,910",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (entry clerk); Cir. Memo 13.03.2023 sec. 03, 21(e), 10"
+  },
+  {
+   "post_hc_mr": "टंकलेखक",
+   "hc": "रु. 25,220–80,910",
+   "post_dc_mr": "टंकलेखक",
+   "dc": "रु. 25,220–80,910",
+   "state_emp_mr": "टंकलेखक (सामायिक संवर्ग) रु. 25,220–80,910",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; Cir. Memo sec. 03, 21(e), 10"
+  },
+  {
+   "post_hc_mr": "वाचक व परीक्षक",
+   "hc": "रु. 25,220–80,910",
+   "post_dc_mr": "परीक्षक",
+   "dc": "रु. 23,780–76,730",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "same post name; Cir. Memo sec. 03, 21(e)"
+  },
+  {
+   "post_hc_mr": "प्रतिलिपिक (कॉपीस्ट)",
+   "hc": "रु. 25,220–80,910",
+   "post_dc_mr": "प्रतिलिपिक (कॉपीस्ट)",
+   "dc": "रु. 23,780–76,730",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "same post name; Cir. Memo sec. 03, 21(e)"
+  },
+  {
+   "post_hc_mr": "अभिलेख सहायक",
+   "hc": "रु. 23,120–74,770",
+   "post_dc_mr": "अभिलेख सहायक",
+   "dc": "रु. 23,120–74,770",
+   "state_emp_mr": "अभिलेख सहायक (सामायिक संवर्ग) रु. 23,120–74,770",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; Cir. Memo sec. 03, 21(e), 10"
+  },
+  {
+   "post_hc_mr": "वाहनचालक",
+   "hc": "रु. 23,780–76,730",
+   "post_dc_mr": "वाहनचालक",
+   "dc": "रु. 23,780–76,730",
+   "state_emp_mr": "वाहनचालक (हलके वाहन, सामायिक संवर्ग) रु. 23,780–76,730",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; Cir. Memo sec. 03, 21(e), 10"
+  },
+  {
+   "post_hc_mr": "कार्यालयीन शिपाई (ऑफिस सबऑर्डिनेट)",
+   "hc": "रु. 20,000–61,960",
+   "post_dc_mr": "कार्यालयीन शिपाई (ऑफिस सबऑर्डिनेट)",
+   "dc": "रु. 20,000–61,960",
+   "state_emp_mr": "कार्यालयीन शिपाई (सामायिक संवर्ग) रु. 20,000–61,960",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; Cir. Memo sec. 03, 21(e), 10"
+  },
+  {
+   "post_hc_mr": "उच्च श्रेणी लघुलेखक",
+   "hc": "रु. 34,580–1,07,210",
+   "post_dc_mr": "लघुलेखक श्रेणी-3",
+   "dc": "रु. 34,580–1,07,210",
+   "state_emp_mr": "वरिष्ठ लघुलेखक (सामायिक संवर्ग) रु. 34,580–1,07,210",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (steno grade); Cir. Memo sec. 03, 21(e), 10"
+  },
+  {
+   "post_hc_mr": "सहायक कक्ष अधिकारी",
+   "hc": "रु. 40,970–1,24,380",
+   "post_dc_mr": "वरिष्ठ सहायक",
+   "dc": "रु. 34,580–1,07,210",
+   "state_emp_mr": "सचिवालय सहायक कक्ष अधिकारी रु. 40,970–1,24,380; वरिष्ठ सहायक (सामायिक संवर्ग) रु. 34,580–1,07,210",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (senior clerk); HC Service Rules 2025 Sch. III maps HC posts to Secretariat posts; Cir. Memo sec. 03, 08(a), 10, 21(e)"
+  },
+  {
+   "post_hc_mr": "उप कक्ष अधिकारी / अनुवादक",
+   "hc": "रु. 44,570–1,27,480",
+   "post_dc_mr": "अधीक्षक / शिरस्तेदार",
+   "dc": "रु. 44,570–1,27,480",
+   "state_emp_mr": "अधीक्षक (सामायिक संवर्ग) रु. 44,570–1,27,480",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (supervisory, same scale); Cir. Memo sec. 03, 10, 21(e)"
+  },
+  {
+   "post_hc_mr": "कक्ष अधिकारी",
+   "hc": "रु. 57,100–1,47,760",
+   "post_dc_mr": "वरिष्ठ शिरस्तेदार / वरिष्ठ अधीक्षक",
+   "dc": "रु. 45,830–1,30,580",
+   "state_emp_mr": "सचिवालय कक्ष अधिकारी रु. 57,100–1,47,760",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "HC Service Rules 2025 Sch. III (Secretariat correspondence); DC post by cadre position; Cir. Memo sec. 03, 08(a), 21(e); HC Notification 01/2026/Estt."
+  },
+  {
+   "post_hc_mr": "कोर्ट मास्टर / न्यायमूर्तींचे स्वीय सचिव",
+   "hc": "रु. 57,100–1,47,760",
+   "post_dc_mr": "लघुलेखक श्रेणी-1",
+   "dc": "रु. 45,830–1,30,580",
+   "state_emp_mr": "सचिवालय सचिवांचे स्वीय सचिव रु. 57,100–1,47,760",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (senior-most steno grade); Cir. Memo sec. 03, 08(a), 21(e); HC Notification 02/2026/Estt."
+  },
+  {
+   "post_hc_mr": "सहायक प्रबंधक",
+   "hc": "रु. 70,850–1,58,880",
+   "post_dc_mr": "मुख्य प्रशासकीय अधिकारी",
+   "dc": "रु. 65,360–1,54,980",
+   "state_emp_mr": "सचिवालय सहायक सचिव रु. 70,850–1,58,880",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (highest ministerial post); HC Service Rules 2025 Sch. III; Cir. Memo sec. 03, 08(a), 21(e)"
+  }
+ ],
+ "q1": {
+  "answer_mr": "अंशतः",
+  "basis_mr": "वित्त विभागाचे परिपत्रक ज्ञापन क्र. 1960939/5/PC-TA/2023, दि. 13.03.2023 (जी.ओ. एमएस. क्र. 121, दि. 15.06.2022 नुसार) प्रमाणे उच्च न्यायालयातील कक्ष अधिकारी (रु. 57,100–1,47,760), सहायक कक्ष अधिकारी (रु. 40,970–1,24,380) व सहायक प्रबंधक (रु. 70,850–1,58,880) यांना सचिवालयातील समकक्ष पदांइतकी वेतनश्रेणी असून ती सामायिक संवर्गातील वरिष्ठ सहायक (रु. 34,580–1,07,210) व अधीक्षक (रु. 44,570–1,27,480) यांच्यापेक्षा जास्त आहे; सहायक, टंकलेखक, अभिलेख सहायक, वाहनचालक, कार्यालयीन शिपाई या पदांना सामायिक संवर्गाइतकीच वेतनश्रेणी आहे."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "त्याच परिपत्रक ज्ञापनातील 'न्यायिक विभाग' (कलम 21(e)) नुसार जिल्हा न्यायालयातील कर्मचाऱ्यांना सामायिक संवर्गाइतकी वेतनश्रेणी आहे (उदा. वरिष्ठ सहायक रु. 34,580–1,07,210, वरिष्ठ अधीक्षक रु. 45,830–1,30,580); उच्च न्यायालयातील सचिवालय-धर्तीवरील वेतनश्रेणी (कक्ष अधिकारी रु. 57,100–1,47,760) दुय्यम न्यायालयातील पदांना लागू करण्यात आलेली नाही. परीक्षक व प्रतिलिपिक पदांनाही उच्च न्यायालयापेक्षा (रु. 25,220–80,910) कमी वेतनश्रेणी (रु. 23,780–76,730) आहे."
+ },
+ "sources": [
+  "AP Finance (PC-TA) Department Circular Memo No.1960939/5/PC-TA/2023, dated 13.03.2023 — RPS 2022 Department-wise Cadre Scales (sections 03 High Court of AP, 08(a) GAD (SU) Secretariat, 10 Common Categories, 21(e) Judicial Department; HC scales as per G.O.Ms.No.121 Finance (PC-TA), 15.06.2022) — https://apfinance.gov.in/uploads/index-docs/Pay_Scales_RPS_2022_Cir.Memo.pdf",
+  "Service Rules of the High Court of Andhra Pradesh, 2025 (Schedule III) — https://aphc.gov.in/docs/notification_1773058245_0.pdf",
+  "High Court of Andhra Pradesh Notification No.01/2026/Estt., dated 20.03.2026 — https://aphc.gov.in/docs/notification_1774248554_0.pdf",
+  "High Court of Andhra Pradesh Notification No.02/2026/Estt., dated 20.03.2026 — https://aphc.gov.in/docs/notification_1774248753_0.pdf"
+ ]
+}

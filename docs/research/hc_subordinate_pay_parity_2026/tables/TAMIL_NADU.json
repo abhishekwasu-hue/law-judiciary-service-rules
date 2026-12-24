@@ -1,0 +1,160 @@
+{
+ "state": "Tamil Nadu",
+ "state_mr": "तमिळनाडू",
+ "matrix_note_mr": "तमिळनाडू सुधारित वेतन नियम, 2017 (G.O.Ms.No.303, वित्त (वेतन कक्ष), दि. 11.10.2017) — राज्य वेतन मॅट्रिक्स, स्तर 1 ते 32 (G.O.(Ms).No.90, दि. 26.02.2021 अन्वये अधिकचे टप्पे); आकडे = स्तर (प्रारंभिक वेतन)",
+ "rows": [
+  {
+   "post_hc_mr": "सहायक (Assistant)",
+   "hc": "स्तर 9 (20,000)",
+   "post_dc_mr": "सहायक (Assistant)",
+   "dc": "स्तर 10 (20,600)",
+   "state_emp_mr": "सचिवालय सहायक (तमिळनाडू सचिवालय सेवा) स्तर 9 (20,000); विभागीय सहायक (तमिळनाडू मंत्रालयीन सेवा) स्तर 10 (20,600)",
+   "result_mr": "दुय्यम न्यायालय जास्त",
+   "equivalence_basis": "same post name; HC: SRO C-37/2025 item 65; DC: seniority lists (Mayiladuthurai 2024, Madurai 2023); State: TNPSC Notification 08/2024 (Group II-A post codes 1075/1077 Level 9; Ministerial Service Assistant Level 10)"
+  },
+  {
+   "post_hc_mr": "टंकलेखक (Typist)",
+   "hc": "स्तर 8 (19,500) + विशेष वेतन",
+   "post_dc_mr": "टंकलेखक / कनिष्ठ सहायक",
+   "dc": "स्तर 8 (19,500)",
+   "state_emp_mr": "टंकलेखक (तमिळनाडू मंत्रालयीन / सचिवालय सेवा) रु. 19,500–71,900 = स्तर 8 (19,500)",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; HC: SRO C-37/2025 item 66; State: TNPSC Notification 01/2024 (post code 2200, common to Ministerial / Judicial Ministerial / Secretariat Service); HC adds Special Pay"
+  },
+  {
+   "post_hc_mr": "स्वीय लिपिक, उप प्रबंधक (Personal Clerk to Deputy Registrar)",
+   "hc": "स्तर 10 (20,600)",
+   "post_dc_mr": "लघुटंकलेखक श्रेणी 3 (Steno-Typist Grade III)",
+   "dc": "स्तर 10 (20,600)",
+   "state_emp_mr": "लघुटंकलेखक श्रेणी 3 (तमिळनाडू मंत्रालयीन सेवा) रु. 20,600–75,900 = स्तर 10 (20,600)",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (entry stenographic post); State: TNPSC Notification 01/2024 post code 2300 (common to Ministerial / Judicial Ministerial Service)"
+  },
+  {
+   "post_hc_mr": "वरिष्ठ टंकलेखक (Senior Typist)",
+   "hc": "स्तर 11 (35,400) + विशेष वेतन",
+   "post_dc_mr": "लघुटंकलेखक श्रेणी 2 / मुख्य लिपिक, न्यायदंडाधिकारी न्यायालय",
+   "dc": "स्तर 11 (35,400)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (same pre-revised GP 4200 → Level 11, G.O.Ms.No.303 Schedule-I)"
+  },
+  {
+   "post_hc_mr": "संगणक चालक (Computer Operator)",
+   "hc": "स्तर 10 (20,600)",
+   "post_dc_mr": "संगणक चालक (Computer Operator)",
+   "dc": "स्तर 10 (20,600)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; SRO C-37/2025 item 63; DC seniority lists"
+  },
+  {
+   "post_hc_mr": "वाचक / परीक्षक (Reader / Examiner)",
+   "hc": "स्तर 8 (19,500)",
+   "post_dc_mr": "वाचक / प्रत परीक्षक (Reader / Examiner of Copies)",
+   "dc": "स्तर 8 (19,500)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; SRO C-37/2025 items 70–72; DC seniority lists"
+  },
+  {
+   "post_hc_mr": "वाहनचालक (Driver)",
+   "hc": "स्तर 8 (19,500) + विशेष वेतन + विशेष भरपाई भत्ता",
+   "post_dc_mr": "वाहनचालक (Driver)",
+   "dc": "स्तर 8 (19,500)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; SRO C-37/2025 item 67 (HC adds Special Pay and Special Compensatory Allowance)"
+  },
+  {
+   "post_hc_mr": "मुख्य बेलीफ (Head Bailiff)",
+   "hc": "स्तर 8 (19,500)",
+   "post_dc_mr": "वरिष्ठ बेलीफ (Senior Bailiff)",
+   "dc": "स्तर 8 (19,500)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (senior bailiff grade)"
+  },
+  {
+   "post_hc_mr": "कनिष्ठ बेलीफ (Junior Bailiff)",
+   "hc": "स्तर 8 (19,500)",
+   "post_dc_mr": "कनिष्ठ बेलीफ (Junior Bailiff)",
+   "dc": "स्तर 7 (19,000)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "same post name; SRO C-37/2025; DC seniority lists (pre-revised GP 1800 → Level 7)"
+  },
+  {
+   "post_hc_mr": "झेरॉक्स चालक (Xerox Operator)",
+   "hc": "स्तर 3 (16,600)",
+   "post_dc_mr": "झेरॉक्स चालक (Xerox Operator)",
+   "dc": "स्तर 3 (16,600)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; SRO C-37/2025 item 79"
+  },
+  {
+   "post_hc_mr": "अभिलेख लिपिक (Record Clerk)",
+   "hc": "स्तर 2 (15,900)",
+   "post_dc_mr": "अभिलेख लिपिक (Record Clerk)",
+   "dc": "स्तर 2 (15,900)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; SRO C-37/2025 item 81"
+  },
+  {
+   "post_hc_mr": "कार्यालय सहायक (Office Assistant)",
+   "hc": "स्तर 1 (15,700) + विशेष भरपाई भत्ता",
+   "post_dc_mr": "कार्यालय सहायक (Office Assistant)",
+   "dc": "स्तर 1 (15,700)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "same post name; SRO C-37/2025 item 94"
+  },
+  {
+   "post_hc_mr": "कक्ष अधिकारी (Section Officer — उर्वरित; ज्येष्ठतम 10/20/30 साठी स्तर 26/25/23)",
+   "hc": "स्तर 22 (56,100) + विशेष भत्ता",
+   "post_dc_mr": "शिरस्तेदार, जिल्हा न्यायालय",
+   "dc": "स्तर 20 (37,700)",
+   "state_emp_mr": "कक्ष अधिकारी, तमिळनाडू सचिवालय: वेतन पट्टा-3 (15600-39100), ग्रेड वेतन 5400 (G.O. No.234, दि. 01.06.2009) = स्तर 22 (56,100)",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (senior-most ministerial post below CAO); Secretariat SO: G.O. No.234/2009 quoted in SC CA 10029/2017 para 2, converted by G.O.Ms.No.303 Schedule-I (GP 5400 → Level 22)"
+  },
+  {
+   "post_hc_mr": "न्यायाधीशांचे स्वीय सहायक (PA to Judges)",
+   "hc": "स्तर 22 (56,100) + विशेष वेतन",
+   "post_dc_mr": "लघुलेखक श्रेणी 1 (Stenographer Grade I)",
+   "dc": "स्तर 18 (36,900)",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "cadre position (senior stenographic post)"
+  },
+  {
+   "post_hc_mr": "सहायक प्रबंधक (Assistant Registrar)",
+   "hc": "स्तर 25 (59,300)",
+   "post_dc_mr": "मुख्य प्रशासकीय अधिकारी, जिल्हा न्यायालय (CAO)",
+   "dc": "स्तर 25 (59,300)",
+   "state_emp_mr": "",
+   "result_mr": "समान",
+   "equivalence_basis": "cadre position (same pre-revised GP 6600 → Level 25)"
+  }
+ ],
+ "q1": {
+  "answer_mr": "नाही",
+  "basis_mr": "मद्रास उच्च न्यायालयाचे कर्मचारी राज्य शासनाच्याच वेतन मॅट्रिक्सवर आहेत (SRO C-4/2018 व SRO C-37/2025 हे G.O.Ms.No.303/2017 लागू करतात) आणि त्यांचे स्तर सचिवालयातील समकक्ष पदांइतकेच आहेत: सहायक स्तर 9 = सचिवालय सहायक स्तर 9; सहायक कक्ष अधिकारी स्तर 16 = सचिवालय सहायक कक्ष अधिकारी स्तर 16; कक्ष अधिकारी स्तर 22 = सचिवालय कक्ष अधिकारी (G.O. No.234/2009, ग्रेड वेतन 5400 → स्तर 22); टंकलेखक स्तर 8 = शासकीय टंकलेखक स्तर 8. विभागीय (मंत्रालयीन सेवा) सहायक स्तर 10 वर असून उच्च न्यायालयाचा सहायक त्याच्यापेक्षा एक स्तर खाली आहे; काही उच्च न्यायालय पदांना स्तराव्यतिरिक्त विशेष वेतन / विशेष भत्ता देय आहे."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "जिल्हा न्यायालय कर्मचारी (तमिळनाडू न्यायिक मंत्रालयीन सेवा) राज्य शासनाच्या मंत्रालयीन सेवेच्या समान स्तरांवर आहेत (TNPSC अधिसूचना 01/2024: कनिष्ठ सहायक रु. 19,500–71,900 व लघुटंकलेखक श्रेणी 3 रु. 20,600–75,900 — मंत्रालयीन व न्यायिक मंत्रालयीन सेवेसाठी एकच वेतन). उच्च न्यायालय व जिल्हा न्यायालय दोन्ही G.O.Ms.No.303/2017 च्या एकाच मॅट्रिक्सवर असून कनिष्ठ बेलीफ (स्तर 7 वि. 8), लघुलेखक श्रेणी 1 (स्तर 18 वि. 22) व शिरस्तेदार (स्तर 20 वि. कक्ष अधिकारी 22) ही जिल्हा न्यायालय पदे उच्च न्यायालयातील समकक्ष पदांपेक्षा खालच्या स्तरावर आहेत."
+ },
+ "sources": [
+  "G.O.Ms.No.303, Finance (Pay Cell), 11.10.2017 — Tamil Nadu Revised Pay Rules, 2017 (Schedule-I, levels of pay) — https://cag.gov.in/uploads/media/GO-303-DT-11-10-2017-PAY-FIXATION-0650d5a84aa3120-14982561.pdf",
+  "SRO C-4/2018, Revision of Scales of Pay Rule for Madras High Court Service, dt. 01.02.2018 — TN Govt Gazette No.7, Part III Sec. 2, 14.02.2018 — https://stationeryprinting.tn.gov.in/gazette/2018/7_III_2.pdf",
+  "SRO C-37/2025, Amendments to the Madras High Court Service pay rule, dt. 12.12.2025 — TN Govt Gazette No.52, Part III Sec. 2, 31.12.2025 — https://www.stationeryprinting.tn.gov.in/gazette/2025/52_III_2_2025.pdf",
+  "Seniority List as on 01.07.2024, TN Judicial Ministerial Service, District Court, Mayiladuthurai — https://cdnbbsr.s3waas.gov.in/s3ec0545cef8e5b9570959bd9feaacae2b/uploads/2025/03/2025032670.pdf",
+  "Combined Seniority List, TN Judicial Ministerial Service, Principal District Court, Madurai (01.07.2023) — https://cdnbbsr.s3waas.gov.in/s3ec02731ae30af8750c2d28720ea3c1f8/uploads/2024/06/2024060559.pdf",
+  "TNPSC Notification No.01/2024, Combined Civil Services Examination-IV (Group IV) — https://www.tnpsc.gov.in/Document/english/1_2024-Eng.pdf",
+  "TNPSC Notification No.08/2024, Combined Civil Services Examination-II (Group II and II-A) — https://www.tnpsc.gov.in/Document/english/08_2024_English.pdf",
+  "Supreme Court, CA 10029/2017, judgment dt. 28.11.2019, para 2 (quoting G.O. No.234 dt. 01.06.2009) — https://api.sci.gov.in/supremecourt/2014/20311/20311_2014_6_1501_18742_Judgement_28-Nov-2019.pdf"
+ ]
+}

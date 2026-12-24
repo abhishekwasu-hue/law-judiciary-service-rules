@@ -1,0 +1,62 @@
+{
+ "state": "Karnataka",
+ "state_mr": "कर्नाटक",
+ "matrix_note_mr": "उच्च न्यायालय: केंद्रीय 7 वा वेतन आयोग मॅट्रिक्स (High Court of Karnataka (Officers and Officials) Revised Pay Rules, 2018); दुय्यम न्यायालय व राज्य शासन: कर्नाटक 7 वा राज्य वेतन आयोग — 2024 सुधारित वेतनश्रेणी (मॅट्रिक्स नाही)",
+ "rows": [
+  {
+   "post_hc_mr": "द्वितीय श्रेणी सहायक (Second Division Assistant)",
+   "hc": "स्तर 4 (25,500) — रु. 25,500–81,100",
+   "post_dc_mr": "द्वितीय श्रेणी सहायक (प्रधान जिल्हा व सत्र न्यायालये, नगर दिवाणी न्यायालय, लघुवाद न्यायालय)",
+   "dc": "रु. 34,100–67,600",
+   "state_emp_mr": "द्वितीय श्रेणी सहायक (वाणिज्य कर, ग्रामीण विकास व पंचायत राज, वन इत्यादी राज्य शासकीय विभाग) — रु. 34,100–67,600",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Same post name; HC Gazette notification HCRB/SDA-4/2026 dt 11.08.2026; KEA notification ED/KEA/16/NV/2026(RPC) dt 29.10.2026 lists Judiciary Dept SDA (522 posts in district courts) and State departments' SDA in the same scale. HC higher at maximum (81,100 vs 67,600); entry basic is higher in the State scale (34,100 vs 25,500); Central and State DA rates differ"
+  },
+  {
+   "post_hc_mr": "टंकलेखक (Typist)",
+   "hc": "स्तर 4 (25,500) — रु. 25,500–81,100",
+   "post_dc_mr": "टंकलेखक (Typist)",
+   "dc": "रु. 34,100–67,600",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Same post name; HC notification HCRB 6/2019 dt 09.04.2019 (Rs.25,500–81,100 under HC (O&O) Revised Pay Rules 2018); Prl. District & Sessions Judge, Chikkaballapur notification ADM.01/2026 dt 09.12.2026. HC higher at maximum (81,100 vs 67,600); entry basic higher in the State scale"
+  },
+  {
+   "post_hc_mr": "सहायक न्यायालय सचिव (लघुलेखक — प्रवेश पद)",
+   "hc": "स्तर 7 (44,900) — रु. 44,900–1,42,400",
+   "post_dc_mr": "लघुलेखक श्रेणी-3 (प्रवेश पद)",
+   "dc": "रु. 44,425–83,700",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Cadre position: entry-level stenographer post in each establishment (HC notification HCRB/ACS-4/2020 dt 03.02.2020 — shorthand + typewriting qualification, Rs.44,900–1,42,400; Chikkaballapur notification ADM.01/2026 dt 09.12.2026). HC higher at entry and maximum"
+  },
+  {
+   "post_hc_mr": "गट-ड (केबल ऑपरेटर)",
+   "hc": "स्तर 2 (19,900) — रु. 19,900–63,200",
+   "post_dc_mr": "शिपाई (Peon)",
+   "dc": "रु. 27,000–46,675",
+   "state_emp_mr": "",
+   "result_mr": "उच्च न्यायालय जास्त",
+   "equivalence_basis": "Cadre position: Group D post (HC notification HCRB 12/2022 dt 16.06.2023, Level-2; Chikkaballapur notification ADM.01/2026 dt 09.12.2026). HC higher at maximum (63,200 vs 46,675); entry basic higher in the State scale"
+  }
+ ],
+ "q1": {
+  "answer_mr": "होय",
+  "basis_mr": "कर्नाटक उच्च न्यायालयाच्या कर्मचाऱ्यांना दि. 06.03.2018 च्या High Court of Karnataka (Officers and Officials) Revised Pay Rules, 2018 नुसार केंद्रीय वेतनश्रेणी (केंद्रीय 7 वा वेतन आयोग स्तर) लागू असून राज्य शासकीय कर्मचाऱ्यांना कर्नाटक 2024 सुधारित राज्य वेतनश्रेणी लागू आहे. द्वितीय श्रेणी सहायक पदासाठी उच्च न्यायालयात स्तर 4 (रु. 25,500–81,100) तर राज्य शासकीय विभागांत रु. 34,100–67,600 आहे; उच्च न्यायालयाचे कमाल वेतन रु. 13,500 ने जास्त असून प्रारंभिक मूळ वेतन राज्य वेतनश्रेणीत जास्त आहे (दोन्हीकडील महागाई भत्त्याचे दर वेगळे)."
+ },
+ "q2": {
+  "answer_mr": "नाही",
+  "basis_mr": "दुय्यम न्यायालयातील कर्मचारी Karnataka Subordinate Courts (Ministerial and Other Posts) (Recruitment) Rules, 1982 नुसार राज्य वेतनश्रेणीतच आहेत. कर्नाटक परीक्षा प्राधिकरणाच्या दि. 29.10.2026 च्या अधिसूचनेत जिल्हा न्यायालयांतील द्वितीय श्रेणी सहायकांच्या 522 पदांना इतर राज्य शासकीय विभागांप्रमाणेच रु. 34,100–67,600 ही वेतनश्रेणी आहे; चिक्कबळ्ळापूर जिल्हा न्यायालयाच्या दि. 09.12.2026 च्या अधिसूचनेत टंकलेखक, लघुलेखक श्रेणी-3 व शिपाई ही पदेही राज्य वेतनश्रेणीत आहेत."
+ },
+ "sources": [
+  "High Court of Karnataka, Notification HCRB/SDA-4/2026 (RPC) dt 11.08.2026, Karnataka Gazette 11.08.2026 — https://notification24.in/wp-content/uploads/2026/08/1786553885.pdf",
+  "High Court of Karnataka, Notification HCRB 6/2019 dt 09.04.2019 (Typist) — https://karnatakajudiciary.kar.nic.in/recruitmentNotifications/Typing_2019_Notification.pdf",
+  "High Court of Karnataka, Notification HCRB/ACS-4/2020 dt 03.02.2020 (Assistant Court Secretary) — https://www.adda247.com/jobs/wp-content/uploads/2020/02/karnataka-high-court-asstnt.pdf",
+  "High Court of Karnataka, Notification HCRB 12/2022 dt 16.06.2023 (Cable Operator, Group D) — https://karnatakajudiciary.kar.nic.in/recruitmentNotifications/gdc2023/Notification_cableoperator.pdf",
+  "High Court of Karnataka, WP 2851/2022 order dt 22.02.2024 (HC (O&O) Revised Pay Rules 2018 adopting CCS (RP) Rules 2008 and 2016) — https://www.livelaw.in/pdf_upload/wp2851-22-22-02-2024-526181.pdf",
+  "Karnataka Examinations Authority, Notification ED/KEA/16/NV/2026 (RPC) dt 29.10.2026 (SDA — State departments and Judiciary Dept) — https://files.projobalert.com/pdf/1793292720.pdf",
+  "Office of the Prl. District & Sessions Judge, Chikkaballapur, Notification ADM.01/2026 dt 09.12.2026 — https://cdnbbsr.s3waas.gov.in/s3ec01e4a93f0332b2519177ed55741ea4/uploads/2026/12/2026121914.pdf",
+  "Govt of Karnataka, Finance Dept, G.O. No. FD 43 SRP 2024 dt 27.11.2024 (2024 Revised State Pay Scales, KCS (Revised Pay) Rules 2024, G.O. FD 21 SRP 2024 dt 23.08.2024) — https://cag.gov.in/uploads/media/Government-of-Karnataka-Orders-067ee732977b101-36107621.pdf",
+  "The Karnataka Civil Services (Revised Pay) Rules, 2024 — https://indiacode.ecourtsindia.com/rules/the-karnataka-civil-services-revised-pay-rules-2024-fe6a9dee/"
+ ]
+}
